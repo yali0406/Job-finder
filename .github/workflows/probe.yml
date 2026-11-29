@@ -1,0 +1,14 @@
+name: probe
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          for u in https://www.comeet.com/jobs/quicklizard https://www.comeet.com/jobs/quick-lizard "https://quicklizard.com/careers/open-positions/" "https://quicklizard.com/careers/open-positions/co/israel/AB.47E/technical-support-engineer/all"; do
+            code=$(curl -s -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36" -o p.html -w "%{http_code} %{url_effective}" "$u"); echo "RES $u -> $code"
+            grep -oE "comeet\.(com|co)/[^\"' <]{0,80}|company-uid[^,]{0,40}|\"company_uid\"[^,]{0,30}|token[\"']?\s*[:=]\s*[\"'][A-Za-z0-9]{8,}" p.html | sort -u | head -8 | sed 's/^/RES   /'
+          done
