@@ -1,0 +1,29 @@
+name: probe
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import re, requests
+          from scanner.sources import ats
+          from scanner.common import in_israel
+          for k in ("greenhouse","ashby","lever","workable","breezy","bamboohr","recruitee"):
+              for s in ("quicklizard","quick-lizard"):
+                  try: js=ats.FETCHERS[k](s,"Quicklizard") or []
+                  except Exception: js=[]
+                  if js: print("RES ats",k,s,len(js),sum(in_israel(j.location) for j in js))
+          pat=re.compile(r'(comeet\.com/jobs/[\w.-]+/[\w.]+|jobs\.ashbyhq\.com/[\w.-]+|greenhouse\.io/[\w-]+|jobs\.lever\.co/[\w-]+|apply\.workable\.com/[\w-]+|[\w-]+\.breezy\.hr|[\w-]+\.bamboohr\.com|[\w-]+\.recruitee\.com|linkedin\.com/company/[\w-]+)',re.I)
+          for u in ("https://www.quicklizard.com/careers","https://www.quicklizard.com/careers/","https://quicklizard.com/careers","https://www.quicklizard.com/","https://www.quicklizard.com/about-us"):
+              try:
+                  r=requests.get(u,headers={"User-Agent":"Mozilla/5.0"},timeout=15); print("RES",u,r.status_code,sorted(set(m.lower() for m in pat.findall(r.text)))[:6])
+              except Exception as e: print("RES",u,"ERR",e)
+          PY
