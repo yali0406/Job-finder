@@ -1,64 +1,4 @@
 {
- "96f66939ed253951": {
-  "title": "Vendor Operations  Analyst",
-  "company": "Centene Corporation",
-  "reason": "3+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
- "3179ecaa0101a07c": {
-  "title": "Windows DevOps Engineer",
-  "company": "Medtronic",
-  "reason": "4+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
- "1a6050ff4b5cc647": {
-  "title": "DevOps Engineer",
-  "company": "Elbit Systems Israel",
-  "reason": "4+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
- "3dae0cfc8944dea4": {
-  "title": "AI Product Manager",
-  "company": "Aman Group",
-  "reason": "4+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
- "18d88a18dcd44c1a": {
-  "title": "Construction Project Manager",
-  "company": "Intel",
-  "reason": "4+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
- "3a2585cea98b732d": {
-  "title": "Construction Project Manager",
-  "company": "Intel",
-  "reason": "4+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
- "efb1428fd665b170": {
-  "title": "Technical Project Manager",
-  "company": "Mobileye",
-  "reason": "5+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
- "7b6941eebe0a7b9a": {
-  "title": "Technical Project Manager- AV",
-  "company": "Mobileye",
-  "reason": "5+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
- "7f6a6eb6f27fa230": {
-  "title": "Product Manager, Core Cloud Platform",
-  "company": "Thales",
-  "reason": "3+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
- "4364c348364039c1": {
-  "title": "Program Manager in the UAV domain",
-  "company": "Elbit Systems Israel",
-  "reason": "5+ years",
-  "at": "2026-10-30T12:17:17+00:00"
- },
  "48da364b24af8160": {
   "title": "Technical Program Manager",
   "company": "Mobileye",
@@ -11578,5 +11518,29 @@
   "company": "Dot Compliance",
   "reason": "duplicate of another listing",
   "at": "2026-11-29T12:17:16+00:00"
+ },
+ "16bd17f50a412d0e": {
+  "title": "Product Manager",
+  "company": "Zesty",
+  "reason": "5+ years",
+  "at": "2026-11-29T13:17:19+00:00"
+ },
+ "ba77d29e4db8d948": {
+  "title": "Product Manager",
+  "company": "Qubex",
+  "reason": "5+ years",
+  "at": "2026-11-29T13:17:19+00:00"
+ },
+ "48523a694f6f530b": {
+  "title": "Solutions Engineer - Cloud & DevOps",
+  "company": "dave.io",
+  "reason": "4+ years",
+  "at": "2026-11-29T13:17:19+00:00"
+ },
+ "4d6c625b899a8fcd": {
+  "title": "PMO - Hardware",
+  "company": "DriveNets",
+  "reason": "duplicate of another listing",
+  "at": "2026-11-29T13:17:19+00:00"
  }
 }
