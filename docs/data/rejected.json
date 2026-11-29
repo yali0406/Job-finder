@@ -1,22 +1,4 @@
 {
- "48da364b24af8160": {
-  "title": "Technical Program Manager",
-  "company": "Mobileye",
-  "reason": "3+ years",
-  "at": "2026-10-30T15:17:18+00:00"
- },
- "c40def68b7f9a7da": {
-  "title": "Infrastructure Engineer",
-  "company": "Wayve",
-  "reason": "5+ years",
-  "at": "2026-10-30T15:17:18+00:00"
- },
- "5c79eb97bf62d12d": {
-  "title": "QA Annotation Analyst",
-  "company": "4M Analytics",
-  "reason": "3+ years",
-  "at": "2026-10-30T15:17:18+00:00"
- },
  "e8e26c29ef1f6325": {
   "title": "Project Manager - Cancer Research Operations",
   "company": "Brown University Health",
@@ -11565,24 +11547,54 @@
   "title": "PMO",
   "company": "Comm-IT",
   "reason": "5+ years",
-  "at": "2026-11-29T15:17:14+00:00"
+  "at": "2026-11-29T15:54:30+00:00"
+ },
+ "6663431c56a1d572": {
+  "title": "Customer Success Manager – LegalTech",
+  "company": "Chamelio",
+  "reason": "7+ years",
+  "at": "2026-11-29T15:54:30+00:00"
+ },
+ "9e785c94f93222b8": {
+  "title": "Product Marketing Manager ",
+  "company": "Chamelio",
+  "reason": "startup role, weak fit (22)",
+  "at": "2026-11-29T15:54:30+00:00"
+ },
+ "b02f0759f664227a": {
+  "title": "Technical Integration & Implementation Engineer",
+  "company": "Chamelio",
+  "reason": "4+ years",
+  "at": "2026-11-29T15:54:30+00:00"
+ },
+ "d6e2b5db6dd3aef2": {
+  "title": "Office Admin & Operations Manager (part time)",
+  "company": "Chamelio",
+  "reason": "3+ years",
+  "at": "2026-11-29T15:54:30+00:00"
  },
  "02923b3e7c55471e": {
   "title": "מנהל/ת פרויקט להקמת מפעל כימי חדש – Greenfield Project Manager",
   "company": "Expert Executive Recruiters (EER Global)",
   "reason": "8+ years",
-  "at": "2026-11-29T15:17:14+00:00"
+  "at": "2026-11-29T15:54:30+00:00"
  },
  "70b229d4b7aedbfc": {
   "title": "Marketing Operations Manager",
   "company": "Confidencial",
   "reason": "3+ years",
-  "at": "2026-11-29T15:17:14+00:00"
+  "at": "2026-11-29T15:54:30+00:00"
  },
  "fac0bf3240a4ca39": {
   "title": "DevOps Engineer",
   "company": "Priority Software",
   "reason": "4+ years",
-  "at": "2026-11-29T15:17:14+00:00"
+  "at": "2026-11-29T15:54:30+00:00"
+ },
+ "8b389c94124ffa2e": {
+  "title": "PMO",
+  "company": "Kornit Digital",
+  "reason": "3+ years",
+  "at": "2026-11-29T15:54:30+00:00"
  }
 }
