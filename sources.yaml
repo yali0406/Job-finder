@@ -111,6 +111,16 @@ linkedin_queries:
   - "Citi"
   - "eBay"
   - "Product Madness"
+  # young startups from a LinkedIn list (Nov 2026) whose job boards aren't public
+  - "Skapion"
+  - "Tenzai"
+  - "Materialspace"
+  - "RealSense"
+  - "Fig Security"
+  - "Novee Security"
+  - "Gambit Security"
+  - "Limy AI"
+  - "Charm Security"
   # large Israeli employers with no public job board of their own
   - "comblack"
   - "Logica-IT"
@@ -913,6 +923,7 @@ gaming:
 
 # Small / early-stage startups: any role that could be a way in (ops, support, CS, QA, implementation...)
 startups:
+  - {name: "Chamelio", ats: ashby, slug: "chamelio"}
   - {name: "Team8 (stealth startups)", ats: comeet, slug: "team8/61.003"}
   - {name: "ShieldFC", ats: comeet, slug: "shieldfc/A5.00E"}
   - {name: "Ask-AI", ats: comeet, slug: "askai/1A.00C"}
