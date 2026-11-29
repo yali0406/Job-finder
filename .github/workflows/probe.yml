@@ -7,12 +7,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
       - run: |
-          curl -s -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36" -o p.html https://quicklizard.com/careers/open-positions/
-          python3 - <<'PY'
-          import re
-          t=open('p.html').read()
-          i=t.find('9C4445C1')
-          print("RES", t[max(0,i-400):i+150].replace("\n"," "))
-          for m in re.finditer(r'"(company[_-]?uid|uid|company[_-]?id)"\s*:\s*"([^"]+)"', t): print("RES uid", m.group(0))
-          PY
+          python -c "
+          from scanner.sources import ats
+          js=ats.FETCHERS['comeet_api']('C9.004|9C4445C13881D4C1D4C445C57E43A98445C1388','Quicklizard') or []
+          for j in js: print('RES', j.title, '|', j.location, '|', j.url[:60])
+          print('RES total', len(js))
+          "
