@@ -128,7 +128,6 @@ linkedin_queries:
   - "Gambit Security"
   - "Limy AI"
   - "Charm Security"
-  - "Quicklizard"
   # large Israeli employers with no public job board of their own
   - "comblack"
   - "Logica-IT"
@@ -764,6 +763,7 @@ companies:
   - {name: "Base44", ats: smartrecruiters, slug: "Wix2"}
   - "Lovable Israel"
   - {name: "Qodo", ats: comeet_site, slug: "https://www.qodo.ai/careers/"}
+  - {name: "Quicklizard", ats: comeet_api, slug: "C9.004|9C4445C13881D4C1D4C445C57E43A98445C1388"}
   - "Sola Security"
   - "Cyata"
   - {name: "7AI", ats: ashby, slug: "sevenai"}
