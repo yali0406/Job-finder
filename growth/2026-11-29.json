@@ -1,9 +1,67 @@
 {
  "date": "2026-11-29",
- "checked": 0,
- "qualified": 0,
- "added": [],
+ "checked": 1174,
+ "qualified": 4,
+ "added": [
+  {
+   "name": "Simply",
+   "ats": "ashby",
+   "slug": "simply",
+   "israel_jobs": 8,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior Product Designer",
+    "Senior AI Research Engineer ",
+    "Growth Lead",
+    "Data Lead",
+    "Head of FP&A",
+    "Head of Organic",
+    "Senior Data Engineer",
+    "Senior Software Developer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Conifers.ai",
+   "ats": "greenhouse",
+   "slug": "conifersaicareers",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Engineering Team Lead ",
+    "Senior AI Engineer - Agentic Systems",
+    "Senior Full Stack Engineer "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "DoorLoop",
+   "ats": "ashby",
+   "slug": "doorloop",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior Data Engineer",
+    "Director of AI Engineering",
+    "Talent Acquisition Partner (temporary position)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Kissterra",
+   "ats": "comeet_api",
+   "slug": "75.00A|57A1B622BD057A15E8AF4314A26561B622656",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Data Scientist",
+    "Director of Sales",
+    "Remarketing Manager"
+   ],
+   "sector": "hightech"
+  }
+ ],
  "pending": 0,
  "pool_left": 0,
- "generated": "2026-11-29T04:47:37+00:00"
+ "generated": "2026-11-29T18:25:25+00:00"
 }

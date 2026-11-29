@@ -1694,5 +1694,37 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-11-28"
+ },
+ {
+  "name": "Simply",
+  "ats": "ashby",
+  "slug": "simply",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-11-29"
+ },
+ {
+  "name": "Conifers.ai",
+  "ats": "greenhouse",
+  "slug": "conifersaicareers",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-11-29"
+ },
+ {
+  "name": "DoorLoop",
+  "ats": "ashby",
+  "slug": "doorloop",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-11-29"
+ },
+ {
+  "name": "Kissterra",
+  "ats": "comeet_api",
+  "slug": "75.00A|57A1B622BD057A15E8AF4314A26561B622656",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-11-29"
  }
 ]
