@@ -13,13 +13,15 @@ ROLE_PATTERNS = {
     "Project Manager": r"project manager|program manager|\bpmo\b|project management office|project (coordinator|administrator|specialist|analyst|controller)|program (coordinator|specialist|analyst)|portfolio (coordinator|analyst)|רכז[ת]? פרויקט|רכז[ת]? תוכני|delivery manager|implementation manager|מנהל[ת]? פרויקט",
     "Operations": r"payments?\b|settlement|reconciliation|chargeback|acquiring|merchant (ops|operations|support|onboarding)|operations|\bops\b|bizops|biz ops|revops|revenue ops|sales ops|תפעול|אופרציה",
     "Business Development": r"business development|\bbdr\b|account development|lead generation|inside sales|partnerships? (associate|coordinator|specialist|representative)|פיתוח עסקי",
+    "Production / Tech Support": r"production (support|engineer|operations|ops)|application support|app support|technical support|tech support|support engineer|developer support|tier\s*(2|3|ii|iii)\b|technical operations|tech ops|integration (engineer|specialist)|implementation engineer|solutions? engineer|incident (manager|engineer)",
     "Product Manager": r"product manager|product owner|\bapm\b|associate product|מנהל[ת]? מוצר",
 }
 EXCLUDE = re.compile(
     r"\b(senior|sr\.?|lead|leader|head|director|principal|staff|vp|chief|architect|manager of|group manager)\b|"
     r"\bnoc\b|\bsoc\b|security operations|network operations|cyber|security analyst|threat|\bmdr\b|monitoring analyst|"
     r"intern\b|student|סטודנט|בכיר|"
-    r"\bsdr\b|sales development",  # the candidate doesn't want SDR roles (BDR stays)
+    r"\bsdr\b|sales development|"  # the candidate doesn't want SDR roles (BDR stays)
+    r"\bocc\b|operations control|affiliate",  # nor OCC/NOC-style monitoring or affiliate management
     re.I,
 )
 # At gaming companies and early-stage startups, roles outside the target titles are also
@@ -86,7 +88,11 @@ Target role types: DevOps/Cloud/SRE, analyst roles of any domain (data, BI, busi
 financial, risk, fraud, payments, operations, etc.; the domain alone is never a reason to lower the score), Project Manager / PMO (incl. project coordinator / PMO analyst), Product Manager, Business Development (BDR, BD associate, partnerships associate; NOT SDR / sales development representative, which the candidate doesn't want: score those 0-15), and Operations
 (business/revenue/sales/payment/customer operations, ops analyst/specialist/manager). Payments operations
 (payments ops analyst/specialist, settlements, reconciliation, chargebacks, merchant onboarding) is an especially
-strong match for this candidate's background.
+strong match for this candidate's background. Equally strong (the best use of his Nuvei production and payments
+experience): Production Support / Application Support engineer, Technical Support Engineer Tier 2-3 at a product
+company, Technical Operations, Integration / Implementation engineer (APIs, webhooks, SQL, monitoring, RCA).
+Junior SRE/DevOps is the next step up and also a target. NOC/OCC monitoring analyst and Affiliate Manager roles are
+NOT wanted: score those 0-20.
 - 80-100: role type is a target, seniority is junior/entry or "1-2 years", most required skills match.
 - 60-79: good role type, some gaps or asks for ~2-3 years.
 - 30-59: related but weak fit (big skill gaps, or unclear seniority).
