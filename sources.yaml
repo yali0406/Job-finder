@@ -124,7 +124,6 @@ linkedin_queries:
   - "Materialspace"
   - "RealSense"
   - "Fig Security"
-  - "Novee Security"
   - "Gambit Security"
   - "Limy AI"
   - "Charm Security"
@@ -932,6 +931,7 @@ gaming:
 # Small / early-stage startups: any role that could be a way in (ops, support, CS, QA, implementation...)
 startups:
   - {name: "Chamelio", ats: ashby, slug: "chamelio"}
+  - {name: "Novee Security", ats: comeet_api, slug: "AA.008|AA84A983FF0002AA01FF8155035483FF0"}
   - {name: "Team8 (stealth startups)", ats: comeet, slug: "team8/61.003"}
   - {name: "ShieldFC", ats: comeet, slug: "shieldfc/A5.00E"}
   - {name: "Ask-AI", ats: comeet, slug: "askai/1A.00C"}
