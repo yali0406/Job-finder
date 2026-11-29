@@ -8,7 +8,11 @@ jobs:
     timeout-minutes: 10
     steps:
       - run: |
-          for u in "https://quicklizard.com/careers/open-positions/"; do
-            code=$(curl -s -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36" -o p.html -w "%{http_code} %{url_effective}" "$u"); echo "RES $u -> $code"
-            grep -oE ".{0,200}token\\":\\"9C44.{0,120}" p.html | head -2 | sed "s/^/RES   /"
-          done
+          curl -s -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36" -o p.html https://quicklizard.com/careers/open-positions/
+          python3 - <<'PY'
+          import re
+          t=open('p.html').read()
+          i=t.find('9C4445C1')
+          print("RES", t[max(0,i-400):i+150].replace("\n"," "))
+          for m in re.finditer(r'"(company[_-]?uid|uid|company[_-]?id)"\s*:\s*"([^"]+)"', t): print("RES uid", m.group(0))
+          PY
