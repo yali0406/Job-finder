@@ -1,0 +1,45 @@
+name: probe
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import re, requests
+          from scanner.sources import ats
+          from scanner.common import in_israel
+          H={"User-Agent":"Mozilla/5.0"}
+          cos={"Skapion":["skapion"],"Chamelio":["chamelio"],"Tenzai":["tenzai"],"Materialspace":["materialspace","material-space"],
+               "RealSense":["realsense","realsenseai","intelrealsense"],"Fig Security":["figsecurity","fig-security","fig"],
+               "Novee Security":["novee","noveesecurity","novee-security"],"Gambit Security":["gambit","gambitsecurity","gambit-security"],
+               "Limy AI":["limy","limyai","limy-ai"],"Charm Security":["charmsecurity","charm-security","charm"]}
+          doms={"Skapion":["skapion.com","skapion.ai"],"Chamelio":["chamelio.ai","chamelio.com"],"Tenzai":["tenzai.com","tenzai.ai"],
+                "Materialspace":["materialspace.com","materialspace.ai","materialspace.io"],"RealSense":["realsenseai.com","realsense.com"],
+                "Fig Security":["figsecurity.com","fig.security","figsecurity.ai"],"Novee Security":["novee.security","novee.com","novee.ai"],
+                "Gambit Security":["gambit.security","gambitsecurity.com","gambitsecurity.ai"],"Limy AI":["limy.ai","limyai.com"],
+                "Charm Security":["charmsecurity.com","charm.security","charmsecurity.ai"]}
+          pat=re.compile(r'(comeet\.com/jobs/[\w.-]+/[\w.]+|jobs\.ashbyhq\.com/[\w.-]+|boards\.greenhouse\.io/[\w-]+|job-boards\.greenhouse\.io/[\w-]+|jobs\.lever\.co/[\w-]+|apply\.workable\.com/[\w-]+|[\w-]+\.breezy\.hr|[\w-]+\.bamboohr\.com)',re.I)
+          for c in cos:
+              hits=[]
+              for k in ("greenhouse","ashby","lever","workable"):
+                  for s in cos[c]:
+                      try: js=ats.FETCHERS[k](s,c) or []
+                      except Exception: js=[]
+                      if js: hits.append((k,s,len(js),sum(in_israel(j.location) for j in js)))
+              links=set()
+              for d in doms[c]:
+                  for path in ("","/careers","/jobs","/careers/"):
+                      try:
+                          r=requests.get(f"https://{d}{path}",headers=H,timeout=15)
+                          if r.ok: links|=set(m.lower() for m in pat.findall(r.text))
+                      except Exception: pass
+              print("RES",c,"| ats:",hits,"| site links:",sorted(links)[:5])
+          PY
