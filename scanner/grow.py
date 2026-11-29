@@ -156,7 +156,37 @@ def _linkedin_guesses():
         slugs = {"".join(words), "-".join(words)}
         for kind in ("greenhouse", "ashby", "lever", "workable"):
             out += [(kind, s, name + GUESS_MARK) for s in sorted(slugs)]
+        out.append(("site", "".join(words), name + GUESS_MARK))  # its own careers page (embedded Comeet etc.)
     return out
+
+
+SITE_PATTERNS = [
+    (re.compile(r'"comeet_token"\s*:\s*"([0-9A-F]+)"\s*,\s*"comeet_uid"\s*:\s*"([0-9A-F]{2}\.[0-9A-F]{3})"', re.I),
+     "comeet_api", lambda m: f"{m[2]}|{m[1]}"),
+    (re.compile(r'"comeet_uid"\s*:\s*"([0-9A-F]{2}\.[0-9A-F]{3})"\s*,\s*"comeet_token"\s*:\s*"([0-9A-F]+)"', re.I),
+     "comeet_api", lambda m: f"{m[1]}|{m[2]}"),
+    (re.compile(r"comeet\.com/jobs/([\w.-]+)/([0-9A-F]{2}\.[0-9A-F]{3})", re.I), "comeet", lambda m: f"{m[1].lower()}/{m[2].upper()}"),
+    (re.compile(r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=)?([\w-]+)", re.I), "greenhouse", lambda m: m[1].lower()),
+    (re.compile(r"jobs\.ashbyhq\.com/([\w.%-]+)", re.I), "ashby", lambda m: m[1]),
+    (re.compile(r"jobs\.lever\.co/([\w-]+)", re.I), "lever", lambda m: m[1].lower()),
+    (re.compile(r"apply\.workable\.com/([\w-]+)", re.I), "workable", lambda m: m[1].lower()),
+]
+
+
+def _site_board(word):
+    """Finds the job board behind a company's own careers page: <word>.com/.ai/.io/.co.il, /careers first."""
+    for tld in ("com", "ai", "io", "co.il"):
+        for path in ("/careers/", "/"):
+            r = get(f"https://{word}.{tld}{path}", timeout=15, retries=0)
+            if r is None or r.status_code != 200:
+                if path == "/careers/" and r is None:
+                    break  # no such site
+                continue
+            for pat, kind, slug in SITE_PATTERNS:
+                m = pat.search(r.text)
+                if m and slug(m).lower() not in SKIP:
+                    return kind, slug(m)
+    return None
 
 
 GUESS_MARK = " \u2063"  # marks a board whose slug was guessed from a LinkedIn company name
@@ -167,6 +197,11 @@ def check(item):
     guessed = bool(name and name.endswith(GUESS_MARK))
     if guessed:
         name = name[: -len(GUESS_MARK)]
+    if kind == "site":
+        found = _site_board(slug)
+        if not found:
+            return None
+        kind, slug = found
     try:
         jobs = ats.FETCHERS[kind](slug, name or slug) or []
     except Exception:
@@ -265,7 +300,7 @@ def main():
     # VC portfolio companies first (known tech companies with Israeli ties), then the crawl pool.
     for kind, slug, name in seen_li + vc + [(c[0], c[1], None) for c in pool["candidates"]]:
         key = (kind, slug.lower())
-        if kind not in ats.FETCHERS or key in boards or key in seen or (name and norm(name) in names) or not due(kind, slug):
+        if (kind not in ats.FETCHERS and kind != "site") or key in boards or key in seen or (name and norm(name) in names) or not due(kind, slug):
             continue
         seen.add(key)
         todo.append((kind, slug, name))
