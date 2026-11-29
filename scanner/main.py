@@ -1,5 +1,6 @@
 """Run one scan: collect jobs from every source, keep relevant ones, score new ones, write docs/data/jobs.json."""
 import argparse
+import time
 import json
 import re
 import logging
@@ -23,6 +24,8 @@ ARCHIVE_FIELDS = ("title", "company", "url", "location", "score", "first_seen", 
 ARCHIVE_FILE = DATA / "archive.json"  # every job ever listed, so marks like "applied" outlive the listing
 KEEP_DAYS = 30          # drop jobs not seen for this long
 MAX_SCORE_PER_RUN = 300  # safety cap on Claude calls per run
+SCORE_UNTIL_MINUTES = 32  # stop scoring this long after the run started (the rest waits for the next run),
+STARTED = time.monotonic()  # so results are always saved before the workflow's time limit
 RECHECK_PER_RUN = 200    # stored jobs re-read for a years requirement per run
 
 
@@ -112,7 +115,10 @@ def collect(cfg, with_linkedin: bool):
     jobs += _safe("Remote companies", remote.fetch_all, cfg.get("remote_companies", []), cache)
 
     if with_linkedin:
-        jobs += _safe("LinkedIn", linkedin.fetch_queries, cfg.get("linkedin_queries", []))
+        # LinkedIn searches cover the last 24 hours, so each run reads half the queries (alternating by hour):
+        # every query still runs every two hours, and a run stays well inside the workflow's time limit.
+        half = datetime.now(timezone.utc).hour % 2
+        jobs += _safe("LinkedIn", linkedin.fetch_queries, (cfg.get("linkedin_queries", []) or [])[half::2])
         jobs += _safe("LinkedIn remote", linkedin.fetch_remote_queries, cfg.get("linkedin_remote_queries", []))
 
     CACHE_FILE.write_text(json.dumps(cache, indent=1, ensure_ascii=False, sort_keys=True))
@@ -257,7 +263,7 @@ def main():
             continue
         if j.source.startswith("vc:") and j.company.lower() in direct_companies:
             continue  # the company's own board has it (or it's closed); see below
-        if scored >= MAX_SCORE_PER_RUN:
+        if scored >= MAX_SCORE_PER_RUN or time.monotonic() - STARTED > SCORE_UNTIL_MINUTES * 60:
             continue  # picked up next run
         if j.source == "linkedin" and not j.description:
             linkedin.fetch_description(j)
