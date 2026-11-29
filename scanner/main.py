@@ -176,6 +176,20 @@ def _dedupe(jobs):
     return out
 
 
+SEEN_COMPANIES = DATA / "seen_companies.json"
+
+
+def _remember_companies(found, today):
+    """Companies whose Israeli jobs turned up on LinkedIn; the daily growth run looks for their own job boards."""
+    seen = load_json(SEEN_COMPANIES, {})
+    for j in found:
+        if j.source == "linkedin" and j.company and not j.extra.get("remote"):
+            e = seen.setdefault(j.company.strip(), {"first": today, "jobs": 0})
+            e["last"] = today
+            e["jobs"] = e.get("jobs", 0) + 1
+    SEEN_COMPANIES.write_text(json.dumps(seen, indent=1, ensure_ascii=False, sort_keys=True))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--linkedin", choices=["auto", "yes", "no"], default="auto",
@@ -200,6 +214,7 @@ def main():
             existing[j["id"]] = j
 
     found = collect(cfg, with_li)
+    _remember_companies(found, now.date().isoformat())
     log.info("Collected %d jobs in Israel", len(found))
 
     relevant, seen_ids = [], set()

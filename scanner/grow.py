@@ -2,7 +2,8 @@
 
 1. Candidates: job boards seen in the public Common Crawl index (Comeet, Greenhouse, Lever, Ashby,
    Workable; harvested once a week into growth/pool.json) plus company boards found in the VC
-   portfolio boards (docs/data/discovered.json).
+   portfolio boards (docs/data/discovered.json), and boards guessed from the names of companies seen
+   hiring in Israel on LinkedIn (docs/data/seen_companies.json, checked first).
 2. Each new candidate's board is fetched. It qualifies only with at least one opening in Israel,
    or a remote opening that can be done from Israel.
 3. Claude sorts the qualifying companies into high-tech / fintech / gaming / other; "other"
@@ -143,8 +144,29 @@ def _open_to_israel(loc):
     return bool(REMOTE_WORDS.search(loc) and eligible(loc) and ELIGIBLE.search(loc) and not NOT_ISRAEL.search(loc))
 
 
+def _linkedin_guesses():
+    """Companies seen hiring in Israel on LinkedIn (docs/data/seen_companies.json, written by each scan):
+    their board on Greenhouse / Ashby / Lever / Workable usually carries the company name as its slug."""
+    out = []
+    for name in _load(ROOT / "docs" / "data" / "seen_companies.json", {}):
+        base = re.sub(r"\b(ltd|inc|llc|technologies|technology|group|israel|labs?|ai|io|hq|™|®)\b\.?", " ", name, flags=re.I)
+        words = re.findall(r"[a-z0-9]+", unquote(base).lower())
+        if not words:
+            continue
+        slugs = {"".join(words), "-".join(words)}
+        for kind in ("greenhouse", "ashby", "lever", "workable"):
+            out += [(kind, s, name + GUESS_MARK) for s in sorted(slugs)]
+    return out
+
+
+GUESS_MARK = " \u2063"  # marks a board whose slug was guessed from a LinkedIn company name
+
+
 def check(item):
     kind, slug, name = item
+    guessed = bool(name and name.endswith(GUESS_MARK))
+    if guessed:
+        name = name[: -len(GUESS_MARK)]
     try:
         jobs = ats.FETCHERS[kind](slug, name or slug) or []
     except Exception:
@@ -154,6 +176,8 @@ def check(item):
     vague = kind in ("bamboohr", "breezy", "recruitee")
     il = [j for j in jobs if in_israel(j.location) and not (vague and j.location.strip() == "Israel")]
     rem = [j for j in jobs if _open_to_israel(j.location) and not in_israel(j.location)]
+    if guessed:
+        rem = []  # a guessed slug may be another company with the same name; only Israeli openings count
     if not il and not rem:
         return None
     name = name or _name(kind, slug) or re.sub(r"[-_]+", " ", unquote(slug.split("/")[0])).title()
@@ -228,6 +252,7 @@ def main():
             done += read
             POOL.write_text(json.dumps(pool, ensure_ascii=False))  # an hour of crawling; keep it even if a later step fails
     vc = [(v[0], v[1], n) for n, v in _load(ROOT / "docs" / "data" / "discovered.json", {}).items()]
+    seen_li = _linkedin_guesses()
 
     boards, names = _known()
     checked = pool.setdefault("checked", {})
@@ -238,7 +263,7 @@ def main():
 
     todo, seen = [], set()
     # VC portfolio companies first (known tech companies with Israeli ties), then the crawl pool.
-    for kind, slug, name in vc + [(c[0], c[1], None) for c in pool["candidates"]]:
+    for kind, slug, name in seen_li + vc + [(c[0], c[1], None) for c in pool["candidates"]]:
         key = (kind, slug.lower())
         if kind not in ats.FETCHERS or key in boards or key in seen or (name and norm(name) in names) or not due(kind, slug):
             continue
