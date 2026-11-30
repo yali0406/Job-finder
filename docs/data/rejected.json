@@ -1,22 +1,4 @@
 {
- "aee0106096b4eb03": {
-  "title": "Data Analyst - Pioneer",
-  "company": "Veeva Crossix",
-  "reason": "3+ years",
-  "at": "2026-10-31T15:17:16+00:00"
- },
- "df8427b80bf15a9d": {
-  "title": "DevOps Engineer",
-  "company": "Connecteam",
-  "reason": "3+ years",
-  "at": "2026-10-31T15:17:16+00:00"
- },
- "bbfa46cbbec1d216": {
-  "title": "Data Scientist, Product Analytics",
-  "company": "Meta",
-  "reason": "6+ years",
-  "at": "2026-10-31T15:17:16+00:00"
- },
  "f8355f1e5983d75f": {
   "title": "Enterprise PLM Project Manager",
   "company": "EY",
@@ -12166,5 +12148,23 @@
   "company": "OPSWAT",
   "reason": "5+ years",
   "at": "2026-11-30T15:17:14+00:00"
+ },
+ "e118905e83ffe385": {
+  "title": "DevOps Engineer",
+  "company": "MeteorOps",
+  "reason": "5+ years",
+  "at": "2026-11-30T16:17:15+00:00"
+ },
+ "88a353d5046ffc76": {
+  "title": "System Integration Engineer, Nitro Team",
+  "company": "Annapurna Labs",
+  "reason": "5+ years",
+  "at": "2026-11-30T16:17:15+00:00"
+ },
+ "a0d702550c3426e7": {
+  "title": "System Integration Engineer",
+  "company": "Elbit Systems Israel",
+  "reason": "3+ years",
+  "at": "2026-11-30T16:17:15+00:00"
  }
 }
