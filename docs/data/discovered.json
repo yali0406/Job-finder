@@ -151,10 +151,6 @@
   "comeet",
   "cynet/33.00D"
  ],
- "CytoReason": [
-  "comeet",
-  "cytoreason/16.002"
- ],
  "D-Fend Solutions": [
   "lever",
   "d-fendsolutions"
@@ -462,6 +458,10 @@
  "Rylo": [
   "comeet",
   "rylo/D8.007"
+ ],
+ "Scala Biodesign": [
+  "comeet",
+  "groveventures/5A.002"
  ],
  "ScaleOps": [
   "greenhouse",
