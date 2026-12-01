@@ -12460,5 +12460,35 @@
   "company": "Check Point Software",
   "reason": "duplicate of another listing",
   "at": "2026-12-01T18:17:18+00:00"
+ },
+ "919799133592d7c7": {
+  "title": "Social Media - B2B Tech Leadership",
+  "company": "Zyg",
+  "reason": "startup role, weak fit (12)",
+  "at": "2026-12-01T19:17:16+00:00"
+ },
+ "1ad536049cc3090f": {
+  "title": "Operations Evaluator - Domain Expert",
+  "company": "Mercor",
+  "reason": "5+ years",
+  "at": "2026-12-01T19:17:16+00:00"
+ },
+ "352cf69405a5fa60": {
+  "title": "SRE Evaluator - Incident Management",
+  "company": "Mercor",
+  "reason": "5+ years",
+  "at": "2026-12-01T19:17:16+00:00"
+ },
+ "1ffe15bced9c3f40": {
+  "title": "Priority Project Manager JB-5555",
+  "company": "Recruitx",
+  "reason": "3+ years",
+  "at": "2026-12-01T19:17:16+00:00"
+ },
+ "479f374603856b7f": {
+  "title": "Site Reliability Engineer",
+  "company": "Ingenio",
+  "reason": "3+ years",
+  "at": "2026-12-01T19:17:16+00:00"
  }
 }
