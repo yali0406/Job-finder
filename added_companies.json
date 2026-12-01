@@ -1726,5 +1726,37 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-11-29"
+ },
+ {
+  "name": "Scala Biodesign",
+  "ats": "comeet",
+  "slug": "groveventures/5A.002",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "LTX.io",
+  "ats": "greenhouse",
+  "slug": "ltx",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "NoTraffic",
+  "ats": "comeet_api",
+  "slug": "1A.00F|A1F46D91E5D46D9329B287C0287CA1FA1F",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Pulsenmore",
+  "ats": "comeet_api",
+  "slug": "68.00B|86B328232824358194110D61941435810D60",
+  "sector": "fintech",
+  "remote_only": false,
+  "added": "2026-12-01"
  }
 ]

@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-01",
+ "checked": 1220,
+ "qualified": 4,
+ "added": [
+  {
+   "name": "Scala Biodesign",
+   "ats": "comeet",
+   "slug": "groveventures/5A.002",
+   "israel_jobs": 6,
+   "remote_jobs": 0,
+   "titles": [
+    "Rite - Full Stack Developer",
+    "Rite - Structural Engineer - AlgOps",
+    "Rite- Algorithm Developer",
+    "Rite-Site Engineer - CS",
+    "Scala Biodesign - Marketing Lead",
+    "Scala Biodesign - Marketing Lead"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "LTX.io",
+   "ats": "greenhouse",
+   "slug": "ltx",
+   "israel_jobs": 5,
+   "remote_jobs": 0,
+   "titles": [
+    "AI Creative Designer",
+    "Commercial Operations Analyst",
+    "Gardener",
+    "Research Scientist - Audiovisual Understanding, Model Foundations",
+    "Senior Applied Researcher "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "NoTraffic",
+   "ats": "comeet_api",
+   "slug": "1A.00F|A1F46D91E5D46D9329B287C0287CA1FA1F",
+   "israel_jobs": 4,
+   "remote_jobs": 0,
+   "titles": [
+    "Director of Talent Acquisition",
+    "General Counsel",
+    "Product Security Lead",
+    "Senior Full Stack Developer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Pulsenmore",
+   "ats": "comeet_api",
+   "slug": "68.00B|86B328232824358194110D61941435810D60",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Assistant Controller",
+    "FP&A",
+    "נציג/ת מכירות ( טלפוניות ופרונטליות) וליווי לקוחות"
+   ],
+   "sector": "fintech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 0,
+ "generated": "2026-12-01T04:44:52+00:00"
+}
