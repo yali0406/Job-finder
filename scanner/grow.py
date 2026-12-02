@@ -175,9 +175,14 @@ SITE_PATTERNS = [
 
 def _site_board(word):
     """Finds the job board behind a company's own careers page: <word>.com/.ai/.io/.co.il, /careers first."""
+    if not 2 <= len(word) <= 40:  # a long company name is no domain (and breaks URL parsing)
+        return None
     for tld in ("com", "ai", "io", "co.il"):
         for path in ("/careers/", "/"):
-            r = get(f"https://{word}.{tld}{path}", timeout=15, retries=0)
+            try:
+                r = get(f"https://{word}.{tld}{path}", timeout=15, retries=0)
+            except Exception:
+                r = None
             if r is None or r.status_code != 200:
                 if path == "/careers/" and r is None:
                     break  # no such site
@@ -198,7 +203,10 @@ def check(item):
     if guessed:
         name = name[: -len(GUESS_MARK)]
     if kind == "site":
-        found = _site_board(slug)
+        try:
+            found = _site_board(slug)
+        except Exception:
+            found = None
         if not found:
             return None
         kind, slug = found
