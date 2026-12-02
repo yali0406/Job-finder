@@ -1,10 +1,4 @@
 {
- "c7f4b7ea5eaa2856": {
-  "title": "Security Data Analyst",
-  "company": "Claroty",
-  "reason": "3+ years",
-  "at": "2026-11-02T20:17:18+00:00"
- },
  "ddd0b4bdc85ca71f": {
   "title": "Enterprise PMO Manager",
   "company": "Enlight Renewable Energy Ltd (ENLT)",
@@ -12532,5 +12526,11 @@
   "company": "Nava PBC",
   "reason": "3+ years",
   "at": "2026-12-02T19:17:18+00:00"
+ },
+ "0734814cdae9da49": {
+  "title": "Forward Deployed Engineer (FDE)",
+  "company": "Vega",
+  "reason": "startup role, weak fit (22)",
+  "at": "2026-12-02T20:17:21+00:00"
  }
 }
