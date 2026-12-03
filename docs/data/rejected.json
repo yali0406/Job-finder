@@ -1,22 +1,4 @@
 {
- "a1bd7691bfa8a0de": {
-  "title": "Technical Program Manager – AI Division",
-  "company": "Hillcrest Labs, acquired by CEVA",
-  "reason": "8+ years",
-  "at": "2026-11-03T06:17:17+00:00"
- },
- "b302978b79989d1e": {
-  "title": "Operations & Administration Manager",
-  "company": "ORNA RAZ NORKIN",
-  "reason": "3+ years",
-  "at": "2026-11-03T06:17:17+00:00"
- },
- "53b9579185e3b3fa": {
-  "title": "Security Data Analyst",
-  "company": "Claroty",
-  "reason": "3+ years",
-  "at": "2026-11-03T06:17:17+00:00"
- },
  "6cccb490feb98279": {
   "title": "Treasury Analyst",
   "company": "Check Point",
@@ -12562,5 +12544,65 @@
   "company": "AM53 Tech Recruitment",
   "reason": "5+ years",
   "at": "2026-12-03T05:17:18+00:00"
+ },
+ "61c38f33bbb0ae5d": {
+  "title": "IT Product Manager",
+  "company": "Affirm",
+  "reason": "5+ years",
+  "at": "2026-12-03T06:17:30+00:00"
+ },
+ "6eaa5eca68b14ca4": {
+  "title": "Customer Success Business Operations Manager",
+  "company": "Dropbox",
+  "reason": "3+ years",
+  "at": "2026-12-03T06:17:30+00:00"
+ },
+ "32aad4394bf94121": {
+  "title": "HR Operations Manager & Austria Trade Law Representative",
+  "company": "Justworks",
+  "reason": "3+ years",
+  "at": "2026-12-03T06:17:30+00:00"
+ },
+ "89fbcab94fce3c8e": {
+  "title": "Product Manager, Ecosystem Relevance",
+  "company": "Reddit",
+  "reason": "5+ years",
+  "at": "2026-12-03T06:17:30+00:00"
+ },
+ "c8a7b97bbd94cf1a": {
+  "title": "Integration Engineer (Metronome)",
+  "company": "Stripe",
+  "reason": "5+ years",
+  "at": "2026-12-03T06:17:30+00:00"
+ },
+ "319acd0be0129943": {
+  "title": "Integration Engineer (Chicago)",
+  "company": "Stripe",
+  "reason": "4+ years",
+  "at": "2026-12-03T06:17:30+00:00"
+ },
+ "1e271692486dc5f7": {
+  "title": "Phone Numbers Operations Specialist 2",
+  "company": "Twilio",
+  "reason": "4+ years",
+  "at": "2026-12-03T06:17:30+00:00"
+ },
+ "3654139c842dbccd": {
+  "title": "Marketing Insights Analyst, Growth Marketing",
+  "company": "Coinbase",
+  "reason": "4+ years",
+  "at": "2026-12-03T06:17:30+00:00"
+ },
+ "fc96102cadf02569": {
+  "title": "IT Systems Engineer, Client Platform Engineer, ChromeOS",
+  "company": "Anthropic",
+  "reason": "5+ years",
+  "at": "2026-12-03T06:17:30+00:00"
+ },
+ "815c109b1cd9749d": {
+  "title": "Data Analyst",
+  "company": "JCI Quatre Bornes - Mauritius",
+  "reason": "3+ years",
+  "at": "2026-12-03T06:17:30+00:00"
  }
 }
