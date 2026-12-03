@@ -1814,5 +1814,37 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-02"
+ },
+ {
+  "name": "Biolojic Design, Ltd.",
+  "ats": "comeet",
+  "slug": "biolojicdesign/7B.006",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-03"
+ },
+ {
+  "name": "Ashley Digital",
+  "ats": "greenhouse",
+  "slug": "ashleydigital",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-03"
+ },
+ {
+  "name": "Aitech Systems",
+  "ats": "comeet_api",
+  "slug": "88.004|88433183B9C110844204CA43318033180",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-03"
+ },
+ {
+  "name": "KayHut",
+  "ats": "comeet_api",
+  "slug": "F0.00B|FB3EC1F66DD6DD01F62F12F1FB",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-03"
  }
 ]

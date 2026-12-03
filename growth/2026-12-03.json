@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-03",
+ "checked": 956,
+ "qualified": 4,
+ "added": [
+  {
+   "name": "Biolojic Design, Ltd.",
+   "ats": "comeet",
+   "slug": "biolojicdesign/7B.006",
+   "israel_jobs": 8,
+   "remote_jobs": 0,
+   "titles": [
+    "Biochemistry Researcher",
+    "Bookkeeper",
+    "Computational Biologist",
+    "Junior Lab Operation Technician",
+    "Molecular Biology Researcher",
+    "Ph.D. Scientist - Immunology",
+    "R&D Researcher",
+    "Senior Project Manager / PMO"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Ashley Digital",
+   "ats": "greenhouse",
+   "slug": "ashleydigital",
+   "israel_jobs": 7,
+   "remote_jobs": 0,
+   "titles": [
+    "Backend Tech Lead ",
+    "DevOps Engineer",
+    "Fullstack Engineer ",
+    "Fullstack Engineer ",
+    "Product Designer",
+    "Senior Product Manager",
+    "Senior Product Manager "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Aitech Systems",
+   "ats": "comeet_api",
+   "slug": "88.004|88433183B9C110844204CA43318033180",
+   "israel_jobs": 4,
+   "remote_jobs": 0,
+   "titles": [
+    "Configuration Control Engineer (Electronics & NPI)",
+    "Electronics Testing & Integration Technician – Evening Shift",
+    "Hardware Verification & Validation Engineer",
+    "Testing Technician"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "KayHut",
+   "ats": "comeet_api",
+   "slug": "F0.00B|FB3EC1F66DD6DD01F62F12F1FB",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Embedded Systems Vulnerability Researcher",
+    "Senior Backend Engineer – AI Platform"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 0,
+ "generated": "2026-12-03T02:06:12+00:00"
+}
