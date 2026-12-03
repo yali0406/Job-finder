@@ -1,58 +1,4 @@
 {
- "7e6f5f1fc1b9a306": {
-  "title": "Data & AI Product Manager (1008142)",
-  "company": "Elad Software Systems",
-  "reason": "3+ years",
-  "at": "2026-11-03T09:17:25+00:00"
- },
- "2ebbd54db399ce6f": {
-  "title": "System Analyst",
-  "company": "Shavit Software",
-  "reason": "3+ years",
-  "at": "2026-11-03T09:17:25+00:00"
- },
- "1cdfc7b3c4db37ae": {
-  "title": "System Analyst",
-  "company": "Asperii",
-  "reason": "5+ years",
-  "at": "2026-11-03T09:17:25+00:00"
- },
- "a591d23e97ce5a99": {
-  "title": "Product Operations",
-  "company": "Quantum Machines",
-  "reason": "5+ years",
-  "at": "2026-11-03T09:17:25+00:00"
- },
- "15d7f7dc3eea2910": {
-  "title": "Data Analyst",
-  "company": "Gotfriends",
-  "reason": "5+ years",
-  "at": "2026-11-03T09:17:25+00:00"
- },
- "cf2fd03386a1eca3": {
-  "title": "Business Analyst",
-  "company": "AvaTrade",
-  "reason": "4+ years",
-  "at": "2026-11-03T09:17:25+00:00"
- },
- "4b2e3b3ba85873de": {
-  "title": "DevOps Engineer",
-  "company": "PurePeak Ltd.",
-  "reason": "4+ years",
-  "at": "2026-11-03T09:17:25+00:00"
- },
- "8839150d767df68f": {
-  "title": "Cloud Infrastructure Engineer (37567)",
-  "company": "מרטנס | Mertens – מקבוצת מלם תים",
-  "reason": "3+ years",
-  "at": "2026-11-03T09:17:25+00:00"
- },
- "2b5ebea808a4d567": {
-  "title": "Product Manager",
-  "company": "Menora Mivtachim Group",
-  "reason": "3+ years",
-  "at": "2026-11-03T09:17:25+00:00"
- },
  "d602730da62fe4c3": {
   "title": "ML Ops Engineer",
   "company": "Island",
@@ -12706,5 +12652,107 @@
   "company": "SQLink Group",
   "reason": "5+ years",
   "at": "2026-12-03T09:17:23+00:00"
+ },
+ "2848317675eb09e9": {
+  "title": "AI Product Manager Expert, SAP Quality Management (f/m/d)",
+  "company": "SAP Labs Israel",
+  "reason": "7+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "bb6a22f250ba8d25": {
+  "title": "Program Manager",
+  "company": "Claroty",
+  "reason": "5+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "2e49bb9d2469b143": {
+  "title": "Sales operations at an International Technology Company",
+  "company": "Manpower Israel",
+  "reason": "3+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "402d6fe0b0dc6ad0": {
+  "title": "Program Manager",
+  "company": "Claroty",
+  "reason": "5+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "7a796c44b17da9c6": {
+  "title": "Program Manager",
+  "company": "Claroty for Healthcare",
+  "reason": "5+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "c15f396c0eb11d95": {
+  "title": "Project Manager / PMO",
+  "company": "Biolojic Design, Ltd.",
+  "reason": "7+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "25b8d52cbf31942e": {
+  "title": "Financial Analyst- Manufacturing- כלכלנ.ית מפעל",
+  "company": "Arbex",
+  "reason": "3+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "151196598ea6e403": {
+  "title": "24274 - SRE Engineer",
+  "company": "QualityAI",
+  "reason": "7+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "9fe8e31dd0972039": {
+  "title": "Digital System Analyst",
+  "company": "Software AG Israel",
+  "reason": "4+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "4ea0464094ebaece": {
+  "title": "Solutions Engineer",
+  "company": "Keysight Technologies",
+  "reason": "8+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "cb66d78bb3a32ae5": {
+  "title": "Commercial Project Manager כלכלן/ית בקרה תקציבית לפרוייקטים",
+  "company": "Siemens Energy",
+  "reason": "5+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "820080633c846b05": {
+  "title": "DevOps Engineer",
+  "company": "abra open source",
+  "reason": "3+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "2c71ca4e9ff853aa": {
+  "title": "System Analyst",
+  "company": "Compie Technologies",
+  "reason": "3+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "859ca3ac14ccf86e": {
+  "title": "Construction Project Manager",
+  "company": "Intel",
+  "reason": "4+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "abb9fdd6de4b92d1": {
+  "title": "Digital Product Manager",
+  "company": "Shavit Software",
+  "reason": "5+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "ff06bb69bc661389": {
+  "title": "IT Project Manager | SAP & Core Systems",
+  "company": "Log-On Software",
+  "reason": "5+ years",
+  "at": "2026-12-03T10:17:19+00:00"
+ },
+ "de18a2eed5e0449e": {
+  "title": "PROJECT MANAGER",
+  "company": "WAXMAN GROUP",
+  "reason": "7+ years",
+  "at": "2026-12-03T10:17:19+00:00"
  }
 }
