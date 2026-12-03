@@ -1,64 +1,4 @@
 {
- "68e330765afea694": {
-  "title": "Project Manager - HMO",
-  "company": "TriEdge Investments",
-  "reason": "5+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
- "a38c6fcd08cf6546": {
-  "title": "DATA & AI PRODUCT MANAGER",
-  "company": "Aqurate Data",
-  "reason": "3+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
- "c4e49547783d3f1d": {
-  "title": "24276 - TVC Procurement Owner & Expenses Analyst",
-  "company": "QualityAI",
-  "reason": "5+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
- "130af9520e4eaea1": {
-  "title": "Technology Project Manager",
-  "company": "CodeValue",
-  "reason": "3+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
- "f5f476b332a17a59": {
-  "title": "DevOps Engineer",
-  "company": "Buildots",
-  "reason": "5+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
- "6a6b31a280842d09": {
-  "title": "DevOps Engineer",
-  "company": "Claroty",
-  "reason": "6+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
- "4427fcdaa1f3644c": {
-  "title": "Product Manager- Avon.AI",
-  "company": "Pagaya",
-  "reason": "3+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
- "2fafaf0dce6fe71f": {
-  "title": "Technical Product Manager, Detection Engineering",
-  "company": "Fig Security",
-  "reason": "5+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
- "646dc3cc49aa0fbc": {
-  "title": "Product Manager, Platform Experience",
-  "company": "Huskeys",
-  "reason": "3+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
- "4d34038632324d1b": {
-  "title": "Group Product Manager, Waze",
-  "company": "Google",
-  "reason": "10+ years",
-  "at": "2026-11-03T18:17:38+00:00"
- },
  "0658c4326f0e10c5": {
   "title": "Data Platform Engineer",
   "company": "Claroty",
@@ -12934,5 +12874,95 @@
   "company": "PepsiCo",
   "reason": "5+ years",
   "at": "2026-12-03T18:17:14+00:00"
+ },
+ "0c813745f0217ef2": {
+  "title": "Salesforce Developer / Support Analyst",
+  "company": "Pantheon",
+  "reason": "4+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "0ecfedec2ce32141": {
+  "title": "Manager, Center & AI Operations",
+  "company": "GE HealthCare",
+  "reason": "6+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "552cac1d68432438": {
+  "title": "Clinical Epic Applications Analyst",
+  "company": "Aurora Healthcare",
+  "reason": "4+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "ca157be35782f3e6": {
+  "title": "Site Reliability Engineer - SWE",
+  "company": "RevenueCat",
+  "reason": "5+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "52a70405a18186c8": {
+  "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+  "company": "Dropbox",
+  "reason": "8+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "be651c40c2dba417": {
+  "title": "Associate Risk Operations Analyst",
+  "company": "Tebra",
+  "reason": "3+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "fdd32cd43f96bdd8": {
+  "title": "QA Analyst, Keeper App (Backend & Platform)",
+  "company": "Keeper Security",
+  "reason": "3+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "3a9d8e718adb1fb8": {
+  "title": "Engineering Program Manager",
+  "company": "Ping Identity",
+  "reason": "5+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "932d53e9ec0a4b20": {
+  "title": "QA Analyst, Console",
+  "company": "Keeper Security",
+  "reason": "3+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "ea06a7910174da38": {
+  "title": "Operations Manager",
+  "company": "Coinbase",
+  "reason": "10+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "60e4b2c081de9828": {
+  "title": "Payroll Analyst II, Americas",
+  "company": "Pinterest",
+  "reason": "4+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "4ee34978e59d9195": {
+  "title": "Business Development Manager, New Retail Partnerships",
+  "company": "Instacart",
+  "reason": "5+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "be763432d9c046bf": {
+  "title": "Data Scientist, Enterprise Analytics",
+  "company": "GitLab",
+  "reason": "3+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "0187b91c10dca230": {
+  "title": "Legal Operations Specialist",
+  "company": "Supabase",
+  "reason": "4+ years",
+  "at": "2026-12-03T19:17:18+00:00"
+ },
+ "1464951eda87cde0": {
+  "title": "Experienced Data Project Manager",
+  "company": "Mobileye",
+  "reason": "5+ years",
+  "at": "2026-12-03T19:17:18+00:00"
  }
 }
