@@ -125,6 +125,7 @@ linkedin_queries:
   - "Gambit Security"
   - "Limy AI"
   - "Charm Security"
+  - "Atera"  # its Comeet board sits behind a bot block
   # large Israeli employers with no public job board of their own
   - "comblack"
   - "Logica-IT"
