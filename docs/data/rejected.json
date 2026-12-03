@@ -1,82 +1,4 @@
 {
- "a11b2f9f35a0017a": {
-  "title": "Information Systems Analyst- 3997",
-  "company": "Gefen Recruitment (גפן השמות)",
-  "reason": "3+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "fec7073a565fd40f": {
-  "title": "Customer Order Operations & Logistics Coordinator",
-  "company": "Flight Medical Innovations Ltd.",
-  "reason": "5+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "d229ffa2bce2d645": {
-  "title": "Business Analyst",
-  "company": "Yanolja Go Global",
-  "reason": "3+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "5ee9e368cf0f64ee": {
-  "title": "Data Analyst | Data Team",
-  "company": "Miggo Security",
-  "reason": "5+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "b25cb31cea46376c": {
-  "title": "Platform Engineer",
-  "company": "DriveNets",
-  "reason": "3+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "7a981a4bf8ea4eba": {
-  "title": "IT Devops Engineer",
-  "company": "DriveNets",
-  "reason": "5+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "ceb655b8eeb37749": {
-  "title": "IT DevOps Engineer",
-  "company": "DriveNets",
-  "reason": "5+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "8f378f47b11e5f6d": {
-  "title": "Qlik Sense Developer End-to-End BI Projects",
-  "company": "ONE datAI",
-  "reason": "5+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "fbd9e8bce990a302": {
-  "title": "Data Product Analyst",
-  "company": "Harel Insurance & Finance",
-  "reason": "4+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "9e0dcd5a5f898e64": {
-  "title": "Product Manager",
-  "company": "Navina",
-  "reason": "3+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "ae7eec98993e13ed": {
-  "title": "Product Manager",
-  "company": "Houzz",
-  "reason": "3+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "0b1c9b9cab30ff80": {
-  "title": "Quality and Regulation Project Manager JB-4143",
-  "company": "Recruitx",
-  "reason": "10+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
- "6e9bfaa7f428eed3": {
-  "title": "Product Manager",
-  "company": "Silverfort",
-  "reason": "3+ years",
-  "at": "2026-11-03T15:17:18+00:00"
- },
  "68d84c40df5bd8ee": {
   "title": "Events Operations Specialist - Temporary Position (6 months)",
   "company": "Perimeter 81",
@@ -12868,5 +12790,95 @@
   "company": "Candex",
   "reason": "duplicate of another listing",
   "at": "2026-12-03T14:17:29+00:00"
+ },
+ "a86b1e0b45883a34": {
+  "title": "DevOps Engineer",
+  "company": "Connecteam",
+  "reason": "3+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "4b53427a2454129d": {
+  "title": "Backend Engineer",
+  "company": "ShieldFC",
+  "reason": "startup role, weak fit (12)",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "c7d69632d41ed740": {
+  "title": "Cardiovascular Program Manager",
+  "company": "Intuitive",
+  "reason": "10+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "f327dea6beba4af4": {
+  "title": "Implementation Manager (w/d/m) – B2B SaaS",
+  "company": "Sunhat GmbH",
+  "reason": "3+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "0f9684d727331e7f": {
+  "title": "Systems Software Engineer - Machine Learning Ops",
+  "company": "Alignerr",
+  "reason": "5+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "58850d3cd9e6f2cd": {
+  "title": "Rail BI Advisor",
+  "company": "Pantheon",
+  "reason": "3+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "d0c6afac3b001b9d": {
+  "title": "Program Management Advisor, Clinical Operations – EviCore – Remote",
+  "company": "The Cigna Group",
+  "reason": "8+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "67ab0719d1c07f42": {
+  "title": "JB-1301 Manager Business Development, Venezuela and South America",
+  "company": "",
+  "reason": "5+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "f6d634cc2a2d0eed": {
+  "title": "Operations & Maintenance Consultant",
+  "company": "Electra",
+  "reason": "3+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "0e17263896b831b2": {
+  "title": "AI Solutions Engineer",
+  "company": "Confidential Company",
+  "reason": "6+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "956abb91c64770dc": {
+  "title": "Databricks / BI developer",
+  "company": "Nogamy",
+  "reason": "4+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "b3d21a86e8447ba3": {
+  "title": "BI Engineer",
+  "company": "Facetune",
+  "reason": "3+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "e3f8b7f00fc60164": {
+  "title": "Digital System Analyst",
+  "company": "Nogamy",
+  "reason": "3+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "c8ad6ed9f4af80ac": {
+  "title": "Technical Product Manager - Security",
+  "company": "Guardio",
+  "reason": "5+ years",
+  "at": "2026-12-03T15:17:28+00:00"
+ },
+ "9b971466f51bb5fa": {
+  "title": "People Operations Specialist",
+  "company": "Gett",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-03T15:17:28+00:00"
  }
 }
