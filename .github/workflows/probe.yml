@@ -7,28 +7,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
-      - run: pip install -q -r requirements.txt
+      - run: npm i playwright@1.48.2 && npx playwright install --with-deps chromium
       - run: |
-          python - <<'PY'
-          from scanner import grow
-          from scanner.sources import ats
-          from scanner.match import prefilter
-          from scanner.common import in_israel, get
-          import re
-          print("RES site", grow._site_board("atera"))
-          for k in ("greenhouse","ashby","lever","workable","comeet"):
-              pass
-          for u in ("https://www.atera.com/careers/","https://www.atera.com/careers","https://www.atera.com/about/careers/"):
-              r=get(u,retries=0)
-              if r is not None:
-                  print("RES",u,r.status_code, sorted(set(re.findall(r'(comeet[\w./-]{0,60}|greenhouse\.io/[\w-]+|ashbyhq\.com/[\w.-]+|lever\.co/[\w-]+|workable\.com/[\w-]+|"comeet_uid":"[^"]+"|"comeet_token":"[^"]+")',r.text)))[:8])
-          for k,s in [("greenhouse","atera"),("ashby","atera"),("lever","atera"),("workable","atera")]:
-              js=ats.FETCHERS[k](s,"Atera") or []
-              if js: print("RES ats",k,len(js))
-          f=grow._site_board("atera")
-          if f:
-              for j in ats.FETCHERS[f[0]](f[1],"Atera") or []: print("RES job", j.title,"|",j.location,"|",prefilter(j))
-          PY
+          cat > t.js <<'JS'
+          const { chromium } = require('playwright');
+          (async () => {
+            const b = await chromium.launch(); const p = await (await b.newContext({userAgent:'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'})).newPage();
+            const seen = new Set();
+            p.on('request', r => { const u = r.url(); if (/comeet|greenhouse|lever\.co|ashby|workable|bamboo|breezy|smartrecruiters|hibob|teamtailor|jobs|career/i.test(u) && !seen.has(u)) { seen.add(u); console.log('RES req', u.slice(0, 200)); } });
+            const resp = await p.goto('https://www.atera.com/careers/', {waitUntil: 'networkidle', timeout: 60000}).catch(e => null);
+            console.log('RES status', resp && resp.status());
+            await p.waitForTimeout(5000);
+            const html = await p.content();
+            const m = html.match(/comeet_(uid|token)["']?\s*[:=]\s*["'][^"']+/gi); console.log('RES comeet', m);
+            const links = await p.$$eval('a', as => as.map(a => a.href).filter(h => /comeet|greenhouse|lever|ashby|workable|position|job/i.test(h)));
+            console.log('RES links', JSON.stringify([...new Set(links)].slice(0, 15)));
+            await b.close();
+          })();
+          JS
+          node t.js
