@@ -1,22 +1,4 @@
 {
- "1a464e263c9e019b": {
-  "title": "Treasury Analyst",
-  "company": "Perimeter 81",
-  "reason": "4+ years",
-  "at": "2026-11-03T21:17:26+00:00"
- },
- "fb38a0eecc32c70c": {
-  "title": "Pharmaceutical Operations Manager",
-  "company": "SK Pharma",
-  "reason": "3+ years",
-  "at": "2026-11-03T21:17:26+00:00"
- },
- "261718e085c7c9c4": {
-  "title": "Federal Budget Analyst",
-  "company": "micro1",
-  "reason": "5+ years",
-  "at": "2026-11-04T04:17:17+00:00"
- },
  "44fec5d0d616a22b": {
   "title": "Program & Operations Manager- CEO's Office",
   "company": "monday.com",
@@ -12976,5 +12958,71 @@
   "company": "Intermedia Intelligent Communications",
   "reason": "4+ years",
   "at": "2026-12-03T21:17:22+00:00"
+ },
+ "0855d3e9259e2c01": {
+  "title": "BI Engineer",
+  "company": "Facetune",
+  "reason": "3+ years",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "7a2df7d01b40d255": {
+  "title": "Controller",
+  "company": "Particula",
+  "reason": "startup role, weak fit (10)",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "de9cb39bfcc820fa": {
+  "title": "People Operations Specialist (IC2–IC3)",
+  "company": "Sourcegraph",
+  "reason": "4+ years",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "70aa58023e674f36": {
+  "title": "System Analyst Core Systems",
+  "company": "Nogamy",
+  "reason": "3+ years",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "4ba2f82786864c90": {
+  "title": "Technical Project Manager",
+  "company": "comblack",
+  "reason": "4+ years",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "cb94c497f50ee65b": {
+  "title": "Project Manager",
+  "company": "Chile Business Apartments",
+  "reason": "5+ years",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "23386f5266717489": {
+  "title": "Commercial Project Manager כלכלן/ית בקרה תקציבית לפרוייקטים",
+  "company": "Omterra",
+  "reason": "3+ years",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "ff7150165c66099e": {
+  "title": "Product Manager",
+  "company": "WalkMe",
+  "reason": "3+ years",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "a593e35595718cf5": {
+  "title": "Operations Associate, Trust and Safety",
+  "company": "Wolt",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "d3f50dc09f1faaa5": {
+  "title": "Digital Adoption Solutions Engineer",
+  "company": "WalkMe",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-04T04:17:18+00:00"
+ },
+ "86868295c17f383e": {
+  "title": "Reconciliation Specialist",
+  "company": "Unipaas",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-04T04:17:18+00:00"
  }
 }
