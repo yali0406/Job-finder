@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-04",
+ "checked": 1018,
+ "qualified": 1,
+ "added": [
+  {
+   "name": "Facetune",
+   "ats": "greenhouse",
+   "slug": "facetune",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "BI Engineer"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 0,
+ "generated": "2026-12-04T04:12:13+00:00"
+}

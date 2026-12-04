@@ -1846,5 +1846,13 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-03"
+ },
+ {
+  "name": "Facetune",
+  "ats": "greenhouse",
+  "slug": "facetune",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-04"
  }
 ]
