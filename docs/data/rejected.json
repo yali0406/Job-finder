@@ -1,82 +1,4 @@
 {
- "cb376126c2090be3": {
-  "title": "DevOps Engineer",
-  "company": "Connecteam",
-  "reason": "3+ years",
-  "at": "2026-11-04T13:17:22+00:00"
- },
- "e19ddb3942207464": {
-  "title": "Group Product Manager, Waze",
-  "company": "Google",
-  "reason": "10+ years",
-  "at": "2026-11-04T13:17:22+00:00"
- },
- "7ab00bd12a626c62": {
-  "title": "Product Manager",
-  "company": "StageOne Ventures",
-  "reason": "3+ years",
-  "at": "2026-11-04T13:17:22+00:00"
- },
- "4ad1a4fbf8337384": {
-  "title": "Technical Salesforce Project Manager",
-  "company": "Payoneer",
-  "reason": "4+ years",
-  "at": "2026-11-04T13:48:12+00:00"
- },
- "31f756048756f097": {
-  "title": "Product Manager",
-  "company": "WalkMe",
-  "reason": "3+ years",
-  "at": "2026-11-04T13:48:12+00:00"
- },
- "17cbf63e6f4a87c5": {
-  "title": "Founding Business Development Representative",
-  "company": "Loora",
-  "reason": "5+ years",
-  "at": "2026-11-04T13:48:12+00:00"
- },
- "cbb37ef600949df9": {
-  "title": "Sales Development Representative (SDR)",
-  "company": "Shield.",
-  "reason": "3+ years",
-  "at": "2026-11-04T13:48:12+00:00"
- },
- "e97b78759ea6aa6e": {
-  "title": "International Key Account & Business Development Manager",
-  "company": "Debbie Goldstein HR Consulting",
-  "reason": "5+ years",
-  "at": "2026-11-04T13:48:12+00:00"
- },
- "e34306c464cf568a": {
-  "title": "Business Development Manager (3 persons)",
-  "company": "Dahua Technology Israel",
-  "reason": "3+ years",
-  "at": "2026-11-04T13:48:12+00:00"
- },
- "df3773d5a9b84fb6": {
-  "title": "NPI Procurement Program Manager",
-  "company": "INSIGHTEC",
-  "reason": "10+ years",
-  "at": "2026-11-04T13:48:12+00:00"
- },
- "bd7de064aba9d282": {
-  "title": "Marketing Operations & Data Analytics Manager",
-  "company": "Way Security",
-  "reason": "5+ years",
-  "at": "2026-11-04T13:48:12+00:00"
- },
- "2351b32cb0b884ed": {
-  "title": "Enterprise Business Development Representative - DACH & EMEA",
-  "company": "Braincube",
-  "reason": "5+ years",
-  "at": "2026-11-04T14:00:43+00:00"
- },
- "bb0d4707611071ad": {
-  "title": "Business Development Representative (SaaS)",
-  "company": "Schemathics",
-  "reason": "3+ years",
-  "at": "2026-11-04T14:00:43+00:00"
- },
  "0e44bfb5de5ff41a": {
   "title": "Experienced Technical Project Manager",
   "company": "Mobileye",
@@ -12910,5 +12832,29 @@
   "company": "Port.io",
   "reason": "4+ years",
   "at": "2026-12-04T12:17:16+00:00"
+ },
+ "3cafb158db3a7c2e": {
+  "title": "DevOps Engineer (Mid-Level)",
+  "company": "Snappy",
+  "reason": "4+ years",
+  "at": "2026-12-04T14:17:20+00:00"
+ },
+ "1bc569cbafa44ce9": {
+  "title": "Sales Manager-EU",
+  "company": "Regulus",
+  "reason": "startup role, weak fit (5)",
+  "at": "2026-12-04T14:17:20+00:00"
+ },
+ "ed94f88c623c998f": {
+  "title": "System Engineer - Kinetic Drone Interception",
+  "company": "Regulus",
+  "reason": "startup role, weak fit (8)",
+  "at": "2026-12-04T14:17:20+00:00"
+ },
+ "d94f39617ad3593f": {
+  "title": "Product Manager",
+  "company": "TechSee",
+  "reason": "7+ years",
+  "at": "2026-12-04T14:17:20+00:00"
  }
 }
