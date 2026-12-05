@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-05",
+ "checked": 445,
+ "qualified": 1,
+ "added": [
+  {
+   "name": "Retym, Inc",
+   "ats": "comeet_api",
+   "slug": "C6.003|6C32892D861B0C1B0C28926C336183CDB3618",
+   "israel_jobs": 13,
+   "remote_jobs": 0,
+   "titles": [
+    "Analog Design Engineer",
+    "DFT Engineer",
+    "DSP Algorithm Engineer",
+    "Mixed Signal Verification Engineer",
+    "Mixed-Signal Verification Team Lead",
+    "Senior Analog Design Engineer",
+    "Senior MXS Verification Engineer",
+    "Senior Verification Engineer"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 0,
+ "generated": "2026-12-05T04:43:20+00:00"
+}

@@ -1854,5 +1854,13 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-04"
+ },
+ {
+  "name": "Retym, Inc",
+  "ats": "comeet_api",
+  "slug": "C6.003|6C32892D861B0C1B0C28926C336183CDB3618",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-05"
  }
 ]
