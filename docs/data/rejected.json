@@ -1,34 +1,4 @@
 {
- "a812a7144d24899c": {
-  "title": "Middle Data Analyst",
-  "company": "Fast Corporation",
-  "reason": "3+ years",
-  "at": "2026-11-06T12:17:16+00:00"
- },
- "4d274676c5037a50": {
-  "title": "Business Operations Associate",
-  "company": "Jobgether",
-  "reason": "6+ years",
-  "at": "2026-11-06T12:17:16+00:00"
- },
- "9e7250e0655d9383": {
-  "title": "Regional Trade Compliance Program Manager",
-  "company": "KLA",
-  "reason": "5+ years",
-  "at": "2026-11-06T12:17:16+00:00"
- },
- "a2b00199805bf6b1": {
-  "title": "Email & Lifecycle Operations Manager (Hubspot)",
-  "company": "Guesty",
-  "reason": "3+ years",
-  "at": "2026-11-06T12:17:16+00:00"
- },
- "b2dad4feb95499f6": {
-  "title": "DevOps Engineer",
-  "company": "Avon AI",
-  "reason": "4+ years",
-  "at": "2026-11-06T12:17:16+00:00"
- },
  "ad1286c6417941d4": {
   "title": "Corporate Operational Project Specialist",
   "company": "Nebius",
@@ -12766,5 +12736,35 @@
   "company": "Ethosia",
   "reason": "5+ years",
   "at": "2026-12-06T10:17:14+00:00"
+ },
+ "781dd84b2f92d53a": {
+  "title": "Program Manager",
+  "company": "Log-On Software",
+  "reason": "3+ years",
+  "at": "2026-12-06T12:24:27+00:00"
+ },
+ "6043e4b6b952e65a": {
+  "title": "Project Manager",
+  "company": "Log-On Software",
+  "reason": "6+ years",
+  "at": "2026-12-06T12:24:27+00:00"
+ },
+ "2ed0150bf54d4bd8": {
+  "title": "Technical Product Owner",
+  "company": "Elbit Systems Israel",
+  "reason": "3+ years",
+  "at": "2026-12-06T12:24:27+00:00"
+ },
+ "08236e3f903d408f": {
+  "title": "EDA Inside Solution Engineer",
+  "company": "Keysight Technologies",
+  "reason": "5+ years",
+  "at": "2026-12-06T12:24:27+00:00"
+ },
+ "8090fc35975eb533": {
+  "title": "FPV Pilot & Systems Integration Specialist",
+  "company": "TriEye",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-06T12:24:27+00:00"
  }
 }
