@@ -1,15 +1,21 @@
 [
  {
-  "name": "Astera Labs",
-  "ats": "greenhouse",
-  "slug": "asteralabs",
-  "israel_jobs": 37
- },
- {
   "name": "Jobgether",
   "ats": "lever",
   "slug": "jobgether",
-  "israel_jobs": 29
+  "israel_jobs": 38
+ },
+ {
+  "name": "Astera Labs",
+  "ats": "greenhouse",
+  "slug": "asteralabs",
+  "israel_jobs": 36
+ },
+ {
+  "name": "Searchapi",
+  "ats": "ashby",
+  "slug": "SearchApi",
+  "israel_jobs": 16
  },
  {
   "name": "Irregular",
@@ -18,22 +24,28 @@
   "israel_jobs": 12
  },
  {
-  "name": "Searchapi",
-  "ats": "ashby",
-  "slug": "SearchApi",
-  "israel_jobs": 12
+  "name": "Navan",
+  "ats": "greenhouse",
+  "slug": "tripactions",
+  "israel_jobs": 11
+ },
+ {
+  "name": "WEKA ",
+  "ats": "greenhouse",
+  "slug": "wekatest",
+  "israel_jobs": 9
  },
  {
   "name": "Arago",
   "ats": "ashby",
   "slug": "arago",
-  "israel_jobs": 9
+  "israel_jobs": 8
  },
  {
-  "name": "Navan",
+  "name": "MyHeritage",
   "ats": "greenhouse",
-  "slug": "tripactions",
-  "israel_jobs": 9
+  "slug": "myheritage",
+  "israel_jobs": 8
  },
  {
   "name": "Pagaya Israel",
@@ -42,21 +54,9 @@
   "israel_jobs": 8
  },
  {
-  "name": "WEKA ",
-  "ats": "greenhouse",
-  "slug": "wekatest",
-  "israel_jobs": 8
- },
- {
   "name": "Lilt Production",
   "ats": "ashby",
   "slug": "lilt-production",
-  "israel_jobs": 7
- },
- {
-  "name": "MyHeritage",
-  "ats": "greenhouse",
-  "slug": "myheritage",
   "israel_jobs": 7
  },
  {
@@ -72,16 +72,10 @@
   "israel_jobs": 6
  },
  {
-  "name": "Weloglobal",
-  "ats": "lever",
-  "slug": "weloglobal",
+  "name": "Unconventional, Inc.",
+  "ats": "greenhouse",
+  "slug": "unconventionalinc",
   "israel_jobs": 6
- },
- {
-  "name": "Airwallex",
-  "ats": "ashby",
-  "slug": "airwallex",
-  "israel_jobs": 5
  },
  {
   "name": "Citadel Cyber Security",
@@ -102,15 +96,15 @@
   "israel_jobs": 5
  },
  {
-  "name": "Unconventional, Inc.",
-  "ats": "greenhouse",
-  "slug": "unconventionalinc",
-  "israel_jobs": 5
- },
- {
   "name": "Veeva",
   "ats": "lever",
   "slug": "veeva",
+  "israel_jobs": 5
+ },
+ {
+  "name": "Venn",
+  "ats": "greenhouse",
+  "slug": "venncity",
   "israel_jobs": 5
  },
  {
@@ -126,6 +120,12 @@
   "israel_jobs": 4
  },
  {
+  "name": "Airwallex",
+  "ats": "ashby",
+  "slug": "airwallex",
+  "israel_jobs": 4
+ },
+ {
   "name": "April",
   "ats": "ashby",
   "slug": "april",
@@ -138,15 +138,21 @@
   "israel_jobs": 4
  },
  {
+  "name": "DoiT",
+  "ats": "greenhouse",
+  "slug": "doitintl",
+  "israel_jobs": 4
+ },
+ {
   "name": "DRW ",
   "ats": "greenhouse",
   "slug": "drweng",
   "israel_jobs": 4
  },
  {
-  "name": "Guidde",
+  "name": "Figma",
   "ats": "greenhouse",
-  "slug": "guidde",
+  "slug": "figma",
   "israel_jobs": 4
  },
  {
@@ -162,9 +168,15 @@
   "israel_jobs": 4
  },
  {
-  "name": "Venn",
-  "ats": "greenhouse",
-  "slug": "venncity",
+  "name": "Wayve",
+  "ats": "ashby",
+  "slug": "wayve",
+  "israel_jobs": 4
+ },
+ {
+  "name": "Weloglobal",
+  "ats": "lever",
+  "slug": "weloglobal",
   "israel_jobs": 4
  },
  {
@@ -180,45 +192,9 @@
   "israel_jobs": 3
  },
  {
-  "name": "DoiT",
+  "name": "Guidde",
   "ats": "greenhouse",
-  "slug": "doitintl",
-  "israel_jobs": 3
- },
- {
-  "name": "Eon",
-  "ats": "greenhouse",
-  "slug": "eonio",
-  "israel_jobs": 3
- },
- {
-  "name": "Figma",
-  "ats": "greenhouse",
-  "slug": "figma",
-  "israel_jobs": 3
- },
- {
-  "name": "Ourritual",
-  "ats": "ashby",
-  "slug": "OurRitual",
-  "israel_jobs": 3
- },
- {
-  "name": "Pendo",
-  "ats": "greenhouse",
-  "slug": "pendo",
-  "israel_jobs": 3
- },
- {
-  "name": "Wayve",
-  "ats": "ashby",
-  "slug": "wayve",
-  "israel_jobs": 3
- },
- {
-  "name": "Webbing",
-  "ats": "greenhouse",
-  "slug": "webbing",
+  "slug": "guidde",
   "israel_jobs": 3
  },
  {
@@ -234,9 +210,9 @@
   "israel_jobs": 2
  },
  {
-  "name": "At-Bay",
+  "name": "AutoDS",
   "ats": "greenhouse",
-  "slug": "atbayjobs",
+  "slug": "autods",
   "israel_jobs": 2
  },
  {
@@ -252,6 +228,12 @@
   "israel_jobs": 2
  },
  {
+  "name": "Eon",
+  "ats": "greenhouse",
+  "slug": "eonio",
+  "israel_jobs": 2
+ },
+ {
   "name": "FeverUp",
   "ats": "greenhouse",
   "slug": "feverup",
@@ -261,12 +243,6 @@
   "name": "First Connect Insurance",
   "ats": "greenhouse",
   "slug": "firstconnectinsurance",
-  "israel_jobs": 2
- },
- {
-  "name": "Instacart",
-  "ats": "greenhouse",
-  "slug": "instacart",
   "israel_jobs": 2
  },
  {
@@ -288,9 +264,21 @@
   "israel_jobs": 2
  },
  {
+  "name": "Ourritual",
+  "ats": "ashby",
+  "slug": "OurRitual",
+  "israel_jobs": 2
+ },
+ {
   "name": "Partnerize",
   "ats": "greenhouse",
   "slug": "partnerize",
+  "israel_jobs": 2
+ },
+ {
+  "name": "Pendo",
+  "ats": "greenhouse",
+  "slug": "pendo",
   "israel_jobs": 2
  },
  {
@@ -303,6 +291,18 @@
   "name": "Rws",
   "ats": "lever",
   "slug": "rws",
+  "israel_jobs": 2
+ },
+ {
+  "name": "SafeBreach",
+  "ats": "greenhouse",
+  "slug": "safebreach",
+  "israel_jobs": 2
+ },
+ {
+  "name": "Snappy",
+  "ats": "ashby",
+  "slug": "Snappy",
   "israel_jobs": 2
  },
  {
@@ -330,15 +330,9 @@
   "israel_jobs": 2
  },
  {
-  "name": "WeDev",
+  "name": "At-Bay",
   "ats": "greenhouse",
-  "slug": "wedev",
-  "israel_jobs": 2
- },
- {
-  "name": "AutoDS",
-  "ats": "greenhouse",
-  "slug": "autods",
+  "slug": "atbayjobs",
   "israel_jobs": 1
  },
  {
@@ -351,12 +345,6 @@
   "name": "Chalk",
   "ats": "ashby",
   "slug": "chalk",
-  "israel_jobs": 1
- },
- {
-  "name": "Comet",
-  "ats": "greenhouse",
-  "slug": "comet",
   "israel_jobs": 1
  },
  {
@@ -378,6 +366,12 @@
   "israel_jobs": 1
  },
  {
+  "name": "Financial Times",
+  "ats": "greenhouse",
+  "slug": "financialtimes33",
+  "israel_jobs": 1
+ },
+ {
   "name": "Getwingapp",
   "ats": "lever",
   "slug": "getwingapp",
@@ -387,6 +381,12 @@
   "name": "Higgsfieldai",
   "ats": "ashby",
   "slug": "higgsfieldai",
+  "israel_jobs": 1
+ },
+ {
+  "name": "Instacart",
+  "ats": "greenhouse",
+  "slug": "instacart",
   "israel_jobs": 1
  },
  {
@@ -426,12 +426,6 @@
   "israel_jobs": 1
  },
  {
-  "name": "SafeBreach",
-  "ats": "greenhouse",
-  "slug": "safebreach",
-  "israel_jobs": 1
- },
- {
   "name": "Sayari",
   "ats": "greenhouse",
   "slug": "sayari",
@@ -444,9 +438,9 @@
   "israel_jobs": 1
  },
  {
-  "name": "Snappy",
-  "ats": "ashby",
-  "slug": "Snappy",
+  "name": "SSV Labs",
+  "ats": "greenhouse",
+  "slug": "bloxstaking",
   "israel_jobs": 1
  },
  {
@@ -489,6 +483,12 @@
   "name": "Veracyte",
   "ats": "greenhouse",
   "slug": "veracyte",
+  "israel_jobs": 1
+ },
+ {
+  "name": "Webbing",
+  "ats": "greenhouse",
+  "slug": "webbing",
   "israel_jobs": 1
  },
  {
