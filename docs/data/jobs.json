@@ -1,8 +1,42 @@
 {
- "updated": "2026-12-07T17:17:30+00:00",
+ "updated": "2026-12-07T18:17:15+00:00",
  "linkedin_scanned": true,
- "new_this_run": 1,
+ "new_this_run": 2,
  "jobs": [
+  {
+   "title": "Web Systems Analyst",
+   "company": "Gini-Apps",
+   "url": "https://il.linkedin.com/jobs/view/web-systems-analyst-at-gini-apps-4499292959",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "source": "linkedin",
+   "posted": "2026-12-07",
+   "id": "b0e29f249367bfd8",
+   "first_seen": "2026-12-07T18:17:15+00:00",
+   "score": 62,
+   "reason": "התפקיד הוא Systems Analyst בסביבת SaaS עם עבודה על SQL Server ותיעוד Detailed Design, וזה קרוב לרקע שלך ב-BA Information Systems, ניתוח מערכות (ERP, ERD) ו-SQL מתקדם. הדרישה ל-2 שנות ניסיון מקצועי בניתוח מערכות היא פער מול הפרופיל שלך, שמרכזו בתפעול תשלומים ומוניטורינג ב-Nuvei.",
+   "category": "Analyst",
+   "last_seen": "2026-12-07T18:17:15+00:00",
+   "broad": "",
+   "remote": false,
+   "years_checked": true
+  },
+  {
+   "title": "DevOps Infrastructure Engineer",
+   "company": "Elbit Systems Israel",
+   "url": "https://il.linkedin.com/jobs/view/devops-infrastructure-engineer-at-elbit-systems-israel-4496476498",
+   "location": "Haifa District, Israel",
+   "source": "linkedin",
+   "posted": "2026-12-07",
+   "id": "fbaf504622701a2c",
+   "first_seen": "2026-12-07T18:17:15+00:00",
+   "score": 55,
+   "reason": "התפקיד DevOps תואם לכיוון שלך, אך הדרישה היא לפחות 2-3 שנות ניסיון ב-DevOps/תשתיות, ואין לך ניסיון מקצועי בתפקיד כזה מלבד קורס DevSecOps עם פרויקט EKS. חסרים גם ניסיון מעשי בהקשחת Linux, RHEL ו-air-gapped, ואילו Kubernetes, Docker, Linux, Python וכלי CI/CD קיימים בקורס שלך.",
+   "category": "DevOps / Cloud",
+   "last_seen": "2026-12-07T18:17:15+00:00",
+   "broad": "",
+   "remote": false,
+   "years_checked": true
+  },
   {
    "title": "Business Development Executive - EMEA",
    "company": "Hypernative",
@@ -15,7 +49,7 @@
    "score": 22,
    "reason": "התפקיד הוא Business Development/מכירות B2B עם דרישה ל-1-3 שנות ניסיון במכירות ו-pipeline עצמאי, ואין לקנדידט ניסיון מכירתי ישיר (רקע בשירות, CRM ומוניטורינג בלבד). מדובר בתפקיד מחוץ לסוג התפקידים המבוקש, והגדרה של Remote from abroad מוגבלת לאזור EMEA ולא ברור אם מותר עבודה מישראל, לכן הציון נמוך.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -32,7 +66,7 @@
    "score": 72,
    "reason": "התפקיד הוא Systems Analyst, סוג תפקיד יעד עבור המועמד, והתואר בפקולטה למערכות מידע ב-Ono תואם את הדרישה. הפער: הדרישה לניסיון קודם בתחום האשראי ובכתיבת מפרטים פונקציונליים, שאין לה ביטוי ישיר ב-CV, אם כי הניסיון ב-Nuvei ובניתוח תהליכים מכסה חלק ממנה.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -49,7 +83,7 @@
    "score": 62,
    "reason": "התפקיד משלב Business Analyst ו-Project Manager בתחום פיננסי, שני תפקידי יעד עבור המועמד, וזה מתאים לרקע ב-Ono (ניתוח מערכות, Agile, SQL) ול-Nuvei. אין תיאור משרה, ולכן לא ידוע על דרישות ניסיון או רמת בכירות.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -66,7 +100,7 @@
    "score": 35,
    "reason": "התפקיד הוא Software Integration Engineer בתחום מערכות Radar בעיקר בשטח ובמעבדה, עם דגש על Linux, Docker, Kubernetes, Jenkins ו-GitLab שחלקם מתאימים לרקע ה-DevOps שלך. עם זאת, נדרש ניסיון קודם בשילוב מערכות, היכרות עם Radar, Artifactory ו-Rancher, נסיעות תכופות ומגורים באשדוד, ולכן ההתאמה חלשה.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T16:17:21+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -83,7 +117,7 @@
    "score": 28,
    "reason": "התפקיד הוא מצוינות תפעולית בתעשייה (מפעל, אחזקה, שיפור תהליכים) ולא תואם את רקע הפרויקטים והתפעול הפיננסי/תשלומים של המועמד. אין דרישת שנות ניסיון מפורשת, אך נדרש ניסיון במפעל תעשייתי וניהול צוותים שאינם בקורות החיים.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -100,7 +134,7 @@
    "score": 22,
    "reason": "התפקיד דורש לפחות שנתיים ניסיון באנליזה של חברות טכנולוגיה להשקעה וזיקה לשוק ההון, ואין למועמד ניסיון כזה (הרקע בניטור תשלומים ופיתוח DevSecOps). התפקיד אינו בתחומי היעד ולכן הציון נמוך.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -117,7 +151,7 @@
    "score": 18,
    "reason": "התפקיד הוא מצוינות תפעולית ו-Lean במפעל ייצור אלקטרוניקה בערד, תחום רחוק מהרקע שלי (ניטור תשלומים ו-DevSecOps). נדרשות שנתיים ניסיון בסביבת ייצור והיכרות עם SMT/THT, שאינם קיימים בקורות החיים, והמיקום אינו במרכז.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -134,7 +168,7 @@
    "score": 8,
    "reason": "התפקיד הוא הנדסת מערכות הפעלה ו-macOS internals בתחום אבטחת סייבר (Cortex XDR), ודורש התמחות הנדסית עמוקה בקוד ברמת הקרנל שאינה קיימת בפרופיל. אין תיאור משרה, ולכן גם רמת הניסיון הנדרשת לא ברורה.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -143,7 +177,7 @@
    "title": "אנליסט/ית ביקורת נתונים | משרת ג'וניור (1-2 שנות ניסיון)  החלפת חל\"ד",
    "company": "Passportcard",
    "url": "https://www.comeet.com/jobs/passportcard/92.00A/------1-2-----/5A.571",
-   "location": "Netanya, Israel",
+   "location": "Netanya, Israel · Netanya, Center District, Israel",
    "source": "comeet",
    "posted": "2026-12-07T14:57:56Z",
    "id": "06e950c3b867cd8c",
@@ -151,7 +185,7 @@
    "score": 72,
    "reason": "תפקיד אנליסט נתונים בדרגת ג'וניור (1-2 שנות ניסיון) עם SQL ו-Excel שמתאימים לרקע של המועמד, כולל תואר במערכות מידע. פערים: אין דרישה מפורשת לניסיון ב-Power BI ובכלי AI, והמיקום בנתניה במשרה מלאה מהמשרד דורש בדיקה מול העדפת תל אביב/מרכז.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -168,7 +202,7 @@
    "score": 62,
    "reason": "התפקיד משלב System Analyst ו-Technical Project Manager, שתי קטגוריות יעד של המועמד, והמיקום ברמת גן מתאים. הרקע ב-BA Information Systems, ניתוח מערכות ו-Agile מתאים, אך אין תיאור תפקיד ולכן לא ניתן לאמת את רמת הניסיון הנדרשת או פערים בכלים.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -185,7 +219,7 @@
    "score": 40,
    "reason": "התפקיד הוא Project Manager טכנולוגי, שהוא יעד חלקי של המועמד, אך הדרישה לתואר הנדסה ולניסיון ב-TOT ו-NPI בתעשיית הביטחון היא פער משמעותי מול הרקע שלו (Agile, SAP, Nuvei). לא מצוין מספר שנות ניסיון, ולכן הרמה לא ברורה.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -202,7 +236,7 @@
    "score": 22,
    "reason": "התפקיד דורש תואר בכלכלה/חשבונאות/פיננסים או CPA ו-2-5 שנות ניסיון בניתוח פיננסי ו-P&L, מה שאין ל-CV הנוכחי. הרקע ב-Nuvei ובמוניטורינג תשלומים אינו תואם לתפקיד של אנליסט פיננסי לייעוץ עסקי.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -219,7 +253,7 @@
    "score": 60,
    "reason": "התפקיד הוא בעיקרו תפעולי ומיועד למתחילים, וכולל ניהול תהליכים ידניים של תשלומים והזמנות ותיאום מול לקוחות וסוכנים, מה שמתאים לרקע ב-Nuvei ול-Max. הפער הוא שהתפקיד מוגדר כ-Inside Sales עם צד מסחרי, בלי ניסיון ישיר במכירות או בתעשיית הנסיעות ו-B2B.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -236,7 +270,7 @@
    "score": 55,
    "reason": "התפקיד הוא Project Manager מסחרי בתחום CDMO, כלומר בתעשיית הפארמה, וזה תואם לכותרת היעד של Project Manager אבל אין תיאור ולכן לא ברור אם נדרש ניסיון בתחום הביוטק או הפארמה שאין לך בקורות החיים. ניסיון הניהול הפרויקטי מ-Agile ומ-SAP יכול לתמוך במועמדות.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -253,7 +287,7 @@
    "score": 35,
    "reason": "התפקיד הוא BI Developer שדורש מעל 2 שנות ניסיון מקצועי והתמחות ב-Qlik Sense ו-SAP Analytics Cloud, כשלכם אין ניסיון מוכח בכלים אלו. יש חפיפה בתחום ה-SQL וה-ETL אך הדרישות לניסיון בפיתוח ממשקי משתמש ובממשל עבודה מגזרי מורידות את ההתאמה.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -287,7 +321,7 @@
    "score": 72,
    "reason": "התפקיד Revenue Assurance Analyst בפייטק תשלומים (Rapyd) תואם לרקע ב-Nuvei ולניתוח מערכות תשלום, ולכן הוא בתחום אנליסט פיננסי/פיננסים-תשלומים שהמועמד מחפש. פערים: הדרישה מתמקדת בהתאמות חשבונאיות ו-Excel מתקדם (Pivot, Macros), בעוד הרקע של המועמד הוא בעיקר ניטור, SQL ו-Python; אין דרישת שנות ניסיון מפורשת.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -321,7 +355,7 @@
    "score": 20,
    "reason": "התפקיד הוא Site Reliability Engineer עם הרשאה לעבוד מרחוק רק מארה\"ב ולפי שעות Eastern Time, כך שמיועד לתושבי ארה\"ב ואינו מתאים לעבודה מישראל. הפוסט הנוכחי הוא בעיקר תוכן כללי של Partnerize ואין בו דרישות ניסיון או כלים מפורטים להשוואה ל-DevSecOps שלי.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -338,7 +372,7 @@
    "score": 62,
    "reason": "התפקיד DevOps & Cloud ברמת כניסה, והמועמד מתאים לתחום עם קורס DevSecOps מלא (Docker, Kubernetes, AWS EKS, Terraform, GitHub Actions) וניסיון מוניטורינג בייצור ב-Nuvei. חסר ניסיון מעשי מקצועי ב-DevOps, ואין תיאור משרה לאמת דרישות נוספות.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T16:17:21+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -355,7 +389,7 @@
    "score": 62,
    "reason": "תפקיד Technical Project Manager הוא יעד מוצהר של המועמד, והרקע ב-Agile, ניהול מערכות ו-SAP מתאים לו. אין תיאור משרה, ולכן לא ניתן לאמת את רמת הוותק או דרישת שנות הניסיון, ומיקום חולון נמצא בקרבת תל אביב.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -372,7 +406,7 @@
    "score": 55,
    "reason": "תפקיד DevOps מתאים לכיוון שלך, אבל הכותרת מציינת התמחות GCP שאינה מופיעה בקורס שלך שהתמקד ב-AWS ו-EKS, והמשרה ללא תיאור כך שהדרישות והרמה לא ברורות. כדאי לברר לפני הגשה.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -389,7 +423,7 @@
    "score": 55,
    "reason": "תפקיד Product Manager הוא יעד מוצהר של המועמד, אך המיקום ביקנעם רחוק ממרכז תל אביב והתיאור חסר, כך שאין אפשרות לאמת רמת ניסיון או דרישות. הרקע ב-Agile ובניתוח מערכות יכול להתאים, אך אין מספיק מידע לציון גבוה.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -423,7 +457,7 @@
    "score": 35,
    "reason": "תפקיד Accounting Analyst הוא אנליסט פיננסי/חשבונאי ולכן מסווג כ-Analyst בתחום פיננסי, אך אין תיאור משרה ואין ניסיון חשבונאי בקורות החיים, והמיקום ביבנה מחוץ למרכז תל אביב. התאמה חלשה עד בינונית.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T14:17:15+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -440,7 +474,7 @@
    "score": 15,
    "reason": "התפקיד הוא מהנדס/ת מצוינות תפעולית במפעל בדימונה/רהט, תחום תעשייתי שאינו תואם את רקע הקנדידט בתפעול תשלומים ו-DevOps. המיקום רחוק ממרכז הארץ והתיאור חסר, ולכן ההתאמה נמוכה.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -474,7 +508,7 @@
    "score": 35,
    "reason": "התפקיד דורש 2+ שנות ניסיון ב-IT/ניהול מערכות בסביבת Mac עם MDM ו-SOC2, וחסרים לך ניסיון מעשי ב-MDM, Google Workspace ו-SOC2. יש חפיפה בלמידת DevOps, AWS, Git/CI ו-Python, אבל זה בעיקר מנהל מערכות IT ולא תפקיד DevOps מובהק.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -508,7 +542,7 @@
    "score": 45,
    "reason": "התפקיד מציע מסלול של System Analyst ו-Implementer, שמתאים לרקע של ניתוח מערכות (ERP, SQL) ולעבודת הטמעה. אין תיאור, לכן אי אפשר לאמת דרישות שנים או כלי עבודה ספציפיים לתחום הביטוח.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -559,7 +593,7 @@
    "score": 72,
    "reason": "תפקיד DevOps בתל אביב, במסגרת יעד מרכזי של המועמד. הדרישה היא מעל 2 שנות ניסיון ב-AWS ו-Kubernetes, ולמועמד יש בסיס בשניהם מקורס DevSecOps ומפרויקט EKS עם CI/CD, אבל אין לו ניסיון מעשי מוכח בהיקף כזה, ולכן הרמה לא ברורה.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -593,7 +627,7 @@
    "score": 45,
    "reason": "התפקיד FinOps אנליסט דורש ניסיון בניתוח עלויות ענן כחובה, שאינו קיים בקורות החיים של המועמד, אם כי יש בסיס רלוונטי מהניסיון בניתוח מערכות ומהקורס DevSecOps עם AWS. ניסיון בשליטה ב-Excel וניתוח נתונים מתאים, אך אין ציון של שנות ניסיון מדויקות.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -661,7 +695,7 @@
    "score": 58,
    "reason": "התפקיד הוא Sales Operations / Revenue Operations Analyst, קרוב לתחומי האנליסט וה-operations של המועמד, והמשרה מיועדת לאזורי EMEA ו-Americas כך שייתכן שיתאפשר לעבוד מישראל. חסרים ניסיון מוכח ב-revenue/sales operations וכלי CRM כמו Salesforce, והמשרה מדגישה תואר בתחום STEM או כלכלה ורקע אנליטי חזק.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -678,7 +712,7 @@
    "score": 12,
    "reason": "זו משרת SDR (Business Development Representative בפועל של פרוספקטינג וקולד קולינג), שהמועמד לא מחפש. בנוסף נדרשת שליטה שוטפת בצרפתית והולנדית, שאינה חלק מהפרופיל שלו.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -695,7 +729,7 @@
    "score": 45,
    "reason": "התפקיד הוא Enablement Operations Manager, קרוב לתחום Operations/PMO שמתאים לרקע שלך, אבל הוא דורש ניסיון מוכח באירועים גדולים, ניהול ספקים ותקציבים וניסיון בתוכניות enablement ב-B2B SaaS, שאין לך בהם הוכחה ישירה. בנוסף, טווח השכר מיועד לתושבי ארה\"ב בלבד, כך שאין ודאות שהגיוס מחוץ לארה\"ב אפשרי.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -712,7 +746,7 @@
    "score": 35,
    "reason": "התפקיד הוא Product Marketing Operations באירוע SaaS ודורש 2+ שנות ניסיון בארגון מוצר או שיווק של חברת תוכנה, שאין לנועם ברזומה. יש התאמה חלקית בניתוח נתונים, ניהול פרויקטים, SQL/Python ועבודה מול צוותי פיתוח, אבל אין ניסיון בשיווק מוצר. המשרה פתוחה מחוץ לישראל, ולכן יש לוודא אם מתקבלים מועמדים מישראל.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -729,7 +763,7 @@
    "score": 35,
    "reason": "התפקיד הוא Product Marketing Operations בחברה גדולה, ודורש 2+ שנות ניסיון בארגון Product או Marketing של חברת תוכנה, שאין למועמד. יש חפיפה בניתוח נתונים, ניהול פרויקטים ו-Grafana/observability דרך Nuvei, אבל חסר ניסיון שיווקי ופרודקטי ושימוש מתקדם בסוכני AI.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -763,26 +797,9 @@
    "score": 62,
    "reason": "תפקיד Product Manager הוא יעד מוצהר של המועמד, והמיקום בתל אביב מתאים. אין תיאור משרה, ולכן אי אפשר לאמת דרישות ניסיון או רמת בכירות, והציון מוגבל בהתאם.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
-   "years_checked": true
-  },
-  {
-   "title": "Egocentric Video Analyst - Fully Remote | Upto $25/hr",
-   "company": "Mercor",
-   "url": "https://himalayas.app/companies/mercor/jobs/egocentric-video-analyst-fully-remote-upto-25-hr?utm_source=api",
-   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "source": "remote:himalayas",
-   "posted": "1796609662",
-   "id": "7f368d5249d9c98b",
-   "first_seen": "2026-12-07T04:17:26+00:00",
-   "score": 12,
-   "reason": "תפקיד של בדיקת וידאו אגוצנטרי ו-annotation לחוזה קצר של כשבועיים, לא תואם לתפקידי היעד (DevOps, אנליסט, PM, מוצר) ואין בו שימוש ברקע של Nuvei או ב-DevSecOps. הכישורים הנדרשים הם דיוק חזותי וחזרתיות, לא ניסיון טכני רלוונטי.",
-   "category": "Analyst",
-   "last_seen": "2026-12-07T12:17:20+00:00",
-   "broad": "",
-   "remote": true,
    "years_checked": true
   },
   {
@@ -882,7 +899,7 @@
    "score": 42,
    "reason": "התפקיד הוא תפעול שטח ושיתופי פעולה מול שותפים בתחום תשלומים, שמתאים חלקית לרקע התפעולי והשירותי של המועמד (Nuvei, Max). אבל מדובר בעבודה בשטח עם נהיגה והרבה נסיעות, בעוד שהמועמד מחפש תפקידי אנליסט, DevOps או PM, וניסיון ישיר בניהול שותפים פיזיים וכשירות לנהיגה לא מוזכרים ב-CV.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -933,7 +950,7 @@
    "score": 12,
    "reason": "התפקיד דורש טייס FPV מומחה במצב Acro, רישיון CAAI וניסיון בבניית וכוונון רחפנים, ואין לך רקע בכך; הוא גם כולל טיסות שדה ועבודה במשמרות לא שגרתיות, כך שאין התאמה למסלולי DevOps, Analyst או PM שלך.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -967,7 +984,7 @@
    "score": 12,
    "reason": "התפקיד הוא תפעול מטענים בחברת תעופה ולא תואם את יעדי המועמד (DevOps, אנליסט, PM או תפעול תשלומים), ודורש עבודה במשמרות 24/7 וניסיון בתחום הקרגו שאינו קיים בקורות החיים. הדרישה ל-1-3 שנות ניסיון בתפעול תעופתי היא פער משמעותי.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -1001,7 +1018,7 @@
    "score": 35,
    "reason": "התפקיד הוא Data/Digital Analyst שתואם את רקע הניתוח שלך, אך דורש 2-4 שנות ניסיון, שליטה מתקדמת ב-SQL וב-GA4 וניסיון מוכח ב-BigQuery/GCP, ואלה פערים מהותיים מהפרופיל הנוכחי שלך. בנוסף המיקום הוא On-site בראשון לציון ולא היברידי.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T16:17:21+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -1018,7 +1035,7 @@
    "score": 82,
    "reason": "תפקיד אנליסט דאטה עסקי בדרגת כניסה עם דרישה ל-1 שנת ניסיון כאנליסט, והמועמד מתאים מבחינת ניסיון ב-SQL מתקדם, דשבורדים ו-BI מעולם ה-payments ב-Nuvei. פער עיקרי: אין ניסיון מוכח ב-Looker או Tableau ובדרישות SQL מתקדמות כמו CTEs ו-Window Functions.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -1358,7 +1375,7 @@
    "score": 8,
    "reason": "התפקיד מיועד בעיקר למועמדים מקנדה (\"Open to hiring remote in Canada\"), ולכן לא ניתן לעבוד עליו מישראל. בנוסף, התיאור מדגיש פרוספקטינג ו-outbound יומיומי, קרוב ל-SDR שאינו מתאים למועמד.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -1477,7 +1494,7 @@
    "score": 58,
    "reason": "התפקיד הוא Associate Product Builder בצוות monday agents, מסלול כניסה ל-PM שמתאים לרקע של המועמד בתחום Product Manager (junior/associate). הדרישה המרכזית היא מוצר שנבנה ושוחרר לשימוש אמיתי, וליכולת לבנות אב-טיפוס עם AI ו-Python/JavaScript, אך אין לו עדיין ניסיון מוכח בבניית מוצר משלו, ודרישות ה-Figma/HTML/CSS לא מופיעות ברקע שלו.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -1579,7 +1596,7 @@
    "score": 40,
    "reason": "התפקיד הוא Treasury Analyst בתחום ניהול נזילות, השקעות וגידור מטבע, שאינו בתחום היעד של המועמד ודורש רקע פיננסי וניסיון בטרזרי, שאין ב-CV. הדרישה לשפת אם אנגלית ולעבודה בימי שישי מוסיפה חסמים נוספים.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -1613,7 +1630,7 @@
    "score": 10,
    "reason": "המשרה דורשת מגורים באמריקה הלטינית (מסואמריקה, ברזיל, קולומביה או פרו), שליטה שוטפת בספרדית ותדירות גבוהה בשטח, ולכן אינה מתאימה למועמד הנמצא בישראל. בנוסף, היא דורשת כ-2 שנות ניסיון ועבודה בעיקר עם סקרים וגיאוגרפיה חקלאית, ללא התאמה לרקע שלך.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -1681,7 +1698,7 @@
    "score": 22,
    "reason": "התפקיד הוא ניהול ופיקוח על שליחים (Courier Partners) עם דגש על יחסי אנשים ושירות לקוחות בשעות קבועות, ולא תואם לרקע האנליטי והתפעולי של המועמד. הניסיון הרלוונטי היחיד הוא ב-Nuvei ובמוקד שירות, אבל אין דרישה ל-Trust and Safety או לכלים טכניים כמו SQL או Python.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2140,7 +2157,7 @@
    "score": 30,
    "reason": "התפקיד הוא GRC Analyst, תחום סיכון ורגולציה שלא מופיע ביעדים שלך ואין בפרסום דרישות ברורות או תיאור תפקיד מלא. יש חפיפה חלקית עם רקע הניטור והסיכון ב-Nuvei, אבל ללא פירוט על הכלים והדרישות הפרסום חלש מבחינת התאמה.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2174,7 +2191,7 @@
    "score": 62,
    "reason": "תפקיד אנליסט בתחום כלכלת משחקים בתל אביב, שמתאים לרקע אנליטי (SQL, Python, Excel) ולעולם המשחקים שהמועמד מחפש. אין תיאור משרה, ולכן לא ברור רמת הניסיון הנדרשת או דרישות ה-BI והנתונים בפועל.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T12:17:20+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2429,7 +2446,7 @@
    "score": 72,
    "reason": "תפקיד Operations בתחום P2P ו-payments operations הוא התאמה טובה לרקע שלך ב-Nuvei ובעבודה מול Accounts Payable ו-Risk. הפער: הדרישה לניסיון בתפעול רכש או finance operations ולמערכות ERP, שחלקם מכוסים דרך תעודת SAP S/4HANA והפרויקט ב-Ono.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2531,7 +2548,7 @@
    "score": 58,
    "reason": "המשרה היא הפעלת מעבדת בדיקות E2E בסטארטאפ מוקדם בתל אביב, ללא דרישת שנות ניסיון, והמועמד יכול להתאים דרך ידע ברשתות, Linux/SSH ו-Windows בסיסי, יחד עם תהליכי ניטור ותקלות מ-Nuvei. עם זאת, אין בקורות החיים ניסיון מעבדתי או Windows מעשי מובהק, והתפקיד זמני ורחוק מיעדי הקריירה.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -2582,7 +2599,7 @@
    "score": 62,
    "reason": "התפקיד הוא Data Operations עם ניהול פרויקטים ו-Python בסיסי, שתואמים לרקע ב-Nuvei ול-Agile וSQL. הדרישה היא 2+ שנות ניסיון בתפקיד טכני/דאטה/ניהול פרויקטים, ופער מסוים הוא היעדר ניסיון מוכח בתחום Data Management ובמערכות נתונים בקנה מידה גדול.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2701,7 +2718,7 @@
    "score": 45,
    "reason": "התפקיד אנליסט בתחום שיווק ו-UA, שהוא סוג תפקיד יעד, אבל הוא דורש ניסיון מוכח בנתח דאטה/performance marketing ו-UA וידע סטטיסטי מעמיק, שאין לו ברזומה. המשרה במשרד ברחובות ולא במרכז תל אביב, ולא מצוינת דרישת שנות ניסיון מפורשת.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2752,7 +2769,7 @@
    "score": 18,
    "reason": "התפקיד דורש רקע עמוק בתקשורת סלולרית, LTE/5G NR ותורת האותות ותואר בתקשורת או עיבוד אותות, ואין לקנדידט רקע כזה למרות חשיפה ל-Kubernetes ו-Linux. מדובר בתפקיד הנדסי ספציפי שאינו בתחום היעד.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2854,7 +2871,7 @@
    "score": 22,
    "reason": "התפקיד הוא תפעול שיווק ותמיכה עסקית/מזכירות (רכש, תקציב, ספקים, כנסים) ולא תפקיד יעד של המועמד. אין דרישה מפורשת לשנות ניסיון, אבל חסר ניסיון שיווקי ורכש ומערכת Salesforce/ERP, וה-CV מתאים יותר לתפעול תשלומים ו-DevOps.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2871,7 +2888,7 @@
    "score": 8,
    "reason": "תפקיד Inside Sales (SDR/מכירות טלפוניות וקרי-לידים) שאינו בתחומי היעד של המועמד, והוא דורש ניסיון מכירות B2B וצעדי Hunter מוכחים שאין ב-CV. ההתאמה היחידה היא שימוש ב-Salesforce, אך זה לא מספיק.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2905,7 +2922,7 @@
    "score": 22,
    "reason": "התפקיד דורש ניסיון ייעודי בפרמקוביגילנס (ICSR, דוחות בטיחות מצטברים, SOPs) ורקע בניהול פרויקטים בתחום CRO, שאין לי ב-CV. הרקע שלי בניטור תשתיות תשלומים ו-Agile לא מכסה את הדרישה המקצועית המרכזית.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2939,7 +2956,7 @@
    "score": 12,
    "reason": "התפקיד דורש תואר בהנדסת חשמל, לפחות שנתיים ניסיון בתכנון לוחות ובניהול פרויקטי חומרה, וניסיון ב-SW engineering, ולכן אין לי רקע מתאים. רמת המשרה Mid-Senior וההתמחות בחומרה ובתכנון PCB אינן תואמות לפרופיל שלי.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -2973,7 +2990,7 @@
    "score": 12,
    "reason": "התפקיד הוא Sustaining Operations Engineer ברמת escalation אחרונה עם דרישה לניסיון מעמיק ב-Linux, OpenStack, Ceph או Kubernetes ובאגים ב-C/Go, כלומר רחוק מהפרופיל שלו. בנוסף, הגבלת העבודה לתושבים של מדינות מסוימות/שאינה ברורה ודרישת תורנויות סופ\"ש מורידות את ההתאמה.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -2990,7 +3007,7 @@
    "score": 8,
    "reason": "התפקיד הוא מעצב גרפי למונטיזציה במשחקים, והמועמד ללא ניסיון בעיצוב, אילוסטרציה או פוטושופ ולא מציג תיק עבודות. למרות ההתאמה ל-foot in the door בחברת משחקים, הכישורים הנדרשים אינם קיימים בפרופיל.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "gaming company",
    "remote": false,
    "years_checked": true
@@ -3041,7 +3058,7 @@
    "score": 35,
    "reason": "התפקיד הוא Customer Support בתחום תיירות ותפעול הזמנות, שאינו יעד מובהק אך קרוב לתפעול ולשירות לקוחות. אין דרישת ניסיון שנים מפורשת, אבל חסר ניסיון בתחום tour operator או DMC, והעבודה כוללת משמרות בוקר, ערב וסופי שבוע.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3143,7 +3160,7 @@
    "score": 48,
    "reason": "התפקיד הוא Commercial Operations בתחום הכנסות ומונטיזציה, שמתאים לחלק מהרקע בתפעול תשלומים ונתונים (SQL, Salesforce, דיוק נתונים), אך דורש לפחות 2 שנות ניסיון ב-commercial/revenue ops שאין לנתיב המועמד ללא CRM ו-billing ברמה מקצועית. פער מרכזי הוא היעדר ניסיון מובהק ב-Salesforce ובתהליכי CPQ/billing.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3194,7 +3211,7 @@
    "score": 28,
    "reason": "התפקיד דורש רקע הנדסי/מדעי בתחום הסוללות, ניסויי מעבדה ו-BMS שאין ל-CV, ולכן ההתאמה חלקית בלבד. יש חפיפה בניתוח נתונים, Python, SQL, Jira ודשבורדים, אך זו משרת הנדסת בדיקות ולא אנליסט עסקי.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3211,7 +3228,7 @@
    "score": 55,
    "reason": "תפקיד Product Manager בחברת סייבר B2B, ללא דרישת שנות ניסיון מפורשת, ולכן ברמה לא ברורה. יש התאמה לתחום ה-SOC ולניסיון מוצרי (Agile, SAP), אבל הדרישה ל-background בתפעול אבטחת מידע וניסיון כ-PM בתוכנה טכנית היא פער לנושא הסייבר.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3245,7 +3262,7 @@
    "score": 18,
    "reason": "המשרה דורשת ניסיון מוכח בבניית מערכות בדיקות אוטונומיות מבוססות LLM וסוכני AI ופריימוורקים לבדיקות אוטומטיות, והמועמד אין לו ניסיון כזה ב-CV (יש לו קורס DevSecOps, Python ו-JavaScript, אבל לא מסגרות בדיקה או סוכני AI). זהו תפקיד הנדסי ספציפי שאינו מתאים לרקע שלו, ולכן הציון נמוך.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -3262,7 +3279,7 @@
    "score": 30,
    "reason": "המשרה היא Assistant Controller בסטארטאפ מוקדם, אך התיאור בפועל הוא קוד של אפליקציית Dover ולא פירוט תפקיד. תפקיד חשבונאות/בקרה דורש רקע פיננסי מיוחד שאין למועמד ב-CV, ולכן ההתאמה חלשה ולא ברורה.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -3279,7 +3296,7 @@
    "score": 30,
    "reason": "התפקיד דורש רקע מחקרי רפואי והיכרות עמוקה עם ספרות קלינית ומונחים רפואיים (MeSH, ICD, MedDRA), שאינם חלק מהרקע של המועמד. יש חפיפה חלקית במיומנויות SQL ו-Python וביכולת עצמאית, אך מדובר בתפקיד מחקר קליני שאינו מתאים במיוחד.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -3296,7 +3313,7 @@
    "score": 72,
    "reason": "התפקיד Tier 2 Application Support הוא בדיוק סוג התפקיד שמתאים לניסיון Production Support ב-Nuvei, כולל פתרון תקלות מורכבות ועבודה מול צוותי פיתוח. הפער: הדרישה ל'ניסיון מוכח' ב-Tier 2 ולהכרות עם Tefenit ו-Salesforce, שאינם מופיעים ב-CV.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3313,7 +3330,7 @@
    "score": 70,
    "reason": "התפקיד Integration Engineer מתאים לרקע של Nuvei ולניסיון ב-APIs ובניתוח תקלות, וזה סוג תפקיד שנחשב חזק עבורך. הפער: הדרישה לניסיון בתפקיד technical advisory מול לקוחות ולידע ב-JavaScript ובספריות open source, וגם לא צוין ניסיון שנים מפורש. המיקום Remote EMEA לא מגביל לתושבים של מדינות אחרות, ולכן הציון נשאר לפי ההתאמה המקצועית.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -3330,7 +3347,7 @@
    "score": 50,
    "reason": "התפקיד הוא Integration Engineer מסוג Technical Support/Integration שמתאים לרקע של Nuvei ולעבודה עם APIs, SQL ומוניטורינג, ולא נדרשות שנות ניסיון מוגדרות. הפער המרכזי: הכותרת דורשת דוברות צרפתית, שאינה מופיעה ב-CV, וחסר ניסיון מפורש ב-customer-facing solutions engineering. עבודה מרחוק מ-EMEA אפשרית.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -3347,7 +3364,7 @@
    "score": 48,
    "reason": "התפקיד הוא Integration/Implementation עם תמיכת Tier 3 והתממשקות לתשתיות, קרוב לרקע שלך בתמיכת production ו-SQL. הפער: הדרישה ל-Windows sysadmin, חוטים וחומרה/firmware לא מכוסים ב-CV, ומיקום המשרד במודיעין רחוק ממרכז תל אביב.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3364,7 +3381,7 @@
    "score": 42,
    "reason": "התפקיד דורש שליטה מעמיקה ב-JavaScript, HTML, CSS, jQuery ו-DOM Manipulation, כישורים שאינם חלק מהרקע המרכזי שלך (יש לך בסיס ב-JavaScript ו-HTML/CSS אך לא ניסיון פיתוח צד לקוח). יתרון לך בתחום ה-Production Support וניטור לוגים בתפקיד ה-OCC שלך ב-Nuvei, אך הדרישה לאפליקציות ווב וכתיבת סקריפטים מקשה על ההתאמה.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3381,7 +3398,7 @@
    "score": 42,
    "reason": "התפקיד הוא Integration/Application Engineer בתחום סימולציות, והמשרה דורשת Windows, PowerShell, התקנה ותחזוקה ברמת Tier 3 וניסיון ב-Integration או System Administration, שאינו מופיע בפרופיל. יש התאמה חלקית דרך SQL, Python, ניסיון בתמיכה טכנית ו-Azure, אבל הפער בתשתיות Windows וחומרה הוא משמעותי.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3398,7 +3415,7 @@
    "score": 35,
    "reason": "התפקיד מחייב ניסיון בעבודה מול בעלי עניין, ידע בסיסי בניהול פרויקטים ו-HTML/CSS או UX/UI, שרק חלקם קיימים בפרופיל. אין דרישת שנות ניסיון מפורשת, אבל תפקיד ה-Digital Adoption Solutions Engineer אינו בתחום היעד הישיר של המועמד, ודורש בנייה של פתרונות DAP ו-AI שאינם מופיעים ב-CV.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3432,7 +3449,7 @@
    "score": 25,
    "reason": "התפקיד הוא Solutions Engineer בתחום CRE, ואין בתיאור מספיק פירוט על דרישות הניסיון והכלים. הכיוון קרוב לאינטגרציה ולתמיכה טכנית, אך חסרים פרטים כמו ניסיון מכירתי או טכני מוגדר, ולכן ההתאמה נמוכה.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3449,7 +3466,7 @@
    "score": 22,
    "reason": "התפקיד הוא BDR עם דרישה לשפת ספרדית ברמת שפת אם ולניסיון outbound של 1-2 שנים, כלומר מדובר בתפקיד מכירות שהמועמד לא מעוניין בו (SDR/BDR). הרקע שלו ב-Nuvei ו-Max לא מכסה ניסיון בפרוספקטינג ולכן ההתאמה נמוכה.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3466,7 +3483,7 @@
    "score": 18,
    "reason": "התפקיד הוא הנדסת תוכנה ב-Python עם דגש על פיתוח קוד קוד פתוח, Linux ו-distributed systems, ואין בקורות החיים ניסיון פיתוח מקצועי מספיק. המודעה גם מבקשת להוביל צוות הנדסי אזורי, מה שמעיד על רמה בכירה מדי. יש חפיפה חלקית ב-Python, Linux ו-Kubernetes, אבל הפער בהנדסת תוכנה גדול.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -3483,7 +3500,7 @@
    "score": 18,
    "reason": "התפקיד הוא Integration Engineer מתאים מאוד לרקע של Nuvei והאינטגרציות, אבל המשרה מציינת Remote - EMEA, France, Belgium ולא מבהירה שמותר להעסיק תושב ישראל, ולכן הציון נמוך לפי כלל העבודה מחו\"ל. אם האפשרות מאושרת, הציון היה עולה משמעותית.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -3500,7 +3517,7 @@
    "score": 15,
    "reason": "המשרה היא Solutions Engineer, תפקיד טכני-מכירתי שלא מופיע ברשימת היעדים של המועמד, ואין בתיאור פירוט על דרישות ספציפיות או על רמת הניסיון הנדרשת. הפוסט מכיל בעיקר רשימת משרות כללית של Materialspace ללא תיאור תפקיד מלא, ולכן קשה להעריך התאמה מעבר לכך שהתפקיד אינו מטרה מובהקת.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3517,7 +3534,7 @@
    "score": 12,
    "reason": "התפקיד דורש ניסיון עמוק בדיבאגינג של חומרה ברמת שרתים, SSD, BMC ו-PCIe בארגונים גדולים, ואינו בתחום DevOps או אנליטיקה שהמועמד מחפש. לפרופיל של המועמד אין ניסיון חומרה מעשי, ולכן ההתאמה נמוכה.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3534,7 +3551,7 @@
    "score": 12,
    "reason": "התפקיד הוא הנדסת אינטגרציה וייצור כלים של מערכות אופטיות, אלקטרוניות ומכניות בסביבת semiconductor, ולא תואם לרקע התפעולי, הפייימנטס וה-DevOps של המועמד. נדרש ניסיון מעשי ב-assembly, calibration ו-testing וכן תואר הנדסי, שאין למועמד.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3551,7 +3568,7 @@
    "score": 12,
    "reason": "התפקיד דורש ניסיון מוכח בציוד תקשורת כמו Cisco, Juniper ו-Palo Alto, עבודה שוטפת בשטח ותמיכה בתקלות, וכן Linux כחובה, בעוד שליהמועמד אין ניסיון מעשי בתחום הרשתות והתשתיות. זהו תפקיד מהנדס תקשורת/שטח ולא תפקיד יעד של המועמד.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3568,7 +3585,7 @@
    "score": 12,
    "reason": "התפקיד דורש תואר הנדסה או מדעי המחשב וניסיון של שנתיים לפחות כמהנדס אינטגרציה או מערכות, והתפקיד בתחום הביטחון במודיעין. אין לך תואר הנדסי ולא ניסיון בתפקיד הזה, ואין התאמה לתפקידי היעד שלך.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3585,7 +3602,7 @@
    "score": 12,
    "reason": "התפקיד הוא BDR עם דרישה לשפת גרמנית ברמת אם ולניסיון קודם בפרוספקטינג outbound, מה שאין לך. הוא בעיקר תפקיד מכירות SDR-like, שאינו בתחומי היעד שלך, ואין לך ניסיון בקולד קולינג או SaaS sales.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3602,7 +3619,7 @@
    "score": 12,
    "reason": "המשרה דורשת אישור עבודה בארה\"ב ולעיתים אזרחות אמריקאית, ולכן אינה פתוחה לעבודה מישראל למרות שהיא מרחוק. מעבר לכך, התפקיד הוא הנדסת אינטגרציה ו-REST API בג'אווה, קרוב לרקע שלו, אך אין התאמה לתפקידי DevOps או ניתוח שהוא מחפש.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -3636,7 +3653,7 @@
    "score": 8,
    "reason": "התפקיד הוא הנדסת ייצור ואינטגרציה של מכשירי מטרולוגיה בסמיקונדקטור, ודורש תואר הנדסה (מכאנית/חשמלית) וניסיון מעשי באינטגרציה וכיול, שאין למועמד. אין התאמה לתפקידי DevOps, ניתוח או ניהול פרויקטים.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3653,7 +3670,7 @@
    "score": 8,
    "reason": "התפקיד הוא הנדסת אינטגרציה וייצור ציוד סמיקונדקטור הדורש תואר הנדסה (מכנית/חשמל) והתנסות מעשית בכיול ופתרון תקלות בחומרה, מה שאין ב-CV של המועמד. אין התאמה לתפקידי DevOps, אנליסט, PM או Operations שהוא מחפש.",
    "category": "Production Support / Integration",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3721,7 +3738,7 @@
    "score": 10,
    "reason": "התפקיד הוא BDR/SDR של ייצור לידים ושיחות קרות, שהמועמד לא מחפש, והדרישה היא לשנתיים ניסיון במכירות SaaS שאין בקורות החיים.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3772,7 +3789,7 @@
    "score": 22,
    "reason": "התפקיד הוא BDR שדורש לפחות שנתיים ניסיון בתפקיד BDR, כלומר מחוץ לטווח התפקידים שהמועמד מחפש, ויש לו קשר למכירות outbound שזה פחות מתאים. אין לו ניסיון ב-BDR או ב-cybersecurity, ולכן ההתאמה נמוכה.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3840,7 +3857,7 @@
    "score": 40,
    "reason": "התפקיד דורש 2 שנות ניסיון בניהול תוכניות או פרויקטים וניסיון בניתוח נתונים, ויש לך רקע רלוונטי ב-Agile, SQL ותפעול מערכות תשלומים ב-Nuvei, אבל אין לך ניסיון מוכח בניהול תוכניות טכניות ובפענוח שגיאות feeds ו-GeoJSON, ורמת המשרה Mid מעט מעל הניסיון הנוכחי שלך.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3908,7 +3925,7 @@
    "score": 35,
    "reason": "התפקיד דורש סטודנט לתואר ראשון במדעי המחשב או דאטה עם 18 חודשים לפחות עד סיום, ושנה של ניסיון תכנות מקצועי, ולכן המועמד לא עומד בתנאי הסף. יש התאמה חלקית דרך Python, SQL ורקע באנליזה, אבל חסרים ניסיון תכנות מקצועי וידע ב-AI/ML ו-HANA.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -3942,7 +3959,7 @@
    "score": 45,
    "reason": "התפקיד אנליסט מערכות כספים (Finance Applications Analyst) ב-NICE, עם דרישה ל-1+ שנות ניסיון בפיננסים/חשבונאות אחרי Big Four, ורקע חשבונאי ו-SOX שהמועמד לא מכסה. יש חפיפה לאנליטיקה ולמערכות (SQL, Python, Information Systems), אך חסר ניסיון בחשבונאות ו-US GAAP ובהנהלת חשבונות, ולכן ההתאמה חלקית.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4010,7 +4027,7 @@
    "score": 45,
    "reason": "התפקיד קרוב ל-SRE אבל ממוקד בתשתיות רשת פיזיות ותורנויות on-call, והמודעה לא מציינת שנים ניסיון. ליד הפרופיל יש בסיס בנטוורקינג (Wireshark, Linux, AWS VPC) ו-Python, אך חסר ניסיון מעשי בציוד רשת ובאוטומציה ברמת תשתית.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4027,7 +4044,7 @@
    "score": 35,
    "reason": "התפקיד הוא Treasury Analyst, סוג תפקיד שמתאים לרקע אנליטי-פיננסי של המועמד, אך הדרישות כוללות ניהול תיק של 4 מיליארד דולר, FX trading, SOX וניסיון בטרזרי שאין למועמד. בנוסף נדרש English native, מה שמחליש את ההתאמה.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4061,7 +4078,7 @@
    "score": 82,
    "reason": "תפקיד DevOps ג'וניור עם דרישה של 1-2 שנות ניסיון, והמועמד מתאים בזכות קורס DevSecOps עם Kubernetes, AWS, Terraform ו-Docker, וניסיון במוניטורינג ובניתוח לוגים ב-Nuvei. פערים: אין ניסיון מוכח ב-GCP או בעבודה עם proxy providers, וצריך ניסיון פיתוח בשרת בפועל.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4078,7 +4095,7 @@
    "score": 42,
    "reason": "התפקיד הוא Programmatic Ad Ops, תחום אנליסטי-תפעולי קרוב לרקע של Nuvei, אך הוא דורש 2+ שנות ניסיון ספציפי ב-DSP/SSP ו-RTB ו-Web/In-App, שאינם מופיעים בקורות החיים. הדרישה לניסיון מעשי בתחום היא פער משמעותי.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4095,7 +4112,7 @@
    "score": 35,
    "reason": "התפקיד BDR בתחום מכירות SaaS שמכוון לשוק בריטניה, והמועמד מתאים לתפקידי BD כמו BDR/BD associate, אך זה תפקיד סיעתי אאוטבאונד עם דרישה ל-2+ שנות ניסיון במכירות ו-lead generation שאין לו. הוא גם מציין מכירה מתמדת ו-cold calling שלא מופיעים ב-CV, לכן ההתאמה חלשה.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4112,7 +4129,7 @@
    "score": 35,
    "reason": "התפקיד דורש לפחות שנתיים ניסיון ב-ad operations עם ניסיון מעשי ב-GAM, VAST/IMA, Prebid/OpenRTB ו-SSP/DSP, ולמועמד אין ניסיון בתחום ה-ad-tech. יש חפיפה חלקית בניתוח תקלות, פערי דיווח ותהליכי תפעול מול שותפים (Nuvei, Max), אבל הפערים בכלים המרכזיים גדולים.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4129,7 +4146,7 @@
    "score": 25,
    "reason": "התפקיד הוא שיווק קהילתי וצמיחה בתחום Web3 ולא אחד מתפקידי היעד של המועמד, והמודעה לא מציינת דרישות ניסיון ברורות. אין הגבלת מיקום מפורשת לתעסוקה מרחוק מישראל, אך אין התאמה למיומנויות ה-CV כמו DevOps, ניתוח נתונים או תפעול תשלומים.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -4163,7 +4180,7 @@
    "score": 22,
    "reason": "התפקיד דורש 2+ שנות ניסיון מעשי בהפעלה ותמיכה במערכות מורכבות, שדה, הדרכה והתקנות בשטח, ודורש רקע הנדסי (אלקטרוניקה/מכונות/מערכות) והפעלת רחפנים, שאינם בתחומי המועמד. יש חפיפה חלקית בתמיכה טכנית בזמן אמת, תקשורת באנגלית ותהליכים, אבל זה לא תפקיד במסלול היעד (DevOps, אנליסט, PM, PM מוצר).",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4180,7 +4197,7 @@
    "score": 22,
    "reason": "התפקיד דורש 2-5 שנות ניסיון בלוגיסטיקה תפעולית ועבודה מול מרלו\"ג ומחסנים, ואין לקנדידט רקע כזה; יש לו בסיס באקסל, SQL ותפעול תשלומים ב-Nuvei, אך זו התאמה חלקית בלבד לתפקיד לוגיסטי מובהק.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4265,7 +4282,7 @@
    "score": 55,
    "reason": "התפקיד הוא Implementation Manager בתחום הטמעת לקוחות ו-project management, שקרוב לרקע שלך בניהול פרויקטים ו-Nuvei, אבל הדרישות כוללות 2+ שנות ניסיון בשירות לקוחות וב-payroll בצפון אמריקה, וניסיון ספציפי ב-payroll/HRIS שאין ב-CV. יש גם דרישת AI-builder שמתאימה חלקית לעבודה עם Python ואוטומציות, אבל אין ניסיון מוכח בבניית פתרונות AI.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4282,7 +4299,7 @@
    "score": 12,
    "reason": "המשרה היא Delivery Manager בתחום ניהול משלוחים ב-Agile, תפקיד שמתאים לכיוון PM חלקית, אבל היא דורשת אזרחות אמריקאית או הרשאת עבודה בארה\"ב ולכן אינה פתוחה למועמד מישראל (Remote from abroad). בנוסף אין דרישת שנים מפורשת והניסיון בניהול פרויקטים מצומצם יחסית לדרישות של עבודה מול CMS.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -4299,7 +4316,7 @@
    "score": 22,
    "reason": "התפקיד דורש רקע קליני מעמיק וניסיון בהרמוניזציה של נתונים קליניים ומיפוי טרמינולוגיה, שאינם קיימים ב-CV. יש התאמה חלקית בפייתון, אוטומציה ו-data ops, אך הפער הקליני משמעותי.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4350,7 +4367,7 @@
    "score": 42,
    "reason": "התפקיד הוא ניתוח מערכות ERP עם דגש על לוגיסטיקה, והרקע שלך בניתוח מערכות (BA במערכות מידע, SAP S/4HANA, SQL) רלוונטי חלקית. עם זאת הדרישה לניסיון בלוגיסטיקה ושרשרת אספקה לא קיימת בקורות החיים, ולא צוין מספר שנות ניסיון ברור; המיקום באשקלון מרוחק מתל אביב.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4367,7 +4384,7 @@
    "score": 35,
    "reason": "התפקיד דורש לפחות 2 שנות ניסיון במערכות ארגוניות, Git/CI/CD ו-APIs, ואין ניסיון ב-Salesforce או ב-Informatica שמוזכרים כיתרון. יש חפיפה חלקית ב-DevOps וב-troubleshooting מ-Nuvei, אך הדרישות מכוונות למשרה בכירה יותר ולא ל-junior.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4384,7 +4401,7 @@
    "score": 60,
    "reason": "התפקיד System Analyst הוא יעד מוצהר, והדרישה היא שנה ניסיון מסחרי, עם SQL מתקדם, ניסיון ב-systems analysis (ERD) ו-Python שמתאימים. חסרים ניסיון מסחרי כ-System Analyst, ידע ב-REST APIs ו-UML/BPMN, וכן PostgreSQL. המיקום Worldwide עם שעות עבודה בטווח GMT-2 עד GMT+5 מאפשר עבודה מישראל.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -4418,7 +4435,7 @@
    "score": 68,
    "reason": "התפקיד משלב Business Development ו-Project Management, שני תחומי יעד של המועמד, והדרישה לביצוע עצמאי ו-English ברמה גבוהה מתאימה לרקע שלו ב-Nuvei ובתכנון פרויקטים (Agile). החסרון: אין ציון ניסיון שנים מפורש, ואין בקורות החיים ניסיון מכירות או Business Development ישיר, והדרישה ל-Strong orientation toward sales חלשה ביחס לרקע.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4435,7 +4452,7 @@
    "score": 62,
    "reason": "התפקיד הוא Operations Analyst בסטארטאפ, שתואם את הרקע של Nuvei וניתוח נתונים עם SQL, אך הדרישה היא 2+ שנות ניסיון ולא קיים ניסיון ב-travel-tech. יש יתרון ב-Python וב-Ono BA עם ניתוח מערכות.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4486,7 +4503,7 @@
    "score": 62,
    "reason": "התפקיד Technical Product Manager הוא בתחום היעד (Product Manager), אבל תיאור המשרה כמעט ריק ואין פירוט על דרישות שנים או כלים. הרקע של המועמד ב-Nuvei, SQL, Python ו-Agile מתאים, אך חסר מידע על רמת הבכירות ועל הדרישות הטכניות בפועל.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4554,7 +4571,7 @@
    "score": 42,
    "reason": "התפקיד הוא Product Manager ב-PostHog עם דגש על ניתוח נתונים ואנליטיקה, ותואם חלקית לרקע האנליטי והטכני של המועמד (SQL, Python). עם זאת, המשרה מבקשת רקע של מייסד טכני או product engineer שכתב קוד, וחוויית PM של המועמד מוגבלת, ולכן ההתאמה חלשה-בינונית. המשרה מסומנת כעבודה מרחוק מחו\"ל, וגם שם יש לוודא שהחברה מוכנה להעסיק מישראל.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -4571,7 +4588,7 @@
    "score": 20,
    "reason": "התפקיד דורש ניסיון מוכח בהפעלת מערכות סוכני LLM בייצור, עבודה עצמאית מלאה על ארכיטקטורה ותשתית, ו-MCP servers, וכל זה חסר בפרופיל. הרקע ב-DevSecOps מתאים לחלק מהתשתית, אבל הדרישה ל-GCP ולניסיון מעשי בסוכני AI מרחיקה את המועמד מהתפקיד.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -4588,7 +4605,7 @@
    "score": 35,
    "reason": "התפקיד הוא Product Manager, תפקיד יעד, אבל הדרישה ל\"הוכחת ניסיון\" וניהול מלא של מחזור חיי מוצר מצביעה על רמה בינונית-בכירה, והמועמד אין לו ניסיון מוכח כ-PM. יתרון אפשרי מ-Nuvei ומהרקע הטכני (DevSecOps, Python, SQL), אבל בניסיון הניהולי יש פער משמעותי.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4741,7 +4758,7 @@
    "score": 5,
    "reason": "המשרה מיועדת לבעלי שליטה ביפנית ברמת שפת אם או עסקית ולהיות מבוססים בטוקיו עם זכויות עבודה ביפן, וזה לא מתאים למועמד. בנוסף מדובר ב-BDR (דומה ל-SDR) שאינו יעד עבורו.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -4758,7 +4775,7 @@
    "score": 0,
    "reason": "המשרה מוגבלת לתושבים או לבעלי אישור עבודה בארה\"ב (ודורשת לעיתים אזרחות אמריקאית), ולכן אינה אפשרית מישראל גם בעבודה מרחוק. בנוסף, הדרישות כוללות ניסיון בניהול מוצרי API ובכלי Splunk ו-Postman שחסרים למועמד.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -4775,7 +4792,7 @@
    "score": 5,
    "reason": "המשרה דורשת אזרחות או אישור עבודה בארה\"ב ושהות באזור הברית בלבד, ולכן לא ניתן לעבוד ממישראל גם במסגרת remote. בנוסף היא דורשת 2+ שנות ניסיון בניהול הצעות או תפעול עסקי בהקשר של government contracting, שאין לו ברקע.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -4809,7 +4826,7 @@
    "score": 8,
    "reason": "זו משרת מכירות שטח (Pharmaceutical Sales) עם עמלה ונסיעות, ולא תפקיד אנליסט, PM או DevOps שמטרתו המועמד. אין ניסיון בפארמה או מכירות שטח, והמשרה דורשת נהיגה ואחריות לטריטוריה.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4826,7 +4843,7 @@
    "score": 8,
    "reason": "זו משרת מכירות שטח בפארמה (Pharmaceutical Sales) עם עמלה, שאינה ברשימת התפקידים שהמועמד מחפש. אין לו ניסיון במכירות פארמה או בשטח, והמשרה דורשת נסיעה ורישיון נהיגה.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4843,7 +4860,7 @@
    "score": 50,
    "reason": "התפקיד הוא BDR בחברת התשלומים Rapyd, סוג תפקיד שמופיע ברשימת היעדים כ-Business Development (BDR, לא SDR), וההקשר בתשלומים מתאים לרקע של המועמד ב-Nuvei ו-Max. עם זאת, הדרישה היא 2+ שנות ניסיון במכירות או BDR/SDR עם יעדי מכירה ו-cold outreach, ואצל המועמד יש ניסיון במכירות וב-call center אבל לא ניסיון BDR ייעודי, ולכן ההתאמה בינונית.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -4945,7 +4962,7 @@
    "score": 72,
    "reason": "התפקיד דורש שנת ניסיון בתפקיד תפעולי מדויק, וזה מתאים לניסיון שלך ב-Nuvei ובמוקד Max, כולל עבודה עם תשלומים ו-Excel. הפער: נדרש אנגלית ברמה גבוהה לכתיבה ולעל-פה, ואין ציון של ניסיון ישיר ב-KYC או בתהליכי compliance.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "gaming company",
    "remote": false,
    "years_checked": true
@@ -5081,7 +5098,7 @@
    "score": 35,
    "reason": "התפקיד הוא Product Manager למכשירים רפואיים הדורש 2-5 שנות ניסיון ב-PM בחברה גלובלית וניסיון בתחום המכשירים הרפואיים, שאין למועמד ב-CV. יש התאמה חלקית בניהול פרויקטים ו-Agile, אך הפער בניסיון ייעודי כ-PM ובתחום הרפואי משמעותי.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -5268,7 +5285,7 @@
    "score": 10,
    "reason": "המשרה דורשת אזרחות או הרשאה לעבוד בארה\"ב ולכן אינה פתוחה למועמד מישראל, למרות שהתפקיד עצמו (DevOps עם GitHub Actions, Terraform, Docker, AWS) קרוב לרקע שלו מקורס DevSecOps. הגבלת הגיוס לתושבי ארה\"ב מורידה את הציון באופן משמעותי.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5285,7 +5302,7 @@
    "score": 10,
    "reason": "המשרה דורשת אזרחות או הרשאה לעבוד בארה\"ב ואפשרות לקבל סיווג ביטחוני פדרלי, כך שאין לי גישה אליה מישראל. בנוסף, התפקיד SRE עם Kubernetes, Prometheus ו-Terraform דורש ניסיון ייצור מעשי שאינו קיים אצלי בעומק.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5302,7 +5319,7 @@
    "score": 25,
    "reason": "התפקיד מוגדר כ-Business Development אך בפועל הוא בעיקר prospecting, קוולפיקציה של לידים וסגירת עסקאות, קרוב ל-SDR/AE שהמועמד לא מעוניין בו. הרקע ב-Max וב-call center ו-CRM תואם חלקית, אך אין ניסיון מכירות ישיר, והדרישה היא שנה-שנתיים ניסיון במכירות או שירות לקוחות.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5336,7 +5353,7 @@
    "score": 74,
    "reason": "תפקיד Business Analyst בתחום Antifraud ו-Disputes בתקופה של שנה לפחות ניסיון, שמתאים לרקע הניתוח והתשלומים של המועמד ב-Nuvei ול-SQL מתקדם מ-BA. הפער: אין ניסיון ישיר בכלי fraud/transaction monitoring, והמשרה מציינת Worldwide עם תמיכה ברילוקיישן ל-Georgia, ללא הגבלה מפורשת לתושבים.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5353,7 +5370,7 @@
    "score": 68,
    "reason": "התפקיד Liquidity Operations Analyst מתאים לרקע של Nuvei בניטור מערכות תשלום ו-SQL ו-Python, וכולל דוחות, ניטור דשבורדים וזיהוי חריגות. הפער: אין דרישת שנים מוצהרת, אך אין ניסיון בקריפטו/DeFi ובנתוני מסחר, והמשרה מוצעת מרחוק מחו\"ל.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5370,7 +5387,7 @@
    "score": 55,
    "reason": "התפקיד הוא אנליסט ג'וניור במחלקת Integrated Risk Management בתחום מאקרו ובנקאות, והוא נמצא בקטגוריית האנליסט הפיננסי שהמועמד מחפש. הפער: הדרישה לתואר בכלכלה או פיננסים ולניתוח דוחות כספיים ומדדי סיכון (NPL, cost of risk, ROE), בעוד שלמועמד יש תואר במנהל עסקים ומערכות מידע, Excel ו-SQL, ואין ניסיון מוכח בניתוח מאקרו.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5387,7 +5404,7 @@
    "score": 50,
    "reason": "התפקיד Product Analyst ברמת Junior עד Middle הוא סוג תפקיד מתאים לרקע אנליטי ו-SQL/Python של המועמד, אבל המודעה מציעה העברה למקסיקו או גרוזיה ומשרד, ולכן יש ספק אם אפשר לעבוד מישראל. בנוסף, אין ניסיון ישיר בניתוח מוצר או במתמטיקה מתקדמת שהמודעה דורשת.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5404,7 +5421,7 @@
    "score": 45,
    "reason": "התפקיד Risk Analyst הוא סוג תפקיד יעד (אנליסט סיכונים) ברמת כניסה, ללא דרישת ניסיון, והעבודה מרחוק מאזור GMT-2 עד GMT+5 מתאימה לישראל. עם זאת, הדרישה לרקע כמותי חזק במתמטיקה והסתברות וסטטיסטיקה מתמטית, וידע בשוק ההון, אינה מכוסה ב-CV, ולכן ההתאמה חלקית; SQL ו-Python בסיסיים קיימים, והניסיון ב-Nuvei בתחום הפיננסי רלוונטי.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5421,7 +5438,7 @@
    "score": 42,
    "reason": "התפקיד הוא אנליסט FP&A ברמת Middle, סוג תפקיד שמתאים לרקע אנליטי ו-SQL/Python, אבל הוא דורש הבנה של P&L בנקאי ו-Excel מתקדם שאינם מופיעים בקורות החיים. המשרה פתוחה ל-Worldwide אך כוללת סיוע בהעברה למקסיקו ומשרד, ולכן יש סיכון שהעבודה מרחוק מישראל לא תתאפשר.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5438,7 +5455,7 @@
    "score": 25,
    "reason": "התפקיד הוא תמיכת IT ואבטחת מידע (MDM, onboarding/offboarding, תאימות SOC 2) ולא תפקיד יעד. הדרישה היא שנה עד שלוש שנים של ניסיון IT/אבטחה ושנה-שנתיים ב-AWS או GCP, ואין לי ניסיון IT admin או MDM. יש חפיפה חלקית ב-AWS, IAM ו-Linux מקורס ה-DevSecOps וב-Nuvei.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5455,7 +5472,7 @@
    "score": 12,
    "reason": "התפקיד הוא Business Analyst בתחום מידע לקוחות ו-KYC בבנק, והמועמד מתאים מבחינת SQL ורקע מערכות מידע, אך המודעה מחייבת אנגלית B2 ולעיתים משרה מבוססת מחוץ לישראל. המודעה מוגדרת Remote from abroad, והיא מגבילה את ההעסקה למיקומים בג'ורג'יה ומקסיקו או משרד, כך שאין אפשרות עבודה מלאה מישראל.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5506,7 +5523,7 @@
    "score": 22,
    "reason": "התפקיד הוא BDR/SDR של מכירות outbound, שהמועמד לא מחפש ולא נמצא בתחום הניסיון שלו, והוא דורש לפחות שנת ניסיון במכירות B2B. יש התאמה חלקית דרך הכרת DevOps ו-Kubernetes מקורס DevSecOps, אבל אין ניסיון מכירתי אמיתי.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -5523,7 +5540,7 @@
    "score": 62,
    "reason": "התפקיד Product Manager הוא יעד מוצהר של המועמד, והמשרה לא מציינת שנות ניסיון מחייבות, אך הדרישות לגבי ניסיון ב-business analysis או consulting הן רק \"Plus\". היתרון: ניסיון ב-SQL, Agile project management ו-systems analysis מתוך BA באונ' Ono. החיסרון: אין ניסיון מוכח כ-PM, והעבודה היא remote from abroad עבור חברה גלובלית, כך שיש לוודא שהמשרה פתוחה למועמדים מישראל.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5540,7 +5557,7 @@
    "score": 55,
    "reason": "התפקיד הוא Operations Analyst בתחום מסחר פיננסי ורישוי נתוני שוק, והוא מבקש 2 שנים לפחות של ניסיון תפעולי, שחלקו מתאים לרקע שלך מ-Nuvei ו-Max. הפער העיקרי הוא היעדר ניסיון ישיר ברישוי market data או ב-exchange policies, אך ניסיון ב-Excel ודיוק תפעולי מתאימים.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5557,7 +5574,7 @@
    "score": 55,
    "reason": "התפקיד Project Manager הוא יעד מוצהר, ודורש 2 שנות ניסיון בניהול פרויקטים ארגוניים, שאין לך כרגע בצורה מלאה (יש לך Agile מ-Ono ו-OCC Monitoring ב-Nuvei). יתרון: ניסיון תפעולי בפיננסים/תשלומים ו-SQL, אבל חסרים ניסיון באינטגרציות API של ברוקראז' וקריפטו ו-KYC/AML.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5591,7 +5608,7 @@
    "score": 35,
    "reason": "התפקיד הוא Project Manager, תפקיד יעד, אך דורש לפחות 2 שנות ניסיון ב-PMO או ניהול פרויקטים בתחום החומרה/אלקטרוניקה ותעשיית הביטחון, וכן בוגר הנדסת תעשייה וניהול, שאינו מהרקע של המועמד. ל-CV יש Agile ו-SAP, אך אין ניסיון בחומרה או ביטחון, ולכן ההתאמה חלשה.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -5608,7 +5625,7 @@
    "score": 22,
    "reason": "התפקיד הוא Product Manager בתחום הפארמה עם דרישה לבסיס מדעי/רפואי (תואר בתחום החיים או רוקחות) וניסיון קודם בפארמה/ביוטק, שאין ל-CV. הדרישה ל-2-3 שנות ניסיון כ-PM בחברה בינלאומית וההתמחות הרפואית מרחיקות את המועמד מהתפקיד למרות שתפקיד PM הוא יעד.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -5625,7 +5642,7 @@
    "score": 12,
    "reason": "התפקיד הוא עוזר/ת מנהל ותיק לסגן נשיא, דורש 2-5 שנות ניסיון בניהול משרד לבכירים ואינו מתאים לרקע הנוכחי של המועמד (ניטור תשתיות תשלומים, DevSecOps ו-BA). אין כאן מיומנויות טכניות או סוג תפקיד מהיעדים שהוגדרו.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -5642,7 +5659,7 @@
    "score": 12,
    "reason": "התפקיד הוא מצוינות תפעולית ואיכות סביבה במפעל (Lean, Kaizen, OpEx, ניהול רעלים), תחום שאינו ברשימת היעד של המועמד וללא ניסיון ב-Lean או בהובלת שיפורים. הדרישה לניסיון בהובלת תהליכי שיפור היא חובה, והמועמד מכיר SAP ו-Excel בלבד בחלקית, כך שההתאמה נמוכה.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -5659,7 +5676,7 @@
    "score": 10,
    "reason": "התפקיד הוא BDR לשוק ה-mid-market בגרמניה ו-DACH, וזה תחום יעד, אבל הוא דורש שפה גרמנית ברמת C2 שאינה קיימת בפרופיל, ומשרד היברידי במינכן. המשרה גם מגבילה גיוס לאזורי זמן של האיחוד האירופי, כך שעבודה מישראל כמעט בלתי אפשרית. בנוסף, הדרישה היא שנה ניסיון לפחות בסביבה מהירה, וכניסה מתאימה לרמת הבכירות.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5676,7 +5693,7 @@
    "score": 8,
    "reason": "זו אינה משרה פתוחה אלא רשימת המתנה לקהילת הכישרונות של K2 Space, ללא תפקיד ספציפי או דרישות ברורות. בנוסף, המשרה דורשת אישור ITAR (אזרח אמריקאי או Green Card), והמועמד אינו עומד בדרישה זו.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5693,7 +5710,7 @@
    "score": 5,
    "reason": "זו אינה משרה פתוחה אלא רשימת המתנה כללית (talent community) ללא תפקיד מוגדר, ולכן אין התאמה ממשית. בנוסף, המשרה דורשת עמידה בדרישות ITAR ו-U.S. person, מה שמצמצם מאוד את האפשרות להתקבל מישראל.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5710,7 +5727,7 @@
    "score": 5,
    "reason": "זו הודעת רשימת המתנה/מאגר מועמדים ללא תפקיד ספציפי, והמשרה דורשת אזרחות אמריקאית או רישיון ייצוא (ITAR), מה שאינו תואם למועמד שאינו אמריקאי. בנוסף, התחום (הנדסת חלליות) רחוק מהרקע של המועמד ב-DevOps, ניתוח ותפעול תשלומים.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5727,7 +5744,7 @@
    "score": 5,
    "reason": "התפקיד הוא BDR outbound מסוג SDR שהמועמד לא מחפש, ודורש C2 בגרמנית שאין בקורות החיים. המשרה גם מוגבלת לאזורי זמן של EU בלבד ואינה פתוחה לעבודה מישראל, ולכן ההתאמה נמוכה מאוד.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -5761,7 +5778,7 @@
    "score": 12,
    "reason": "התפקיד הוא נציג מכירות פארמה עם רכב ורישיון נהיגה לשטח ותחום אימונולוגיה, מחוץ לתחומי היעד שלך (DevOps, אנליסט, PM, PM). אין לך ניסיון במכירות פארמה או בשטח, והתפקיד דורש ניסיון שטח ורישיון נהיגה שלא צוינו בקורות החיים.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -5812,7 +5829,7 @@
    "score": 42,
    "reason": "התפקיד הוא Business Systems Analyst עם דגש על Salesforce, שהוא תחום שאין לי בו ניסיון מעשי מוכח, ודורש 2+ שנות ניסיון ב-Salesforce וב-system analysis. יש התאמה בניתוח מערכות (BA במערכות מידע, SQL, Agile) אבל הפער ב-Salesforce ופיתוח Apex/Triggers משמעותי.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -5914,7 +5931,7 @@
    "score": 55,
    "reason": "תפקיד Product Manager הוא יעד מוצהר של המועמד, אבל הדרישה היא 2–4 שנות ניסיון כ-PM ודורשת שליטה ב-AI בבניית מוצרים, שאין לה בסיס מוצג ב-CV. יש התאמה בחשיבה אנליטית (SQL, Python) ובניהול פרויקטים ב-Agile, אך חסר ניסיון מוצרי ישיר.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -5999,7 +6016,7 @@
    "score": 30,
    "reason": "התפקיד דורש LLB/JD ו-2+ שנות ניסיון כעורך דין תאגידי, שאין לכם ברקע, ולכן זו התאמה חלשה למרות שזה סטארטאפ מוקדם עם תפקיד Customer Success. ניסיון ה-CRM וה-Max ב-Customer Success לא מספיקים לדרישת הרקע המשפטי.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -6101,7 +6118,7 @@
    "score": 62,
    "reason": "תפקיד Technical Operations בחברת גיימינג B2C סטארטאפ בת״א, כולל ניהול קמפיינים והגדרות ב-Admin ומעקב live, וזה קרוב לרקע התפעולי והטכני של המועמד (Nuvei, ניטור ו-CRM). פער: נדרשת אנגלית ברמה גבוהה ולא מצוינים שנים ניסיון, והתפקיד לא ברור מבחינת דרג.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6118,7 +6135,7 @@
    "score": 35,
    "reason": "התפקיד הוא Game Provider Account Manager בסטארטאפ גיימינג, תפקיד קשור לשותפויות ואנליטיקה אך לא ברשימת היעד המובהקת. דורש לפחות שנה ניסיון בתעשיית הגיימינג, שאין לכם, וגם אנגלית ברמת שפת אם, כך שההתאמה חלשה.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6135,7 +6152,7 @@
    "score": 40,
    "reason": "התפקיד דורש 2+ שנות ניסיון כ-Analytics/BI Engineer עם SQL ו-dbt מעמיקים, וזה תחום שאין לך בו ניסיון מקצועי ישיר. יש חפיפה טובה ב-SQL, ETL ו-Python, אבל הדרישה לניסיון בהנדסת נתונים ו-LLM/AI מרחיקה אותך מהפרופיל הנוכחי.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6152,7 +6169,7 @@
    "score": 30,
    "reason": "התפקיד הוא Product Manager, תפקיד יעד, אבל המודעה דורשת ידע עמוק במערכות עסקיות מורכבות, ניסיון בניהול יוזמות מקצה לקצה ובקיאות טכנית ב-API, אינטגרציות ו-AI, ואין בקורות החיים ניסיון ב-PM מוכח. המיקום בחיפה מחוץ לאזור המרכז המועדף, ולא מצוין ניסיון נדרש בגלוי.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6305,7 +6322,7 @@
    "score": 22,
    "reason": "התפקיד דורש ניסיון מוכח בניהול תשתיות חשמל, אנרגיה סולארית ורגולציית משק החשמל, וניהול צוותים, והמועמד אין לו ניסיון בתחומים אלה (הרקע שלו בתפעול תשלומים ב-Nuvei ובניהול משמרות ב-Max אינו מספיק). המיקום בקיסריה ודרישת הנוכחות הפיזית בקיבוצים גם מקשים על הגעה להתאמה.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6407,7 +6424,7 @@
    "score": 35,
    "reason": "התפקיד הוא Product Manager, תפקיד יעד של המועמד, אבל התיאור באתר הוא כמעט ריק ואין בו דרישות שנות ניסיון או רמת בכירות. יש התאמה חלקית ברקע ב-Agile וניתוח מערכות מ-Ono ובתחום התשלומים מ-Nuvei, אך אין מספיק מידע כדי להעריך את ההתאמה בפועל.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6475,7 +6492,7 @@
    "score": 35,
    "reason": "התפקיד דורש לפחות 2 שנות ניסיון בניהול קהילות או רשתות חברתיות, ואין ל-CV ניסיון כזה. המועמד מתאים באופן חלקי בזכות ניתוח מדדים וגישת ניהול תקלות, אבל חסרים ניסיון בגיימינג ויצירת תוכן.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "gaming company",
    "remote": false,
    "years_checked": true
@@ -6492,7 +6509,7 @@
    "score": 35,
    "reason": "התפקיד נקרא BDR, שהוא בתחום היעד, אבל בפועל מדובר בפרוספקטינג יוצא וחיוגים ללקוחות חדשים, קרוב ל-SDR שהמועמד לא מעוניין בו. הדרישה לניסיון קודם כ-BDR או בתפקיד מכירות דומה ולקריירה ב-B2B tech sales לא מתקיימת בקורות החיים, ואין ניסיון במכירות מבוססות יעדים מלבד תפקידי שירות ומשמרות ב-Max.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6543,7 +6560,7 @@
    "score": 12,
    "reason": "התפקיד הוא SecOps/Incident Response שמחייב לפחות שנתיים ניסיון בתגובה לאירועים או SOC Tier 2/3, וכולל כוננות ופיתוח זיהוי מתקדם; הרקע שלי ב-Nuvei הוא ניטור תשלומים ו-OCC, אבל אין לי ניסיון ב-CrowdStrike, Splunk, Cortex XSOAR או Entra ID, והתחום הוא SOC/cyber שאינו ביעד שלי.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6560,7 +6577,7 @@
    "score": 8,
    "reason": "התפקיד דורש תואר הנדסה ו-2 שנות ניסיון בשילוב מערכות חומרה ותוכנה, ואין לך רקע הנדסי ייעודי כזה. הוא גם רחוק מתחומי היעד שלך (DevOps, אנליסט, PM או PM מוצר), ולכן ההתאמה נמוכה מאוד.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -6568,7 +6585,7 @@
   {
    "title": "BDR (Business Development Representative)",
    "company": "Lusha",
-   "url": "https://www.lusha.com/careers/co/tel-aviv/A0.576/bdr-business-development-representative/",
+   "url": "https://www.lusha.com/careers/co/tel-aviv/A0.576/bdr-business-development-representative/?t=1795337599106",
    "location": "Tel Aviv-Yafo, Israel · Tel Aviv-Yafo, Tel Aviv District, Israel",
    "source": "comeet",
    "posted": "2026-11-11T12:08:51Z",
@@ -6577,7 +6594,7 @@
    "score": 12,
    "reason": "התפקיד הוא BDR/SDR של פרוספקטינג אאוטבאונד בלבד, והמועמד לא מחפש SDR. הדרישה לשנה לפחות של ניסיון BDR/SDR ב-B2B SaaS וניסיון מוכח ביעדי מיטינגים לא קיימים ב-CV, ואין התאמה לכלי GenAI ולמכירות אאוטבאונד.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6594,7 +6611,7 @@
    "score": 62,
    "reason": "התפקיד הוא Operations בקרן השקעות עם דגש על תפעול תזרימים, מול בנקים ו-fund administrator, ומתאים לרקע התפעולי והפיננסי בתשלומים של Nuvei. חסרים ניסיון בחזית ה-back-office הפיננסי, היכרות עם KYC/FATCA ו-HubSpot, והתפקיד לא מציין שנות ניסיון מחייבות.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6611,7 +6628,7 @@
    "score": 22,
    "reason": "התפקיד הוא אנליסט השקעות (Equity Analyst) בקרן גידור טכנולוגית הדורשת חשיבה פונדמנטלית, מחקר עצמאי ו-capital markets, מיומנות שאין לך ברקע. יש התאמה חלקית בשימוש ב-Excel ובניתוח, אך אין ניסיון בהשקעות או בשוק ההון.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6628,7 +6645,7 @@
    "score": 62,
    "reason": "תפקיד BI/analytics שמתאים לתחום האנליסט שלך, עם SQL מתקדם ו-Python, אבל הוא דורש dbt, כלי הדמיה כמו Tableau/Looker/Power BI וניסיון בסטטיסטיקה שלא מופיעים בקורות החיים. המשרה מרוחקת מישראל ומוגדרת כ-Remote from abroad, והמיקום הפתוח לתושבי מדינות נוספות לא ברור מהתיאור, כך שיש סיכון שהגיוס יוגבל.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -6645,7 +6662,7 @@
    "score": 8,
    "reason": "המשרה דורשת הרשאה לעבוד בארה\"ב ולעיתים אזרחות אמריקאית, והיא מיועדת לזרוע DevSecOps מתקדמת עם ניסיון ב-Azure, Key Vault ו-NIST, שאין לך. תפקיד מחוץ לישראל שאינו פתוח לתושבים זרים, ולכן ציון נמוך מאוד.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -6679,7 +6696,7 @@
    "score": 68,
    "reason": "התפקיד משלב תפעול פיננסי, ניהול תזרים, תיאום מול גורמים חיצוניים ו-CRM, וזה קרוב לרקע שלך ב-Nuvei ובתחום התשלומים. חסרים ניסיון ישיר בתפעול קרנות, KYC/FATCA ו-HubSpot, אבל הרמה מתאימה וניתן להתקבל על בסיס ניתוח, Excel ומיומנויות תפעול.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6696,7 +6713,7 @@
    "score": 58,
    "reason": "התפקיד הוא Data Analyst, תפקיד יעד, והמועמד מתאים בשפות SQL ו-Python. הדרישה לשנתיים ניסיון כ-Data Analyst ומיומנות SQL Server ידועה ברמה גבוהה נמוכה מעט מהמועמד, וחסר ידע מוכח בסטטיסטיקה ו-R.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6713,7 +6730,7 @@
    "score": 55,
    "reason": "תפקיד Product Manager הוא יעד מוצהר, אך הדרישה היא 2+ שנות ניסיון ב-PM ו-Scrum ומוצרי נתונים, ואין לי ניסיון מוצרי מעשי. יש חפיפה טובה ב-SQL, ניתוח מערכות, Agile והבנת ענן, אבל חסר ניסיון בניהול מוצר וב-Analytics platforms.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6730,7 +6747,7 @@
    "score": 10,
    "reason": "התפקיד הוא BDR/SDR עם דגש על cold calling מאסיבי, וזה סוג תפקיד שהמועמד לא מחפש ולכן מדורג נמוך מאוד. בנוסף נדרשת שפת אם אנגלית ועבודה לפי שעות ארה\"ב, שאינן מכוסות בפרופיל.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6781,7 +6798,7 @@
    "score": 72,
    "reason": "תפקיד BDR הוא קטגוריית יעד (Business Development) ברמת כניסה, ולא נדרש ניסיון קודם בתחום. הרקע ב-Nuvei ו-Max בשירות לקוחות, CRM ותקשורת, לצד הכשרת DevSecOps, תואם את הדרישות, אך חסר ניסיון מכירות B2B/SDR ושליטה באנגלית ברמת native שהמשרה דורשת.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6815,7 +6832,7 @@
    "score": 62,
    "reason": "תפקיד BDR הוא סוג תפקיד יעד (Business Development) ברמה מתאימה, אבל הוא דורש לפחות שנה ניסיון במכירות B2B או SDR/BDR, שאין לקנדידט במפורש. יש חפיפה טובה במיומנויות כמו CRM, מחקר חשבונות, עבודה מול צוותי DevOps ו-Cloud דרך Nuvei ולימודי DevSecOps, אך חסר ניסיון מכירות ישיר.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6832,7 +6849,7 @@
    "score": 55,
    "reason": "התפקיד Junior Customer Success Manager בחברת גיימינג מתאים כ-foot in the door, ולכן ההתאמה נבחנת לפי יכולת קבלה לעבודה. לרקע של המועמד יש ניסיון רלוונטי בשירות לקוחות, CRM ומעקב אחר תקלות ב-Nuvei, אבל אין תיאור משרה, ולכן אין וודאות לגבי הדרישות בפועל.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "gaming company",
    "remote": false,
    "years_checked": true
@@ -6849,7 +6866,7 @@
    "score": 40,
    "reason": "התפקיד DevOps בתחום הענן עם דרישה לשנתיים ניסיון לפחות וניסיון מוכח ב-IaC ו-Kubernetes, כשהמועמד מכיר היטב את AWS, EKS ו-Terraform מקורס ה-DevSecOps אך חסר ניסיון מקצועי כ-DevOps. יש גם דרישה למנטורינג של צוות ג'וניורים, מה שמרמז על רמה בכירה יותר.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -6883,7 +6900,7 @@
    "score": 52,
    "reason": "התפקיד דורש ניסיון בניתוח נתונים ו-Python, שיש לכם בסיס בהם (SQL, Python, טיפול באירועים ב-Nuvei), אך חסר רקע סייבר מוצהר והתפקיד מכונה 'experienced' בלי שנות ניסיון מוגדרות. בזכות אופי הסטארטאפ והכשרת DevSecOps זו כניסה אפשרית.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -6900,7 +6917,7 @@
    "score": 40,
    "reason": "התפקיד הוא DevOps/Platform בתחום היעד, אבל הדרישות כוללות GKE בייצור, Pulumi ESC, GCP (Pub/Sub, Cloud SQL), Cloudflare כקוד ואחריות לאישור PR ולאירועי ייצור, ואין בקורות החיים ניסיון בהם. ברקע יש Kubernetes/EKS ו-Terraform, אך הרמה נראית בכירה יותר ממה שהמועמד מציע, ואין ציון שנות ניסיון מפורש.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -6985,7 +7002,7 @@
    "score": 35,
    "reason": "התפקיד הוא Product Manager, תפקיד יעד של המועמד, והמיקום בתל אביב תואם. אך התיאור חסר פירוט על דרישות הניסיון והכישורים, ולכן קשה לאמוד את רמת הבשלות ואת הפער מול הרקע של המועמד.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7070,7 +7087,7 @@
    "score": 62,
    "reason": "התפקיד הוא BDR/SDR ארגוני ב-REAL בתל אביב, וזה סוג תפקיד יעד מבחינת הסדר העדיפויות. הרקע של המועמד במוקד שירות, CRM ו-Genesys מתאים לפנייה ללקוחות, אבל אין בתיאור פירוט על דרישות מכירה ספציפיות, ולכן הציון בינוני-גבוה.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7087,7 +7104,7 @@
    "score": 35,
    "reason": "התפקיד דורש לפחות 2 שנות ניסיון בניהול אירועי Production ב-SaaS וכולל תורנות Incident Manager, שזה מעבר לתפקידים הנוכחיים שלך במסגרת מוניטורינג תשלומים. יש חפיפה ב-incident handling, RCA ו-SQL, אך חסרים ניסיון ב-ITIL ובניהול תשתיות ענן בפועל.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7104,7 +7121,7 @@
    "score": 32,
    "reason": "התפקיד דורש ניסיון מוכח כ-DevSecOps, ניסיון מעשי ב-GCP וב-Kubernetes בפרודקשן וניהול CVE, ואילו ל-CV יש בעיקר קורס DevSecOps עם AWS/EKS ותפקיד ניטור ב-Nuvei. יש חפיפה טובה ב-Kubernetes, Docker, CI/CD ו-Python, אך הפער בניסיון מעשי ובכלי אבטחה כמו Wiz ו-Snyk משמעותי.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7121,7 +7138,7 @@
    "score": 30,
    "reason": "התפקיד מוגדר כ-AI Solutions Analyst אך התיאור כמעט ריק, כך שאי אפשר לאמת דרישות ניסיון או כלים. אין התאמה ברורה לרקע של המועמד מעבר לכך שמדובר בתפקיד אנליסט.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7155,7 +7172,7 @@
    "score": 62,
    "reason": "תפקיד BDR הוא יעד מתאים לפי סוג התפקיד, והמשרה מתאימה לרמה ג'וניורית ואינה דורשת ניסיון קודם. הפער המרכזי הוא שהמשרה דורשת אנגלית ברמת שפת אם או שליטה מלאה, וניסיון ב-SDR/BDR או B2B SaaS הוא יתרון בלבד, אך יש בפרופיל רקע רלוונטי מ-Nuvei ו-Max בתחום הלקוחות והתקשורת.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7172,7 +7189,7 @@
    "score": 48,
    "reason": "התפקיד הוא DevOps בסביבת AWS מרובת אזורים עם GitOps, Infrastructure as Code ו-FIPS/STIG, והמשרה לא מציינת שנות ניסיון, כך שהרמה לא ברורה. יש לך בסיס טוב מקורס DevSecOps עם EKS, Terraform ו-CI/CD, אך חסר ניסיון מעשי מוכח בתשתיות ייצור רחבות היקף ובתאימות ביטחונית כמו GovCloud.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7189,7 +7206,7 @@
    "score": 38,
    "reason": "תפקיד שיווק חלקי זמני בחברת GRC לסייבר, לא בתחום המקצועי שלך (אין ניסיון שיווקי). יש התאמה חלקית בניהול קמפיינים דיגיטליים, תוכן ו-HubSpot שלא מופיעים בקורות החיים, ותמיכה בניהול פרויקטים, אך דרישת B2B SaaS וניסיון PPC מעשי היא פער משמעותי.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -7257,7 +7274,7 @@
    "score": 55,
    "reason": "התפקיד מסוג Data Analyst שהוא יעד מובהק, אבל הדרישה היא 2+ שנות ניסיון בניתוח נתונים ודגש חזק על web analytics, GA4/Mixpanel ו-A/B testing שאינם מופיעים בקורות החיים. יש חפיפה טובה ב-SQL, Excel, תהליכי ניתוח ועבודה מול Payments ו-BI, אך חסר ניסיון מוכח בכלי אנליטיקס דיגיטלי ובמבחני A/B.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7274,7 +7291,7 @@
    "score": 52,
    "reason": "התפקיד הוא Solution Engineer לקוחות בתחום האנליטיקה החזוי, ומתאים לרקע של CV בניתוח תקלות, SQL ותמיכה בלקוחות מ-Nuvei ו-Max. עם זאת, המודעה דורשת 2-4 שנות ניסיון בתפקידים מול לקוחות ואנליטיקה, ולמועמד אין ניסיון בלמידת מכונה או ב-B2B SaaS.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7291,7 +7308,7 @@
    "score": 35,
    "reason": "התפקיד BI Developer הוא רלוונטי לרקע ב-SQL ולניתוח נתונים, אך דורש ניסיון קודם בפיתוח BI, ETL ו-Data Warehouse וכן ניסיון ב-Power BI, שאינם מופיעים בקורות החיים. המיקום בחיפה גם הוא מחוץ לאזור המועדף.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7325,7 +7342,7 @@
    "score": 30,
    "reason": "התפקיד הוא אנליסט נתוני סייבר מחקרי עם דגש על AI agents והערכה, ולא מתאים לרקע של מונה ניטור תשלומים. אין דרישת שנים מפורשת, אך חסרים ניסיון בנתוני אבטחה, ניתוח מחקרי מתקדם ו-AI evaluation, והתפקיד נוטה ל-SOC/cyber לפי הגדרת היעד.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7342,7 +7359,7 @@
    "score": 25,
    "reason": "התפקיד הוא אנליסט מודיעין OSINT/WEBINT לזיהוי איומים מקוונים, תחום שאינו ביעד ואינו תואם לרקע ה-SOC/ניטור של המועמד. חסרה דרישת ניסיון מודיעיני מוכח וידע בתחתית הטכנולוגית (underground), והמועמד מתאים יותר לתפקידי Payments/Ops/Analyst.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7359,7 +7376,7 @@
    "score": 22,
    "reason": "תפקיד Investment Banking לאנליסט ראשון ללא ניסיון מקצועי, מחייב רקע פיננסי ומודלינג מתקדם ומועמדות מאוניברסיטה מובילה, דבר שאין ברקורד שלך. הניסיון ב-Nuvei ובתחום התשלומים לא מתאים לתפקיד IB, ולכן ההתאמה נמוכה.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T12:17:20+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7478,7 +7495,7 @@
    "score": 62,
    "reason": "תפקיד PMO בתחום החומרה הוא יעד מרכזי של המועמד (Project Manager / PMO) והמשרה לא מציינת שנות ניסיון מפורשות. הפער: אין ניסיון מוכח ב-NPI, supply chain או contract manufacturers, והדרישה לניהול תקציב ורכש ולעבודה מול הנהלה בכירה דורשת הוכחת ניסיון שאינו מופיע בקורות החיים (Agile ו-SAP הם נקודות חוזק חלקיות).",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7495,7 +7512,7 @@
    "score": 40,
    "reason": "התפקיד דורש לפחות שנתיים ניסיון במכירות B2B ורקע בניהול צינור מכירות וסגירת עסקאות, ולכן אין לך את הניסיון הנדרש. עם זאת, זו חברת סטארט-אפ מוקדמת שמחפשת מגייסים גמישים, ויש לך רקע רלוונטי בתפעול תשלומים, CRM וניתוח נתונים.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -7512,7 +7529,7 @@
    "score": 38,
    "reason": "התפקיד דורש לפחות שנתיים ניסיון כ-Product Manager ומענה ברמה גבוהה באנגלית ובעבודה מול לקוחות US, ולכן אין לי ניסיון מתאים בתחום. יש חפיפה לחלק מהמסלול (ניהול פרויקטים, תהליכי תשלום, Claude), אך חסר ניסיון PM ורקע ב-unattended retail.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7529,7 +7546,7 @@
    "score": 78,
    "reason": "התפקיד DevOps ברמת ג'וניור עם דרישה של 1-2 שנים, והמועמד מתאים לתחום עם קורס DevSecOps הכולל AWS, Kubernetes, Terraform ו-CI/CD ופרויקט מלא על EKS. פער עיקרי: אין ניסיון מעשי ב-GCP, Jenkins ו-ArgoCD, וכן ניסיון מקצועי ישיר בתפקיד DevOps/SRE מלבד ניטור תשתיות בנוקיי.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7546,7 +7563,7 @@
    "score": 62,
    "reason": "התפקיד Junior DevOps בחברת Cyabra תואם את תחום היעד שלך, והמועמד מכיר Docker, Kubernetes, AWS, Terraform ו-CI/CD מקורס DevSecOps ופרויקט הגמר. הפער: אין בתיאור דרישות מפורשות, וחסר ניסיון מעשי ב-production DevOps מעבר לקורס ולעבודת ניטור ב-Nuvei.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7563,7 +7580,7 @@
    "score": 55,
    "reason": "התפקיד ברמת junior עם דרישה של 1-2 שנות ניסיון בתשתיות ומערכות, וזה קרוב לתחום DevOps שהמועמד לומד (Linux, Docker, Kubernetes, AWS, Terraform). חסר ניסיון מעשי בניהול שרתי Windows ו-Linux ובכלי תצורה כמו Ansible, והתפקיד ממוקם רחוק מהתחום הפיננסי של המועמד.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7580,7 +7597,7 @@
    "score": 62,
    "reason": "תפקיד BDR הוא סוג תפקיד יעד (Business Development) ברמה זוטרה, ללא דרישת ניסיון מוגדרת, והמועמד מתאים לאופי העבודה מול לקוחות כמו בתפקיד הנוכחי ב-Nuvei ובמקס. החיסרון: נדרשת שפת גרמנית ברמת שפת אם, שאינה מופיעה בפרופיל, וחסר ניסיון מכירות ישיר.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7597,7 +7614,7 @@
    "score": 62,
    "reason": "תפקיד BDR בחברת SaaS ב-HR tech בתל אביב, ביטויי מכירה ויצירת לידים דורשים 2+ שנות ניסיון ב-B2B SaaS וכתיבה קרה, שאין לך בתיק הנוכחי. יש לך ניסיון בתפעול תשלומים ב-Nuvei וב-Max עם CRM ו-KPIs, אבל לא בפרוספקטינג טלפוני/אאוטבאונד.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7614,7 +7631,7 @@
    "score": 45,
    "reason": "התפקיד הוא Business Development Representative, שהוא סוג תפקיד יעד, והוא פתוח מחוץ לישראל מכיוון שמדובר בעבודה מרחוק עם גיוס עולמי. חסר לי ניסיון מוכח ב-SDR או מכירות outbound וב-enterprise software sales; יש לי רקע רלוונטי בשיחות מכירה וניהול KPIs ב-Max ובתקשורת עם הנהלה ב-Nuvei.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -7631,7 +7648,7 @@
    "score": 35,
    "reason": "התפקיד הוא ניהול צוות SDR/BDR ודורש ניסיון ניהולי ותוצאות מכירה outbound מוכחות, שאין לי ברזומה. יש התאמה חלקית דרך ניסיון ה-shift manager ב-Max (KPIs, קשר עם הנהלה) ורקע ב-CRM, אבל אין ניסיון ב-SDR. המשרה פתוחה ל-Worldwide ולכן אינה נפסלת בגלל מיקום.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -7648,7 +7665,7 @@
    "score": 18,
    "reason": "תפקיד מכירות inbound טלפוני בעמלות בלבד, עם דרישת ניסיון מכירות שנה ומשמרות בשעות EST (כולל ערבים), ולכן אינו מתאים ליעדי המועמד. זו עבודה מרחוק מחו\"ל שמיועדת לאמריקאים בעיקר (תשלום ב-USD ו-OTE לפי שוק ארה\"ב), וללא כישורי מכירה מוכחים הסיכוי נמוך.",
    "category": "Business Development",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -7699,7 +7716,7 @@
    "score": 38,
    "reason": "התפקיד Systems Engineer 2 ב-Technical Operations קרוב חלקית לתחום ה-DevOps וה-Operations של המועמד, אבל התיאור כולל רק הצגת החברה ללא דרישות טכניות או שנות ניסיון. הדרגה '2' מרמזת על רמת ביניים, ולכן הרמה אינה ברורה.",
    "category": "Operations",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7750,7 +7767,7 @@
    "score": 62,
    "reason": "התפקיד נוגע לתחום הונאות ולוגיקת החלטות בתשלומים, וזה קרוב לרקע שלך ב-Nuvei ולשימוש ב-SQL ו-Python. הפערים: הדרישה לציון פסיכומטרי מעל 700 או GMAT, והדרישה לבניית דברים עם כלי AI סוכנתיים, שאין לך עדיין דוגמה מוכחת עבורם. לא מצוין מספר שנות ניסיון, והמשרה מגייסת בכמה רמות.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7784,7 +7801,7 @@
    "score": 55,
    "reason": "תפקיד מכירות (Account Executive) בסטארטאפ מוקדם בתל אביב, והמועמד פתוח לתפקידי כניסה כאלה בחברות מסוג זה. רקע השירות בקול מכירה ו-CRM במקס עשוי לעזור, אך אין ניסיון מכירות B2B מוכח וייתכן שהתפקיד ידרוש ניסיון מכירות רלוונטי יותר. דרגת הניסיון הנדרשת לא מצוינת במודעה.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -7801,7 +7818,7 @@
    "score": 52,
    "reason": "התפקיד הוא BDR במשרה מלאה בתל אביב בסטארטאפ early-stage, והמועמד יכול להתאים כגישה דרך הדלת בזכות ניסיון במכירות/CRM בשירות לקוחות ופיננסים. עם זאת, הדרישה ל-2+ שנות ניסיון ב-BDR בחברת SaaS וניסיון בקולד-קולינג אינם קיימים בקורות החיים, והנוכחות במשרד מונעת גמישות.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -7818,7 +7835,7 @@
    "score": 45,
    "reason": "תפקיד שיווק בסטארטאפ מוקדם בתל אביב, והמועמד מחפש תפקידים כלליים שם. אין דרישה מפורשת לרקע שיווקי מתמחה, אבל אין בקורות החיים ניסיון שיווקי ישיר, כך שההתאמה חלקית בלבד.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -7852,7 +7869,7 @@
    "score": 38,
    "reason": "התפקיד במחקר הונאות רפואיות דורש תואר במדעי החיים או מדע הנתונים ו-2+ שנות ניסיון בחקירות הונאה או מודיעין, שאין לי בצורה ישירה. הרקע בניטור תשלומים ב-Nuvei, SQL ו-Python נותן בסיס רלוונטי להתחלה במסגרת סטארטאפ מוקדם, אך אין לי רקע רפואי או ביטוחי.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -7869,7 +7886,7 @@
    "score": 35,
    "reason": "המשרה ריקה ומיועדת ליצירת דרישה חדשה, ואין בה תיאור תפקיד או דרישות. המועמד מתאים לתפקידי כללי בסטארטאפ, אבל אין מספיק מידע כדי לדעת אם יש התאמה.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -7886,7 +7903,7 @@
    "score": 30,
    "reason": "זו משרה כללית של בנק קורות חיים בלבד ללא תפקיד מוגדר, כך שאין דרישות ברורות להשוות לרקע שלך. המשרה נמצאת בתל אביב ומתאימה לסטארטאפ מוקדם, אך אין כאן מידע על תפקיד ספציפי.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -7903,7 +7920,7 @@
    "score": 30,
    "reason": "התפקיד דורש רקע בביטחון סייבר (forensics, SOC, incident response) והכרת פרוטוקולים כמו LDAP ו-Kerberos, שאין לך ברמה מעשית, אם כי יש ניסיון רלוונטי ב-incident handling ובעבודה מול צוותי פיתוח. הניסיון בתפקיד פנייה ללקוחות וניסיון מכירתי מוגבל, והתפקיד כולל נסיעות לארה\"ב של 20-40%.",
    "category": "סטארטאפ: כל תפקיד",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "remote": false,
    "years_checked": true
@@ -7920,7 +7937,7 @@
    "score": 62,
    "reason": "התפקיד DevOps הוא יעד מרכזי, והמועמד מכיר Docker, Kubernetes, AWS, Terraform ו-CI/CD מהקורס. הפרסום לא מציין שנות ניסיון או רמת בכירות, ולכן הרמה לא ברורה, וחסר ניסיון מעשי מוכח בסביבת ייצור ו-DevOps מקצועי.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7937,7 +7954,7 @@
    "score": 62,
    "reason": "תפקיד Technical Project Manager הוא יעד מוצהר של המועמד, והמיקום בתל אביב מתאים. עם זאת, הדרישה היא 2+ שנות ניסיון מעשי מול צוותי הנדסה וניהול backlog, ולמועמד יש בעיקר ניסיון ב-monitoring ותפעול תשלומים ופרויקט אגילי אקדמי, כך שחסר ניסיון מעשי בניהול מוצר/פרויקט טכני. הרמה מסומנת Intermediate, ולכן ההתאמה לרמת ג'וניור לא ברורה.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7954,7 +7971,7 @@
    "score": 22,
    "reason": "תפקיד SEO ייעודי שאינו בתחום היעד שלך, ודורש שנתיים ניסיון ב-SEO ומנוסה בניהול צוות פרילנסרים. הניסיון שלך ב-WordPress, HTML ו-CSS בסיסיים, אבל אין לך ניסיון מעשי ב-SEO או בכלי SEO כמו Ahrefs ו-Semrush.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7971,7 +7988,7 @@
    "score": 58,
    "reason": "התפקיד הוא Technical PM בסטארטאפ תשתיות נתונים בתל אביב, ולכן הוא סביר לכניסה דרך רקע כמו Agile, הבנת מערכות ו-DevOps בסיסי עם Kubernetes ו-AWS. הפער: אין ניסיון מוכח בניהול מוצר, והמודעה לא מציינת רמת ותק או שנות ניסיון.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": false,
    "years_checked": true
@@ -7988,7 +8005,7 @@
    "score": 42,
    "reason": "התפקיד הוא מהנדס תוכנה ב-Python וב-Kubernetes עם דגש על MLOps ו-Linux, והמועמד מכיר Python, Kubernetes ו-Docker מהקורס ומהעבודה. עם זאת, המשרה דורשת ניסיון מקצועי בפיתוח תוכנה ב-Python, והרקע שלו בעיקר ניטור ותפעול, כך שהפער משמעותי.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "remote": true,
    "years_checked": true
@@ -8005,7 +8022,7 @@
    "score": 35,
    "reason": "התפקיד DevOps בסטארטאפ AI עם בסיס טוב ב-CI/CD, Kubernetes ו-AWS מהקורס, אבל הדרישות בפועל כוללות ניהול אשכולות GPU, InfiniBand, Slurm ונטוורקינג מתקדם שאין לך. הרמה לא מצוינת במפורש, וחסר ניסיון מעשי בתשתיות בקנה מידה גדול.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "years_checked": true
   },
@@ -8021,7 +8038,7 @@
    "score": 42,
    "reason": "התפקיד מבקש לפחות שנתיים ניסיון באוטומציה או פיתוח, ואין לך ניסיון מעשי בבניית פתרונות AI או אינטגרציות API, אם כי יש בסיס טוב ב-Python, SQL והבנה של מערכות ותהליכים מהעבודה ב-Nuvei ומהלימודים. מכיוון שמדובר בחברה צעירה ובתפקיד בתחום שאינו ביעד המרכזי שלך, ההתאמה חלקית בלבד.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "years_checked": true
   },
@@ -8037,7 +8054,7 @@
    "score": 55,
    "reason": "התפקיד DevOps בחברת סטארט-אפ ענן מתאים לכיוון שלך (Kubernetes, Docker, Terraform, CI/CD, AWS מהקורס), אבל הפרסום לא מציין רמת ותק ולא מפרט דרישות מפורטות. חסרה לך ניסיון מעשי ארוך בתפעול פלטפורמות ייצור, והמשרה מיועדת לצוות 'senior' לפי התיאור, ולכן הציון בינוני.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   },
@@ -8053,7 +8070,7 @@
    "score": 30,
    "reason": "התפקיד הוא DevOps, תחום יעד של המועמד, והמיקום בתל אביב מתאים. עם זאת, תיאור המשרה לא נטען כראוי ולכן אין מידע על דרישות הניסיון והכלים. המועמד מכיר Docker, Kubernetes, AWS ו-CI/CD מקורס ה-DevSecOps, אך ללא פרטי המשרה לא ניתן לאמת את ההתאמה.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "years_checked": true
   },
@@ -8069,7 +8086,7 @@
    "score": 62,
    "reason": "התפקיד הוא אנליסט עסקי/דאטה בתחום שיווק, שהוא קרוב לתפקידי האנליסט בפרופיל, והמועמד מכיר SQL מתקדם ו-Python. הפער: הדרישה לשנתיים ניסיון בניתוח כמותי על דאטה גדול, ניסיון באיגום A/B testing וסטטיסטיקה, ולא רואים ניסיון מוכח בזה ברקע הנוכחי.",
    "category": "Analyst",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   },
@@ -8085,7 +8102,7 @@
    "score": 62,
    "reason": "התפקיד DevOps בתחום CI/CD וקונטיינרים, והמועמד מתאים לו בזכות Docker, Kubernetes ו-AWS EKS מפרויקט הקורס, Linux, Git וPython. חסרים ניסיון מעשי עם Jenkins ותהליכי build ו-release בארגון, ולכן הציון בינוני-גבוה.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   },
@@ -8101,7 +8118,7 @@
    "score": 55,
    "reason": "התפקיד DevOps שהוא יעד מובהק, אבל הדרישות כוללות \"ניסיון נרחב\" ב-Linux, Jenkins, qemu/KVM ו-Postgres, ואין ציון מפורש של שנות ניסיון. יש חפיפה טובה ב-Docker, Git, Terraform, Python ו-CI/CD מקורס ה-DevSecOps, אבל חסר ניסיון מעשי בוירטואליזציה, Ansible ו-Prometheus/Grafana/ELK.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   },
@@ -8117,7 +8134,7 @@
    "score": 55,
    "reason": "התפקיד בגיימינג ומבוסס על ניהול הגדרות, קמפיינים, מוניטיזציה ומעקב ניסויים חיים, מה שקשור לרקע שלך במוניטורינג תשלומים, ניתוח לוגים ו-SQL. עם זאת, אין דרישה לניסיון מסוים, אבל הדרישה לתואר בהנדסת תעשייה וניהול מתוך ציפייה ל-off-hours ולעבודה מול מערכות backend פחות מתאימות לרקע שלך.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "gaming company",
    "years_checked": true
   },
@@ -8133,7 +8150,7 @@
    "score": 45,
    "reason": "התפקיד הוא הנדסת פלטפורמת דאטה עם דגש על Kafka, שאינו מתואר בפירוט בפוסטינג ואינו בתחום הליבה של המועמד. יש חיבור לרקע בתשלומים ב-Nuvei ולכלי DevOps כמו Docker ו-Kubernetes, אך חסרה ניסיון מעשי ב-Kafka והנדסת דאטה, והדרישות לא ברורות.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   },
@@ -8149,7 +8166,7 @@
    "score": 35,
    "reason": "התפקיד DevOps מתאים לתחום היעד, אך הדרישה היא לפחות 2 שנות ניסיון מעשי ב-DevOps/SRE בסקייל גבוה, ודרישות עומק ב-EKS, Kubernetes internals, Terraform ו-Prometheus מעבר לרמת הג'וניור של המועמד. יש חפיפה בדוקר, EKS, CI/CD ו-GitHub Actions מהקורס, אבל אין ניסיון תפעולי מתמשך בסקייל כזה.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   },
@@ -8165,7 +8182,7 @@
    "score": 35,
    "reason": "התפקיד הוא Product Manager, שהוא יעד של המועמד, אך הדרישות מדברות על 'track record' מוכח בניהול מוצר B2B ולא מצוין שנות ניסיון מפורשות, והתפקיד ברמה בכירה-מתקדמת בחברת סייבר עם ניסיון עמוק ב-AI ו-enterprise. לרקע של המועמד אין ניסיון ניהול מוצר B2B או סייבר מוצרי, והוא מתאים יותר לתפקידים ג'וניורים; ההתאמה חלקית מאוד.",
    "category": "Product Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   },
@@ -8181,7 +8198,7 @@
    "score": 35,
    "reason": "התפקיד הוא VIP Account Manager בחברת גיימינג, והוא נכנס תחת 'דלת כניסה' אבל לא תואם את הרקע הטכני שלך. הדרישה לשנתיים ניסיון בתפקיד פונה לשירות לקוחות B2C, ויש לך ניסיון רלוונטי בתפקידי שירות ומנהל משמרת ב-Max, אך אין ניסיון בניהול קשרי VIP או בפוטושופ.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "gaming company",
    "years_checked": true
   },
@@ -8197,7 +8214,7 @@
    "score": 35,
    "reason": "התפקיד דורש 2+ שנות ניסיון כ-Game Economy Manager ומיומנויות מתקדמות ב-BI, כלי AI וסטטיסטיקה שאין לך עדיין. יש התאמה חלקית ב-SQL, Excel, Python ואנליזה תפעולית מ-Nuvei, אבל הפער בניסיון במשחקים ובאיזון כלכלי גדול, ולכן זו התאמה חלשה, גם עם ה-foot in the door.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "gaming company",
    "years_checked": true
   },
@@ -8213,7 +8230,7 @@
    "score": 35,
    "reason": "התפקיד דורש לפחות 2 שנות ניסיון בפרפורמנס מרקטינג או UA במשחקי מובייל, ואין למועמד ניסיון כזה, אם כי יש לו כישורי ניתוח נתונים ו-SQL ורקע בתשלומים שיכולים לעזור כ",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "gaming company",
    "years_checked": true
   },
@@ -8229,7 +8246,7 @@
    "score": 35,
    "reason": "התפקיד דורש 2-5 שנות ניסיון מעשי ביישום Priority ERP וניהול פרויקטים מול לקוחות, וזה מעבר לניסיון הנוכחי של המועמד. יש חפיפה בניהול פרויקטים (Agile), SQL וניתוח מערכות, אבל אין ניסיון ב-Priority ולא בהטמעת ERP ללקוחות.",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   },
@@ -8245,7 +8262,7 @@
    "score": 35,
    "reason": "התפקיד הוא בעיקר IT Support ו-System Administration עם דרישה ל-2 שנות ניסיון, ולכן זה לא תואם את הרקע של המועמד שמתמקד ב-DevOps ו-Monitoring. יש חפיפה חלקית ב-Linux, AWS ו-Troubleshooting, אבל חסרים ניסיון מעשי ב-Okta, Intune, Windows/macOS administration, VMware/HyperV ותחזוקת ציוד רשת כמו FortiGate.",
    "category": "דריסת רגל",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "early-stage startup",
    "years_checked": true
   },
@@ -8261,7 +8278,7 @@
    "score": 12,
    "reason": "התפקיד דורש תואר בהנדסת חשמל, ניסיון של שנתיים לפחות בתכנון לוחות ובניהול פרויקטי חומרה, והיכרות עם EVT/DVT/PVT ועם ODM, שאין לך. זהו תפקיד הנדסי-חומרה ולא תואם לתחומי היעד שלך (DevOps, אנליסט, PM תוכנה).",
    "category": "Project Manager",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   },
@@ -8277,7 +8294,7 @@
    "score": 8,
    "reason": "תפקיד הנדסת קושחה משובצת (C/C++, מיקרו-בקרים, RTOS, JTAG) שאינו תואם לפרופיל הקנדידט שלו, שאין לו ניסיון פיתוח Embedded. נדרשות לפחות 2 שנות ניסיון בפיתוח קושחה בזמן אמת, ולכן זו אינה נקודת כניסה מתאימה לתפקיד DevOps/Cloud/אנליסט שהוא מחפש.",
    "category": "DevOps / Cloud",
-   "last_seen": "2026-12-07T17:17:30+00:00",
+   "last_seen": "2026-12-07T18:17:15+00:00",
    "broad": "",
    "years_checked": true
   }
