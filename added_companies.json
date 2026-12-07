@@ -1862,5 +1862,21 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-05"
+ },
+ {
+  "name": "Nuvoton Technology Israel Ltd",
+  "ats": "comeet_api",
+  "slug": "51.00F|15F57C6DB15FAF8C5757CAF841D6DB",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-07"
+ },
+ {
+  "name": "Driivz",
+  "ats": "comeet_api",
+  "slug": "C4.00B|4CB17F71CC2E6102B23218D02B23996",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-07"
  }
 ]

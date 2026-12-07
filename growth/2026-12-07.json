@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-07",
+ "checked": 757,
+ "qualified": 2,
+ "added": [
+  {
+   "name": "Nuvoton Technology Israel Ltd",
+   "ats": "comeet_api",
+   "slug": "51.00F|15F57C6DB15FAF8C5757CAF841D6DB",
+   "israel_jobs": 9,
+   "remote_jobs": 0,
+   "titles": [
+    "Chip Architect",
+    "Chip Design Engineer",
+    "Emulation Engineer",
+    "Hardware Application Engineer",
+    "IC Test Engineer",
+    "Physical Design Engineer (Backend)",
+    "Practical Electronics Engineer",
+    "Product Marketing Manager"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Driivz",
+   "ats": "comeet_api",
+   "slug": "C4.00B|4CB17F71CC2E6102B23218D02B23996",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Backend Team Lead",
+    "Technical Product Manager – Charger management",
+    "VP Product"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 0,
+ "generated": "2026-12-07T04:47:26+00:00"
+}
