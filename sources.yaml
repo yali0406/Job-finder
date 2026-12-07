@@ -406,7 +406,8 @@ companies:
   - Gett
   - Tipranks
   - Vcita
-  - Bigabid
+  - {name: "Bigabid", ats: careers_page, slug: "https://bigabid.com/careers"}
+  - {name: "BrandShield", ats: linkedin_links, slug: "https://www.brandshield.com/careers/"}
   - Hour One
   - D-ID
   - {name: "Viz.ai", ats: ashby, slug: "Viz.ai"}
