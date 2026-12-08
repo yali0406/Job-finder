@@ -1,22 +1,4 @@
 {
- "efd9e24b70f8afa1": {
-  "title": "Product Manager",
-  "company": "Health Hue Digital",
-  "reason": "3+ years",
-  "at": "2026-11-08T05:17:18+00:00"
- },
- "9b7da455f1e14527": {
-  "title": "מנתח/ת מערכות BI (DWH)",
-  "company": "Aqurate Data",
-  "reason": "3+ years",
-  "at": "2026-11-08T06:17:17+00:00"
- },
- "12a120ad21762f5d": {
-  "title": "מנתח/ת מערכות DWH",
-  "company": "Aqurate Data",
-  "reason": "5+ years",
-  "at": "2026-11-08T06:17:17+00:00"
- },
  "003efda356a4438e": {
   "title": "Treasury Analyst",
   "company": "Veriti",
@@ -13276,5 +13258,47 @@
   "company": "Manpower Israel",
   "reason": "5+ years",
   "at": "2026-12-08T05:17:16+00:00"
+ },
+ "55f9d3ceaf0e2264": {
+  "title": "Product Manager [IC5]",
+  "company": "Jobgether",
+  "reason": "8+ years",
+  "at": "2026-12-08T06:17:18+00:00"
+ },
+ "ee2cfc82f2fdc6cd": {
+  "title": "Solution Engineer",
+  "company": "RelationalAI",
+  "reason": "5+ years",
+  "at": "2026-12-08T06:17:18+00:00"
+ },
+ "f228d1e98084af6c": {
+  "title": "Manager, RevOps Business Automation (AI Workflows & GTM Systems)",
+  "company": "Twilio",
+  "reason": "5+ years",
+  "at": "2026-12-08T06:17:18+00:00"
+ },
+ "577f76b3bc8b5056": {
+  "title": "Strategic Solutions Engineer, East",
+  "company": "Glean",
+  "reason": "8+ years",
+  "at": "2026-12-08T06:17:18+00:00"
+ },
+ "4a57d2ce1ddbaea5": {
+  "title": "GTM Program Manager, Pricing & Product Changes",
+  "company": "Stripe",
+  "reason": "7+ years",
+  "at": "2026-12-08T06:17:18+00:00"
+ },
+ "ffdbc6d26477a9ea": {
+  "title": "Technical Project Manager",
+  "company": "Nisha Pro",
+  "reason": "4+ years",
+  "at": "2026-12-08T06:17:18+00:00"
+ },
+ "444935e8a3bf3efe": {
+  "title": "Inside Sales Representative",
+  "company": "Arbitrip",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-08T06:17:18+00:00"
  }
 }
