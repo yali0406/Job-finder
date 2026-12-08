@@ -1878,5 +1878,45 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-07"
+ },
+ {
+  "name": "INCRMNTAL",
+  "ats": "ashby",
+  "slug": "incrmntal",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-08"
+ },
+ {
+  "name": "Empathy",
+  "ats": "ashby",
+  "slug": "empathy",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-08"
+ },
+ {
+  "name": "Tenengroup Ltd.",
+  "ats": "comeet_api",
+  "slug": "93.00C|39C120CAD4AD4120C120C120C00207C",
+  "sector": "fintech",
+  "remote_only": false,
+  "added": "2026-12-08"
+ },
+ {
+  "name": "Modellama",
+  "ats": "comeet_api",
+  "slug": "26.00E|62E251462E0128A379E2514C5CC5C2B42",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-08"
+ },
+ {
+  "name": "Arbitrip",
+  "ats": "comeet_api",
+  "slug": "BA.007|AB74B01404A202520254B01156E606F156E55B8",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-08"
  }
 ]
