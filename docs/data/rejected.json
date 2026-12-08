@@ -1,112 +1,4 @@
 {
- "1ad949c7b66a78bf": {
-  "title": "Content Marketing & AEO/GEO/SEO Manager",
-  "company": "Token Security",
-  "reason": "startup role, weak fit (22)",
-  "at": "2026-11-08T14:21:47+00:00"
- },
- "d526fd57d0395f0b": {
-  "title": "GTM Ops/GTM Engineer ",
-  "company": "Alta",
-  "reason": "3+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "06ad9dbaafbf5f06": {
-  "title": "DevOps Engineer (Data Platform)",
-  "company": "BioCatch",
-  "reason": "5+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "7827b6751a7bde2f": {
-  "title": "Technical Product Manager",
-  "company": "BioCatch",
-  "reason": "5+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "5537f81596ecbf66": {
-  "title": "Sales Operations Manager",
-  "company": "Cylus",
-  "reason": "5+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "dc3ceec3e5a9fd00": {
-  "title": "Customer Program Manager",
-  "company": "D-Fend Solutions",
-  "reason": "5+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "b2d20db6bba51b54": {
-  "title": "Hardware Product Manager -Deployment Kits & Configurations",
-  "company": "D-Fend Solutions",
-  "reason": "5+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "1330a461e2c77852": {
-  "title": "Market Intelligence Analyst (Drone & Counter-Drone Systems)",
-  "company": "D-Fend Solutions",
-  "reason": "5+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "686161c8e0b72f40": {
-  "title": "Operations Finance Controller",
-  "company": "D-Fend Solutions",
-  "reason": "5+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "5facbde7d8e244ff": {
-  "title": "DevOps Engineer",
-  "company": "Incredibuild",
-  "reason": "3+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "37fd971754e24513": {
-  "title": "AI Platform Engineering Manager",
-  "company": "IronScales",
-  "reason": "8+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "dbc096b15f22e82e": {
-  "title": "Product Manager, MSP (AI Builder)",
-  "company": "IronScales",
-  "reason": "3+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "703974ea0280c52f": {
-  "title": "Corporate Operational Project Specialist",
-  "company": "Nebius",
-  "reason": "5+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "03b7b93233a6fa9d": {
-  "title": "People Program Manager ",
-  "company": "Nebius",
-  "reason": "5+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "334ecb8653720587": {
-  "title": "Kubernetes Researcher",
-  "company": "PointFive",
-  "reason": "3+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "e1a932c7b4d7b42d": {
-  "title": "Technical Project Manager",
-  "company": "Tripledot Studios",
-  "reason": "4+ years",
-  "at": "2026-11-08T14:26:49+00:00"
- },
- "0105277dd6221812": {
-  "title": "DevSecOps Engineer",
-  "company": "Honeycomb Insurance",
-  "reason": "3+ years",
-  "at": "2026-11-08T15:12:48+00:00"
- },
- "143d213e8308cff2": {
-  "title": "Kubernetes Researcher",
-  "company": "PointFive",
-  "reason": "3+ years",
-  "at": "2026-11-08T15:12:48+00:00"
- },
  "848dfa455cfc7740": {
   "title": "Business Development Manager CEE - Public Sector (remote in Eastern Europe)",
   "company": "Procivis AG",
@@ -13114,5 +13006,143 @@
   "company": "Anecdotes",
   "reason": "duplicate of another listing",
   "at": "2026-12-08T14:17:16+00:00"
+ },
+ "c86471e5b097e3a7": {
+  "title": "AI Platform Engineer",
+  "company": "ScaleOps",
+  "reason": "5+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "9d91d8c2caab25a9": {
+  "title": "DevOps Engineer",
+  "company": "ScaleOps",
+  "reason": "6+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "00cf3210e909e339": {
+  "title": "Product Manager ",
+  "company": "ScaleOps",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "7569340b0454e881": {
+  "title": "Revenue Operations Manager",
+  "company": "ScaleOps",
+  "reason": "4+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "8d0839411b017c5b": {
+  "title": "DevOps Engineer",
+  "company": "Perception Point",
+  "reason": "4+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "ae54dad4669eeec8": {
+  "title": "BI Developer",
+  "company": "Medisafe",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "99a3972a71757bca": {
+  "title": "Project Manager Tech and Delivery",
+  "company": "Ravin AI",
+  "reason": "5+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "9dfb3e1f9f7182b3": {
+  "title": "Technical Product Manager, Detection Engineering",
+  "company": "Team8",
+  "reason": "5+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "71018fbaef04dea1": {
+  "title": "AI Platform Product Manager",
+  "company": "Hibob",
+  "reason": "6+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "9cc78125adea3d47": {
+  "title": "DevOps Engineer",
+  "company": "Garden",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "6948897a1dcce928": {
+  "title": "HPOS073 Software Engineer",
+  "company": "Kipp",
+  "reason": "startup role, weak fit (12)",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "a38a189f69a83b93": {
+  "title": "Customer Success Manager",
+  "company": "Cypago",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "9180ada0e9de0736": {
+  "title": "DevOps Engineer",
+  "company": "Qumra Capital",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "681168d505374f73": {
+  "title": "DevOps Engineer",
+  "company": "Red Access ",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "6f0c2681a8ab11c1": {
+  "title": "Automation Infrastructure Engineer",
+  "company": "Team8",
+  "reason": "5+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "70360b99812689b8": {
+  "title": "Full Stack Developers ",
+  "company": "Creednz",
+  "reason": "startup role, weak fit (22)",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "5ce7f4ce5d8a0f82": {
+  "title": "Junior Full-Stack Engineer​",
+  "company": "ITsMine",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "e97b78759ea6aa6e": {
+  "title": "International Key Account & Business Development Manager",
+  "company": "Debbie Goldstein HR Consulting",
+  "reason": "5+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "2160b02faa91f23e": {
+  "title": "Enterprise PMO Manager",
+  "company": "Enlight Renewable Energy Ltd (ENLT)",
+  "reason": "10+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "247a95228f10891a": {
+  "title": "Project Manager | Core Banking Systems",
+  "company": "Log-On Software",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "1b8ecf44e39de319": {
+  "title": "Product Manager",
+  "company": "Harmonic",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "ba9054ce439376af": {
+  "title": "Integration Engineer",
+  "company": "Scopio Labs",
+  "reason": "3+ years",
+  "at": "2026-12-08T15:17:21+00:00"
+ },
+ "8f3a476569295f86": {
+  "title": "DevOps Engineer | GCP & AI Infrastructure",
+  "company": "Log-On Software",
+  "reason": "4+ years",
+  "at": "2026-12-08T15:17:21+00:00"
  }
 }
