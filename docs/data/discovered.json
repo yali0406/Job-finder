@@ -75,6 +75,10 @@
   "comeet",
   "bgtechs/E6.00D"
  ],
+ "Bluewhite": [
+  "comeet",
+  "bluewhite/D5.00D"
+ ],
  "Bringg": [
   "greenhouse",
   "bringg"
@@ -466,10 +470,6 @@
  "Semperis": [
   "ashby",
   "semperis"
- ],
- "Sensi.AI": [
-  "comeet",
-  "sensi/E7.00F"
  ],
  "SentinelOne": [
   "greenhouse",
