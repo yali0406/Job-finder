@@ -1,70 +1,4 @@
 {
- "dad4f1ebeaefe535": {
-  "title": "C++ Developer - macOS Platform Engineer (Cortex XDR)",
-  "company": "Palo Alto Networks (incl. CyberArk)",
-  "reason": "5+ years",
-  "at": "2026-11-09T20:32:43+00:00"
- },
- "2b2610767428d143": {
-  "title": "Security Researcher Manager - Cloud & Kubernetes (Cortex)",
-  "company": "Palo Alto Networks (incl. CyberArk)",
-  "reason": "5+ years",
-  "at": "2026-11-09T20:32:43+00:00"
- },
- "c5923f678f61dda1": {
-  "title": "Product Manager- Core Security, Cloud WAF",
-  "company": "Imperva (Thales Israel)",
-  "reason": "3+ years",
-  "at": "2026-11-09T20:32:43+00:00"
- },
- "c52d4a6b5ff9a8e4": {
-  "title": "DevOps Engineer",
-  "company": "Echo",
-  "reason": "5+ years",
-  "at": "2026-11-09T20:32:43+00:00"
- },
- "be89722aea0f8960": {
-  "title": "Product Manager",
-  "company": "Echo",
-  "reason": "3+ years",
-  "at": "2026-11-09T20:32:43+00:00"
- },
- "bee6473a3ee5c686": {
-  "title": "Product Manager, Infrastructure",
-  "company": "Echo",
-  "reason": "5+ years",
-  "at": "2026-11-09T20:32:43+00:00"
- },
- "8348156c4ddc1cc4": {
-  "title": "Product manager (cancelled)",
-  "company": "YozmaTech",
-  "reason": "3+ years",
-  "at": "2026-11-09T21:17:16+00:00"
- },
- "d437a690a0a74ad7": {
-  "title": "Product Expert - Clinical Operations",
-  "company": "Lifelancer",
-  "reason": "5+ years",
-  "at": "2026-11-09T21:17:16+00:00"
- },
- "4832d22209b6c89f": {
-  "title": "קניין.ית רכש בתחומי תפעול, שירותים וטכנולוגיה",
-  "company": "Discount Bank בנק דיסקונט",
-  "reason": "3+ years",
-  "at": "2026-11-09T21:17:16+00:00"
- },
- "70683b36b2dd6249": {
-  "title": "Product Manager",
-  "company": "Reshet 13 Media Group",
-  "reason": "3+ years",
-  "at": "2026-11-09T21:17:16+00:00"
- },
- "b06bba42aa66d6a7": {
-  "title": "AI Algorithm Developer – Video Analytics & AI",
-  "company": "Milestone Systems",
-  "reason": "3+ years",
-  "at": "2026-11-09T21:17:16+00:00"
- },
  "48c21f27b9610c79": {
   "title": "Product Manager",
   "company": "REAL",
@@ -13174,5 +13108,23 @@
   "company": "Moveo Source",
   "reason": "3+ years",
   "at": "2026-12-09T20:17:22+00:00"
+ },
+ "9fd169bd3d49587b": {
+  "title": "Expert DevOps Engineer - Sovereign Cloud Delivery",
+  "company": "SAP Labs Israel",
+  "reason": "5+ years",
+  "at": "2026-12-09T21:17:17+00:00"
+ },
+ "7deac99824883e9a": {
+  "title": "Integration Engineer",
+  "company": "Scopio Labs",
+  "reason": "3+ years",
+  "at": "2026-12-09T21:17:17+00:00"
+ },
+ "974864b2615c150a": {
+  "title": "Product Manager",
+  "company": "Cyera",
+  "reason": "3+ years",
+  "at": "2026-12-09T21:17:17+00:00"
  }
 }
