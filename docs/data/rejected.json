@@ -1,10 +1,4 @@
 {
- "662164535d74aa03": {
-  "title": "Product Manager",
-  "company": "IronScales",
-  "reason": "3+ years",
-  "at": "2026-11-09T17:17:19+00:00"
- },
  "69e42d3b40f38cd3": {
   "title": "Revenue Operations Manager",
   "company": "Riverside",
@@ -13186,5 +13180,11 @@
   "company": "NVIDIA",
   "reason": "duplicate of another listing",
   "at": "2026-12-09T17:17:16+00:00"
+ },
+ "f13bd2f63a918ea5": {
+  "title": "Project Manager (PM) - SAP Next Gen - Academy for Services & Adoption - United States (Hybrid)",
+  "company": "SAP Labs Israel",
+  "reason": "3+ years",
+  "at": "2026-12-09T18:17:16+00:00"
  }
 }
