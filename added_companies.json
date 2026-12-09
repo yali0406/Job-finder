@@ -1918,5 +1918,13 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-08"
+ },
+ {
+  "name": "MONTICELLOAM, LLC",
+  "ats": "greenhouse",
+  "slug": "monticelloam",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-09"
  }
 ]

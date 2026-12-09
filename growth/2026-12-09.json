@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-09",
+ "checked": 629,
+ "qualified": 1,
+ "added": [
+  {
+   "name": "MONTICELLOAM, LLC",
+   "ats": "greenhouse",
+   "slug": "monticelloam",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "AI Engineer",
+    "Software Engineer, Data"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 0,
+ "generated": "2026-12-09T04:45:59+00:00"
+}
