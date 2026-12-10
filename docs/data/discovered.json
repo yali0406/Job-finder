@@ -127,6 +127,10 @@
   "greenhouse",
   "connecteam"
  ],
+ "Converge Bio": [
+  "comeet",
+  "convergebio/CA.00D"
+ ],
  "Coralogix": [
   "comeet",
   "coralogix/06.004"
@@ -330,10 +334,6 @@
  "Mixtiles": [
   "greenhouse",
   "mixtiles"
- ],
- "Moon Active": [
-  "ashby",
-  "moonactive"
  ],
  "Morphisec": [
   "comeet",

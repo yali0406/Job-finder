@@ -1,10 +1,4 @@
 {
- "f9502a883fac9201": {
-  "title": "Security Researcher - R&D",
-  "company": "Vega Ventures",
-  "reason": "startup role, weak fit (12)",
-  "at": "2026-11-10T11:17:21+00:00"
- },
  "c46e3b73ede81b8b": {
   "title": "Experienced Site Reliability Engineer (Cortex)",
   "company": "Palo Alto Networks (incl. CyberArk)",
@@ -13300,5 +13294,53 @@
   "company": "Supabase",
   "reason": "duplicate of another listing",
   "at": "2026-12-10T11:17:17+00:00"
+ },
+ "fdcaf3e1db47442f": {
+  "title": "Project Manager (PM) - SAP Next Gen - Academy for Services & Adoption - Saudi Arabia (Hybrid)",
+  "company": "SAP Labs Israel",
+  "reason": "3+ years",
+  "at": "2026-12-10T12:17:18+00:00"
+ },
+ "ed64e0f8ca0d59f5": {
+  "title": "AVE Project Manager - AV Everywhere (Temporary Position)",
+  "company": "Mobileye",
+  "reason": "3+ years",
+  "at": "2026-12-10T12:17:18+00:00"
+ },
+ "1eea3d51cd4896c5": {
+  "title": "Site Reliability Engineer (SRE) On-Prem",
+  "company": "Dream",
+  "reason": "5+ years",
+  "at": "2026-12-10T12:17:18+00:00"
+ },
+ "2289c9659951f224": {
+  "title": "Account Executive",
+  "company": "Converge Bio",
+  "reason": "startup role, weak fit (22)",
+  "at": "2026-12-10T12:17:18+00:00"
+ },
+ "9d77ae01a26a5225": {
+  "title": "Financial System Analyst",
+  "company": "comblack",
+  "reason": "3+ years",
+  "at": "2026-12-10T12:17:18+00:00"
+ },
+ "cf91a211153a308c": {
+  "title": "PMO (38402)",
+  "company": "מרטנס | Mertens – מקבוצת מלם תים",
+  "reason": "4+ years",
+  "at": "2026-12-10T12:17:18+00:00"
+ },
+ "cfaaddda750bddef": {
+  "title": "Infrastructure Project Manager",
+  "company": "Kyndryl",
+  "reason": "3+ years",
+  "at": "2026-12-10T12:17:18+00:00"
+ },
+ "7a81ea5183ea97ec": {
+  "title": "Technical Hardware Project Manager",
+  "company": "SolarEdge Technologies",
+  "reason": "4+ years",
+  "at": "2026-12-10T12:17:18+00:00"
  }
 }
