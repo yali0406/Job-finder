@@ -22,7 +22,7 @@
    "sector": "fintech"
   },
   {
-   "name": "JVP",
+   "name": "JVP (portfolio)",
    "ats": "comeet",
    "slug": "jvp/35.00E",
    "israel_jobs": 4,
@@ -36,7 +36,7 @@
    "sector": "fintech"
   },
   {
-   "name": "CardinalOps Ltd.",
+   "name": "Cribl (CardinalOps)",
    "ats": "ashby",
    "slug": "cribl",
    "israel_jobs": 3,
@@ -157,42 +157,6 @@
    "sector": "hightech"
   },
   {
-   "name": "BaubleBar",
-   "ats": "greenhouse",
-   "slug": "baublebar",
-   "israel_jobs": 0,
-   "remote_jobs": 2,
-   "titles": [
-    "Analytics Engineer - Remote",
-    "Assistant Controller - Remote"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "ExodusPoint",
-   "ats": "greenhouse",
-   "slug": "exoduspoint",
-   "israel_jobs": 0,
-   "remote_jobs": 2,
-   "titles": [
-    "Investment - ExodusPoint Jobs Page",
-    "Non-Investment - Referral "
-   ],
-   "sector": "fintech"
-  },
-  {
-   "name": "Tailor",
-   "ats": "ashby",
-   "slug": "tailor",
-   "israel_jobs": 0,
-   "remote_jobs": 2,
-   "titles": [
-    "Open Position | Based in Japan (Japan Residents Only) ※応募ポジションにお悩みの方はこちら※",
-    "Full-Stack Software Engineer (Remote, US West Timezone Overlap)"
-   ],
-   "sector": "hightech"
-  },
-  {
    "name": "Akuity",
    "ats": "greenhouse",
    "slug": "akuity",
@@ -200,17 +164,6 @@
    "remote_jobs": 1,
    "titles": [
     "Sales Engineer, EMEA"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "Box",
-   "ats": "greenhouse",
-   "slug": "boxinc",
-   "israel_jobs": 0,
-   "remote_jobs": 1,
-   "titles": [
-    "Let's stay in touch.  Join our Talent Community!"
    ],
    "sector": "hightech"
   },
@@ -279,28 +232,6 @@
     "Financial Data Sales Associate, EMEA"
    ],
    "sector": "hightech"
-  },
-  {
-   "name": "Dialpad (Dialership Program)",
-   "ats": "greenhouse",
-   "slug": "dialership",
-   "israel_jobs": 0,
-   "remote_jobs": 1,
-   "titles": [
-    "Dialership Program"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "Dourolabs.Xyz",
-   "ats": "ashby",
-   "slug": "dourolabs.xyz",
-   "israel_jobs": 0,
-   "remote_jobs": 1,
-   "titles": [
-    "The WildCard"
-   ],
-   "sector": "fintech"
   },
   {
    "name": "Entersekt",

@@ -480,7 +480,7 @@
   "added": "2026-11-19"
  },
  {
-  "name": "Cribl",
+  "name": "Cribl (CardinalOps)",
   "ats": "greenhouse",
   "slug": "cribl",
   "sector": "hightech",
@@ -1936,7 +1936,7 @@
   "added": "2026-12-10"
  },
  {
-  "name": "JVP",
+  "name": "JVP (portfolio)",
   "ats": "comeet",
   "slug": "jvp/35.00E",
   "sector": "fintech",
@@ -1944,7 +1944,7 @@
   "added": "2026-12-10"
  },
  {
-  "name": "CardinalOps Ltd.",
+  "name": "Cribl (CardinalOps)",
   "ats": "ashby",
   "slug": "cribl",
   "sector": "hightech",
@@ -2024,41 +2024,9 @@
   "added": "2026-12-10"
  },
  {
-  "name": "BaubleBar",
-  "ats": "greenhouse",
-  "slug": "baublebar",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-10"
- },
- {
-  "name": "ExodusPoint",
-  "ats": "greenhouse",
-  "slug": "exoduspoint",
-  "sector": "fintech",
-  "remote_only": true,
-  "added": "2026-12-10"
- },
- {
-  "name": "Tailor",
-  "ats": "ashby",
-  "slug": "tailor",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-10"
- },
- {
   "name": "Akuity",
   "ats": "greenhouse",
   "slug": "akuity",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-10"
- },
- {
-  "name": "Box",
-  "ats": "greenhouse",
-  "slug": "boxinc",
   "sector": "hightech",
   "remote_only": true,
   "added": "2026-12-10"
@@ -2108,22 +2076,6 @@
   "ats": "greenhouse",
   "slug": "databento",
   "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-10"
- },
- {
-  "name": "Dialpad (Dialership Program)",
-  "ats": "greenhouse",
-  "slug": "dialership",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-10"
- },
- {
-  "name": "Dourolabs.Xyz",
-  "ats": "ashby",
-  "slug": "dourolabs.xyz",
-  "sector": "fintech",
   "remote_only": true,
   "added": "2026-12-10"
  },
