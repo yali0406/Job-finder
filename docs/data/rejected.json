@@ -1,58 +1,4 @@
 {
- "e55e6101e8c92109": {
-  "title": "Revenue Operations Analyst",
-  "company": "Second Front",
-  "reason": "4+ years",
-  "at": "2026-11-10T19:48:21+00:00"
- },
- "c4d11026bc46a529": {
-  "title": "Manager Revenue Operations",
-  "company": "Second Front",
-  "reason": "5+ years",
-  "at": "2026-11-10T19:48:21+00:00"
- },
- "1d31d8e41c264d79": {
-  "title": "Platform Engineer",
-  "company": "Second Front",
-  "reason": "5+ years",
-  "at": "2026-11-10T19:48:21+00:00"
- },
- "5218d69d5d0f38b9": {
-  "title": "Technical Product Manager, Life Sciences",
-  "company": "Arcadia",
-  "reason": "7+ years",
-  "at": "2026-11-10T19:48:21+00:00"
- },
- "a9054db88aa55c5f": {
-  "title": "Product Manager (Accounting SME)",
-  "company": "Nava PBC",
-  "reason": "5+ years",
-  "at": "2026-11-10T19:48:21+00:00"
- },
- "4386ddda4102fced": {
-  "title": "Program Manager",
-  "company": "Nava PBC",
-  "reason": "5+ years",
-  "at": "2026-11-10T19:48:21+00:00"
- },
- "22c4056532bc08ef": {
-  "title": "Project Manager ",
-  "company": "Nava PBC",
-  "reason": "5+ years",
-  "at": "2026-11-10T19:48:21+00:00"
- },
- "6cac1ad05105be14": {
-  "title": "Product Manager",
-  "company": "Atticus",
-  "reason": "3+ years",
-  "at": "2026-11-10T19:48:21+00:00"
- },
- "1b5fe3890e59f756": {
-  "title": "Product Manager, AI Factories Spatial Planning Tool",
-  "company": "DriveNets",
-  "reason": "6+ years",
-  "at": "2026-11-10T20:17:13+00:00"
- },
  "d5221a99e33a1a66": {
   "title": "Product Manager, AI Factories Spatial Planning Tool",
   "company": "DriveNets",
@@ -12790,5 +12736,17 @@
   "company": "Constructor",
   "reason": "3+ years",
   "at": "2026-12-10T19:17:18+00:00"
+ },
+ "75b5c42eba443c05": {
+  "title": "Platform Engineer - Java Developer & Elastic Search",
+  "company": "SAP Labs Israel",
+  "reason": "5+ years",
+  "at": "2026-12-10T20:17:16+00:00"
+ },
+ "9437eb5eaec3f766": {
+  "title": "System Integration Engineer - Temporary Position",
+  "company": "Mobileye",
+  "reason": "3+ years",
+  "at": "2026-12-10T20:17:16+00:00"
  }
 }
