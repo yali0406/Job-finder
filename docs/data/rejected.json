@@ -1,16 +1,4 @@
 {
- "9649da59b7b0d161": {
-  "title": "AI Product Manager",
-  "company": "Upwind",
-  "reason": "3+ years",
-  "at": "2026-11-10T08:17:16+00:00"
- },
- "9131a705a78ca6d7": {
-  "title": "Engineering Program Manager",
-  "company": "Xsight Labs",
-  "reason": "5+ years",
-  "at": "2026-11-10T08:17:16+00:00"
- },
  "79632d5f205f3c5d": {
   "title": "Product Manager, AI Factories Hardware Reliability Orchestration",
   "company": "DriveNets",
@@ -13246,5 +13234,47 @@
   "company": "NVIDIA",
   "reason": "duplicate of another listing",
   "at": "2026-12-10T07:17:27+00:00"
+ },
+ "1e7893ab9e71c243": {
+  "title": "FP&A Analyst",
+  "company": "Infinidat",
+  "reason": "3+ years",
+  "at": "2026-12-10T08:17:18+00:00"
+ },
+ "4d76c5b3651b2e94": {
+  "title": "איש/אשת DevOps לצוות תשתיות ענן",
+  "company": "Aman Group",
+  "reason": "4+ years",
+  "at": "2026-12-10T08:17:18+00:00"
+ },
+ "c1b339524bdf3f2e": {
+  "title": "Product Manager",
+  "company": "Kissterra",
+  "reason": "3+ years",
+  "at": "2026-12-10T08:17:18+00:00"
+ },
+ "7e0ed2b842f19f61": {
+  "title": "Customer Operations Specialist- Upsolver",
+  "company": "JVP (portfolio)",
+  "reason": "3+ years",
+  "at": "2026-12-10T08:17:18+00:00"
+ },
+ "089b1eff32506383": {
+  "title": "FP&A Analyst",
+  "company": "Infinidat",
+  "reason": "3+ years",
+  "at": "2026-12-10T08:17:18+00:00"
+ },
+ "15a9535256168fa9": {
+  "title": "Production Engineer",
+  "company": "Strauss Water Ltd. שטראוס מים",
+  "reason": "4+ years",
+  "at": "2026-12-10T08:17:18+00:00"
+ },
+ "41ab4745b41a5740": {
+  "title": "Platform & DevOps Engineer",
+  "company": "Pango",
+  "reason": "5+ years",
+  "at": "2026-12-10T08:17:18+00:00"
  }
 }
