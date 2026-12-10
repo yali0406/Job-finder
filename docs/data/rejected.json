@@ -1,70 +1,4 @@
 {
- "abde598eb7728143": {
-  "title": "Product Economics & Business Performance Analyst",
-  "company": "Travel Booster by Galor",
-  "reason": "4+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "d869a0141c2dac2b": {
-  "title": "Engineering Program Manager",
-  "company": "Xsight Labs",
-  "reason": "5+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "add8ab863c33bd20": {
-  "title": "Systems Analyst (1008234)",
-  "company": "Elad Software Systems",
-  "reason": "4+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "10b34030da3df9c5": {
-  "title": "Business Operations (BizOps) Manager",
-  "company": "Neuray Labs",
-  "reason": "3+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "bb614d94b6a9a750": {
-  "title": "Technical Project Manager - HW Development",
-  "company": "SPS-JOBS",
-  "reason": "5+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "9027cc25a7f7932c": {
-  "title": "Marketing Operations Manager",
-  "company": "AutoDS - Automatic Dropshipping Tools",
-  "reason": "4+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "d60f019f88d0de8f": {
-  "title": "DevOps Engineer",
-  "company": "At-Bay",
-  "reason": "4+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "9b879107ba4a4d22": {
-  "title": "CTO Operations Engineer",
-  "company": "Wiz",
-  "reason": "3+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "7f52de291b208f1e": {
-  "title": "Experienced Site Reliability Engineer (Cortex)",
-  "company": "Palo Alto Networks",
-  "reason": "4+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "691ff5e6934d8171": {
-  "title": "Technical Product Manager",
-  "company": "Finout",
-  "reason": "3+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
- "826eee656560bf1f": {
-  "title": "Technical Project Manager - EPGSW",
-  "company": "Mobileye",
-  "reason": "10+ years",
-  "at": "2026-11-10T18:17:20+00:00"
- },
  "e55e6101e8c92109": {
   "title": "Revenue Operations Analyst",
   "company": "Second Front",
@@ -12766,5 +12700,95 @@
   "company": "UVeye",
   "reason": "duplicate of another listing",
   "at": "2026-12-10T18:17:16+00:00"
+ },
+ "35acf8900d5bb340": {
+  "title": "Operations Manager",
+  "company": "Irregular",
+  "reason": "4+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "726153d2149162ad": {
+  "title": "Subject Matter Expert – Manufacturing & Industrial Operations (English/Russian) – Remote",
+  "company": "Lilt Production",
+  "reason": "5+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "cf92d69b47a77133": {
+  "title": "Data Analyst - Pioneer",
+  "company": "Veeva",
+  "reason": "3+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "7bde3fec0eba6add": {
+  "title": "Product Manager - Health Data",
+  "company": "Veeva",
+  "reason": "5+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "7f9af7e84c96653e": {
+  "title": "Product Manager, Growth (DIY Tax Filing)",
+  "company": "April",
+  "reason": "4+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "2859bf1e96b348d3": {
+  "title": "Site Reliability Engineer",
+  "company": "Crusoe",
+  "reason": "5+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "4c43a5050fe4286b": {
+  "title": "Inside Sales Manager",
+  "company": "Getwingapp",
+  "reason": "4+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "5b6001adfec8d982": {
+  "title": "Product Manager",
+  "company": "REAL DEV INC",
+  "reason": "5+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "e6098c52c33fa674": {
+  "title": "AI Solutions Analyst",
+  "company": "REAL DEV INC",
+  "reason": "5+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "c88ebfca59619836": {
+  "title": "BI systems analyst",
+  "company": "my team",
+  "reason": "3+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "f38988d2fd376e76": {
+  "title": "E-Payments Manager",
+  "company": "Geckos Games",
+  "reason": "5+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "c1b7931439bebd5a": {
+  "title": "Product Manager - AI SDK / Model-Serving Product Manager - IL",
+  "company": "Majestic Labs",
+  "reason": "8+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "4ca4eb322ce476aa": {
+  "title": "Technical Analyst Relations Manager",
+  "company": "Keeper Security",
+  "reason": "5+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "b1050c00ebda2900": {
+  "title": "Platform Engineer: Platform Enablement",
+  "company": "Constructor",
+  "reason": "5+ years",
+  "at": "2026-12-10T19:17:18+00:00"
+ },
+ "e9c80d5fe17513cc": {
+  "title": "Technical Project Manager (EMEA)",
+  "company": "Constructor",
+  "reason": "3+ years",
+  "at": "2026-12-10T19:17:18+00:00"
  }
 }
