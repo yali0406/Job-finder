@@ -1,16 +1,4 @@
 {
- "48c21f27b9610c79": {
-  "title": "Product Manager",
-  "company": "REAL",
-  "reason": "5+ years",
-  "at": "2026-11-10T04:17:18+00:00"
- },
- "7c2254d8a9eb8b27": {
-  "title": "Product Manager - Postgres",
-  "company": "Supabase",
-  "reason": "4+ years",
-  "at": "2026-11-10T04:17:18+00:00"
- },
  "ee81147a6942a49f": {
   "title": "Engineering Program Manager – Novel Sensing",
   "company": "Apple",
@@ -13126,5 +13114,47 @@
   "company": "Cyera",
   "reason": "3+ years",
   "at": "2026-12-09T21:17:17+00:00"
+ },
+ "bf110786ddf54dc6": {
+  "title": "Project Manager (PM) - SAP Next Gen - Academy for Services & Adoption - Japan (Hybrid)",
+  "company": "SAP Labs Israel",
+  "reason": "3+ years",
+  "at": "2026-12-10T04:17:26+00:00"
+ },
+ "c52d4a6b5ff9a8e4": {
+  "title": "DevOps Engineer",
+  "company": "Echo",
+  "reason": "5+ years",
+  "at": "2026-12-10T04:17:26+00:00"
+ },
+ "be89722aea0f8960": {
+  "title": "Product Manager",
+  "company": "Echo",
+  "reason": "3+ years",
+  "at": "2026-12-10T04:17:26+00:00"
+ },
+ "bee6473a3ee5c686": {
+  "title": "Product Manager, Infrastructure",
+  "company": "Echo",
+  "reason": "5+ years",
+  "at": "2026-12-10T04:17:26+00:00"
+ },
+ "69b34c7a6af891bb": {
+  "title": "AI Product Manager - Agentic Platform (Global) (Remote, Any Location, ES)",
+  "company": "Foundever",
+  "reason": "7+ years",
+  "at": "2026-12-10T04:17:26+00:00"
+ },
+ "98d3fae1d6e04511": {
+  "title": "Relentlessly Curious Legal Operations & Contracts Manager",
+  "company": "YNAB",
+  "reason": "4+ years",
+  "at": "2026-12-10T04:17:26+00:00"
+ },
+ "829ac48f1d83d5b1": {
+  "title": "Technical Product Manager, Data Center",
+  "company": "MatX",
+  "reason": "5+ years",
+  "at": "2026-12-10T04:17:26+00:00"
  }
 }
