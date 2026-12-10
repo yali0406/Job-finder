@@ -1,22 +1,4 @@
 {
- "ee81147a6942a49f": {
-  "title": "Engineering Program Manager – Novel Sensing",
-  "company": "Apple",
-  "reason": "10+ years",
-  "at": "2026-11-10T06:17:19+00:00"
- },
- "5cc7ae7b58d5e6e1": {
-  "title": "Engineering Program Manager – Machine Learning Features",
-  "company": "Apple",
-  "reason": "8+ years",
-  "at": "2026-11-10T06:17:19+00:00"
- },
- "a8cdf173a021d3a1": {
-  "title": "Account Executive",
-  "company": "ZyG",
-  "reason": "startup role, weak fit (22)",
-  "at": "2026-11-10T07:17:15+00:00"
- },
  "9649da59b7b0d161": {
   "title": "AI Product Manager",
   "company": "Upwind",
@@ -13252,5 +13234,17 @@
   "company": "Cyera",
   "reason": "duplicate of another listing",
   "at": "2026-12-10T06:17:17+00:00"
+ },
+ "e8dc32b0ff71a9ab": {
+  "title": "DevOps Engineer",
+  "company": "NVIDIA",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-10T07:17:27+00:00"
+ },
+ "b1a25338d2d149e2": {
+  "title": "DevOps Engineer",
+  "company": "NVIDIA",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-10T07:17:27+00:00"
  }
 }
