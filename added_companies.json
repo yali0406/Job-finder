@@ -1926,5 +1926,229 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-09"
+ },
+ {
+  "name": "Helfy",
+  "ats": "comeet",
+  "slug": "helfy/3A.008",
+  "sector": "fintech",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "JVP",
+  "ats": "comeet",
+  "slug": "jvp/35.00E",
+  "sector": "fintech",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "CardinalOps Ltd.",
+  "ats": "ashby",
+  "slug": "cribl",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Reflectiz",
+  "ats": "comeet_api",
+  "slug": "CA.008|AC84B7840B035E82058AC8564035E856402058",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Bond Sports",
+  "ats": "comeet",
+  "slug": "bondsports/F7.009",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Jiga",
+  "ats": "ashby",
+  "slug": "jiga",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "TopGum",
+  "ats": "comeet",
+  "slug": "topgummiceuticals/E9.00A",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Alpha Design Ai Inc",
+  "ats": "ashby",
+  "slug": "alpha-design-ai-inc",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Appstock",
+  "ats": "comeet",
+  "slug": "appstock/DA.003",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Mistplay",
+  "ats": "lever",
+  "slug": "mistplay",
+  "sector": "gaming",
+  "remote_only": false,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Fal Ai",
+  "ats": "ashby",
+  "slug": "fal-ai",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "B12",
+  "ats": "greenhouse",
+  "slug": "b12",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "BaubleBar",
+  "ats": "greenhouse",
+  "slug": "baublebar",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "ExodusPoint",
+  "ats": "greenhouse",
+  "slug": "exoduspoint",
+  "sector": "fintech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Tailor",
+  "ats": "ashby",
+  "slug": "tailor",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Akuity",
+  "ats": "greenhouse",
+  "slug": "akuity",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Box",
+  "ats": "greenhouse",
+  "slug": "boxinc",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Braeburn",
+  "ats": "greenhouse",
+  "slug": "braeburn",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Checkly",
+  "ats": "ashby",
+  "slug": "checkly",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Clear Street",
+  "ats": "greenhouse",
+  "slug": "clearstreet",
+  "sector": "fintech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Clipboard",
+  "ats": "ashby",
+  "slug": "clipboard",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Cyber.Fund",
+  "ats": "ashby",
+  "slug": "cyber.Fund",
+  "sector": "fintech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Databento",
+  "ats": "greenhouse",
+  "slug": "databento",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Dialpad (Dialership Program)",
+  "ats": "greenhouse",
+  "slug": "dialership",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Dourolabs.Xyz",
+  "ats": "ashby",
+  "slug": "dourolabs.xyz",
+  "sector": "fintech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Entersekt",
+  "ats": "greenhouse",
+  "slug": "entersekt",
+  "sector": "fintech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Everai",
+  "ats": "ashby",
+  "slug": "everai",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
+ },
+ {
+  "name": "Runpod",
+  "ats": "ashby",
+  "slug": "runpod",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-10"
  }
 ]

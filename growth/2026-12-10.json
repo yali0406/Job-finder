@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-10",
+ "checked": 4000,
+ "qualified": 45,
+ "added": [
+  {
+   "name": "Helfy",
+   "ats": "comeet",
+   "slug": "helfy/3A.008",
+   "israel_jobs": 19,
+   "remote_jobs": 0,
+   "titles": [
+    "App Lifecycle Manager & CRM",
+    "Business Analyst",
+    "Collections Specialist (German Speaker)",
+    "Corporate Controller",
+    "CRM  & Lifecycle Manager",
+    "DevOps Engineer",
+    "Head of Content & Social",
+    "Head Of VIP (German Speaker)"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "JVP",
+   "ats": "comeet",
+   "slug": "jvp/35.00E",
+   "israel_jobs": 4,
+   "remote_jobs": 0,
+   "titles": [
+    "C/C++ developer. - Compira Labs",
+    "Customer Operations Specialist- Upsolver",
+    "Galil - Technology  & Business Development Lead",
+    "Head of Product - Portfolio"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "CardinalOps Ltd.",
+   "ats": "ashby",
+   "slug": "cribl",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Director of Security Research, Cribl Detect",
+    "Senior Software Engineer, Cribl Detect",
+    "Staff Software Engineer, Cribl Detect"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Reflectiz",
+   "ats": "comeet_api",
+   "slug": "CA.008|AC84B7840B035E82058AC8564035E856402058",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Sales Development Representative (SDR)",
+    "Sales Territory Manager",
+    "Senior Backend Engineer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Bond Sports",
+   "ats": "comeet",
+   "slug": "bondsports/F7.009",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior AI Engineer",
+    "Senior Backend Engineer, Core Platform"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Jiga",
+   "ats": "ashby",
+   "slug": "jiga",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior Account Executive Defense - Israel",
+    "Staff Product Manager"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "TopGum",
+   "ats": "comeet",
+   "slug": "topgummiceuticals/E9.00A",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Customer Success Manager",
+    "Priority ERP Project Manager and System Analyst"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Alpha Design Ai Inc",
+   "ats": "ashby",
+   "slug": "alpha-design-ai-inc",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Applications Engineer "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Appstock",
+   "ats": "comeet",
+   "slug": "appstock/DA.003",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Head of Performance (Ad- tech industry)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Mistplay",
+   "ats": "lever",
+   "slug": "mistplay",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Manager, EMEA - Demand"
+   ],
+   "sector": "gaming"
+  },
+  {
+   "name": "Fal Ai",
+   "ats": "ashby",
+   "slug": "fal-ai",
+   "israel_jobs": 0,
+   "remote_jobs": 4,
+   "titles": [
+    "Software Engineer, Site Reliability",
+    "Software Engineer, Distributed Systems ",
+    "AI-Native Game Dev or Artist",
+    "General Ledger Manager, Accounting"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "B12",
+   "ats": "greenhouse",
+   "slug": "b12",
+   "israel_jobs": 0,
+   "remote_jobs": 2,
+   "titles": [
+    "Staff Software Engineer",
+    "Web Designer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "BaubleBar",
+   "ats": "greenhouse",
+   "slug": "baublebar",
+   "israel_jobs": 0,
+   "remote_jobs": 2,
+   "titles": [
+    "Analytics Engineer - Remote",
+    "Assistant Controller - Remote"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "ExodusPoint",
+   "ats": "greenhouse",
+   "slug": "exoduspoint",
+   "israel_jobs": 0,
+   "remote_jobs": 2,
+   "titles": [
+    "Investment - ExodusPoint Jobs Page",
+    "Non-Investment - Referral "
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Tailor",
+   "ats": "ashby",
+   "slug": "tailor",
+   "israel_jobs": 0,
+   "remote_jobs": 2,
+   "titles": [
+    "Open Position | Based in Japan (Japan Residents Only) ※応募ポジションにお悩みの方はこちら※",
+    "Full-Stack Software Engineer (Remote, US West Timezone Overlap)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Akuity",
+   "ats": "greenhouse",
+   "slug": "akuity",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Sales Engineer, EMEA"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Box",
+   "ats": "greenhouse",
+   "slug": "boxinc",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Let's stay in touch.  Join our Talent Community!"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Braeburn",
+   "ats": "greenhouse",
+   "slug": "braeburn",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Manager, Sales Operations "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Checkly",
+   "ats": "ashby",
+   "slug": "checkly",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Senior Product Engineer (Incident Response, remote)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Clear Street",
+   "ats": "greenhouse",
+   "slug": "clearstreet",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Senior / Staff Software Engineer, Low Latency"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Clipboard",
+   "ats": "ashby",
+   "slug": "clipboard",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Account Executive - Dental - International "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Cyber.Fund",
+   "ats": "ashby",
+   "slug": "cyber.Fund",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Head of Liquid Portfolio Management"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Databento",
+   "ats": "greenhouse",
+   "slug": "databento",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Financial Data Sales Associate, EMEA"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Dialpad (Dialership Program)",
+   "ats": "greenhouse",
+   "slug": "dialership",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Dialership Program"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Dourolabs.Xyz",
+   "ats": "ashby",
+   "slug": "dourolabs.xyz",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "The WildCard"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Entersekt",
+   "ats": "greenhouse",
+   "slug": "entersekt",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "VP & GM: Product Platform"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Everai",
+   "ats": "ashby",
+   "slug": "everai",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Performance Marketer (Remote - Worldwide)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Runpod",
+   "ats": "ashby",
+   "slug": "runpod",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Account Manager EMEA"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 615,
+ "generated": "2026-12-10T04:45:31+00:00"
+}
