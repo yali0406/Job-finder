@@ -2102,5 +2102,69 @@
   "sector": "hightech",
   "remote_only": true,
   "added": "2026-12-10"
+ },
+ {
+  "name": "Miggo",
+  "ats": "bamboohr",
+  "slug": "miggo",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Kodem",
+  "ats": "bamboohr",
+  "slug": "kodem",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-11"
+ },
+ {
+  "name": "ChainGPT",
+  "ats": "workable",
+  "slug": "chaingpt",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Dropit",
+  "ats": "breezy",
+  "slug": "dropit",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Rubrik",
+  "ats": "greenhouse",
+  "slug": "rubrik",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Boxtro",
+  "ats": "breezy",
+  "slug": "boxtro",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Duolingo",
+  "ats": "breezy",
+  "slug": "duolingo",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Bad Marketing",
+  "ats": "breezy",
+  "slug": "bad-marketing",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-11"
  }
 ]

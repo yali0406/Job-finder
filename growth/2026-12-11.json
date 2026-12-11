@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-11",
+ "checked": 4000,
+ "qualified": 17,
+ "added": [
+  {
+   "name": "Miggo",
+   "ats": "bamboohr",
+   "slug": "miggo",
+   "israel_jobs": 11,
+   "remote_jobs": 0,
+   "titles": [
+    "Runtime Sensor Developer | eBPF Expert",
+    "Senior Backend Engineer",
+    "Senior Full Stack Engineer | Data-Driven Infrastructure",
+    "AI-Driven Backend Engineer",
+    "Data Analyst | Data Team",
+    "Product Manager",
+    "AI Tech Lead | Agent Platform & Enablement",
+    "WAF Security Specialist"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Kodem",
+   "ats": "bamboohr",
+   "slug": "kodem",
+   "israel_jobs": 4,
+   "remote_jobs": 0,
+   "titles": [
+    "Security Researcher",
+    "Senior Product Manager",
+    "Senior Backend Engineer",
+    "Senior Full-Stack Engineer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "ChainGPT",
+   "ats": "workable",
+   "slug": "chaingpt",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Head of Sales HeyBrain - Middle East",
+    "Marketing Lead HeyBrain - Middle East"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Dropit",
+   "ats": "breezy",
+   "slug": "dropit",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "DevOps Engineer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Rubrik",
+   "ats": "greenhouse",
+   "slug": "rubrik",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior Product Manager-Identity Resilience"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Boxtro",
+   "ats": "breezy",
+   "slug": "boxtro",
+   "israel_jobs": 0,
+   "remote_jobs": 3,
+   "titles": [
+    "MBA Intern",
+    "Software Quality Assurance Engineer",
+    "Sr. Quality Engineer / Lead"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Duolingo",
+   "ats": "breezy",
+   "slug": "duolingo",
+   "israel_jobs": 0,
+   "remote_jobs": 3,
+   "titles": [
+    "Producer, Gaming Partnerships (Contract) — Southeast Asia",
+    "Russian Pedagogy Expert (Pedagogy)",
+    "Telugu Localization Translator (Localization)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Bad Marketing",
+   "ats": "breezy",
+   "slug": "bad-marketing",
+   "israel_jobs": 0,
+   "remote_jobs": 2,
+   "titles": [
+    "Funnel Builder, Direct Response/Info Marketing",
+    "Other Positions"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 4410,
+ "generated": "2026-12-11T04:39:57+00:00"
+}
