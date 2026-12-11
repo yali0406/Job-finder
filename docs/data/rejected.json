@@ -1,64 +1,4 @@
 {
- "33ca7e78be91993a": {
-  "title": "DevSecOps",
-  "company": "Connecteam",
-  "reason": "4+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
- "6dcffc7750b4e0c7": {
-  "title": "Execution Program Manager",
-  "company": "Mobileye",
-  "reason": "5+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
- "13157cca3194439c": {
-  "title": "Partnerships Project Analyst",
-  "company": "Sidelines Group",
-  "reason": "3+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
- "731af3cc2c153c28": {
-  "title": "Asset Project Manager (Renewable Energy) - JB-3542",
-  "company": "Megayeset - Recruiting, Head Hunting and HR Consulting מגייסת - השמה ומשאבי אנוש",
-  "reason": "5+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
- "bc1ea039fb807b31": {
-  "title": "Security Program Manager, DC Security",
-  "company": "Amazon Web Services (AWS)",
-  "reason": "5+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
- "bdc30e0a443ed3e8": {
-  "title": "CRM & Sales Operations Manager",
-  "company": "Crystalia Glass LLC",
-  "reason": "5+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
- "6d15463b135a1640": {
-  "title": "Product Manager - Health Data",
-  "company": "Veeva Systems",
-  "reason": "5+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
- "d13c6a33c6179ea9": {
-  "title": "Site Reliability Engineer (SRE)",
-  "company": "Paragon",
-  "reason": "3+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
- "257e9331a8ca647f": {
-  "title": "DevSecOps",
-  "company": "Connecteam",
-  "reason": "4+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
- "0e739cf9843d935b": {
-  "title": "AI Tools Operations Specialist | Hitech Company (5536)",
-  "company": "INGIMA",
-  "reason": "3+ years",
-  "at": "2026-11-11T15:17:17+00:00"
- },
  "8c906ef1e0e5ebc0": {
   "title": "Experienced Site Reliability Engineer (Cortex)",
   "company": "Cortex by Palo Alto Networks",
@@ -12712,5 +12652,23 @@
   "company": "monday.com",
   "reason": "3+ years",
   "at": "2026-12-11T14:17:20+00:00"
+ },
+ "bfd83019d73a48a3": {
+  "title": "CRM & Sales Operations Manager",
+  "company": "Crystalia Glass",
+  "reason": "5+ years",
+  "at": "2026-12-11T15:17:21+00:00"
+ },
+ "0c2c64a67f24f124": {
+  "title": "Business Development & Customer Relations Specialist",
+  "company": "Siemens",
+  "reason": "4+ years",
+  "at": "2026-12-11T15:17:21+00:00"
+ },
+ "20398f1a16e013dc": {
+  "title": "Country Product Manager - Israel",
+  "company": "Deel",
+  "reason": "3+ years",
+  "at": "2026-12-11T15:17:21+00:00"
  }
 }
