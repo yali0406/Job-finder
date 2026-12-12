@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-12",
+ "checked": 4000,
+ "qualified": 17,
+ "added": [
+  {
+   "name": "Harmony",
+   "ats": "ashby",
+   "slug": "harmony",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Software Engineer",
+    "AI Researcher",
+    "Creative Lead, Brand and Video (Tel Aviv) "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "HackerRank",
+   "ats": "greenhouse",
+   "slug": "hackerrank",
+   "israel_jobs": 0,
+   "remote_jobs": 2,
+   "titles": [
+    "Campus Crew Ambassador (Student Program)",
+    "HackerRank Creator Program"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "90Seconds",
+   "ats": "lever",
+   "slug": "90seconds",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Business Development Manager - Enterprise (US)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "LaunchDarkly",
+   "ats": "greenhouse",
+   "slug": "launchdarkly",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "EMEA Partner & Alliances Lead"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Pindrop",
+   "ats": "greenhouse",
+   "slug": "pindropsecurity",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Strategic Account Executive"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 2846,
+ "generated": "2026-12-12T04:39:29+00:00"
+}

@@ -2134,5 +2134,45 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-11"
+ },
+ {
+  "name": "Harmony",
+  "ats": "ashby",
+  "slug": "harmony",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-12"
+ },
+ {
+  "name": "HackerRank",
+  "ats": "greenhouse",
+  "slug": "hackerrank",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-12"
+ },
+ {
+  "name": "90Seconds",
+  "ats": "lever",
+  "slug": "90seconds",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-12"
+ },
+ {
+  "name": "LaunchDarkly",
+  "ats": "greenhouse",
+  "slug": "launchdarkly",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-12"
+ },
+ {
+  "name": "Pindrop",
+  "ats": "greenhouse",
+  "slug": "pindropsecurity",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-12"
  }
 ]
