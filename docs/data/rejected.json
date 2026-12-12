@@ -1,22 +1,4 @@
 {
- "9546b2fb94c4b161": {
-  "title": "Technical Implementation Analyst",
-  "company": "Next Insurance",
-  "reason": "3+ years",
-  "at": "2026-11-12T12:17:14+00:00"
- },
- "4876d491f6a1f81d": {
-  "title": "Program Manager, Engineering Operations",
-  "company": "Similarweb",
-  "reason": "3+ years",
-  "at": "2026-11-12T12:17:14+00:00"
- },
- "b303859fab6458f9": {
-  "title": "Business Development Representative (BDR)",
-  "company": "HiBob",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-12T12:17:14+00:00"
- },
  "11f34b1148b57f3f": {
   "title": "Technical R&D Project Manager",
   "company": "Applied Materials Israel",
@@ -12592,5 +12574,11 @@
   "company": "D-Fend Solutions",
   "reason": "5+ years",
   "at": "2026-12-12T11:17:22+00:00"
+ },
+ "6b23e9fe6d297d23": {
+  "title": "Analytics Engineer",
+  "company": "Glow Security",
+  "reason": "3+ years",
+  "at": "2026-12-12T12:17:15+00:00"
  }
 }
