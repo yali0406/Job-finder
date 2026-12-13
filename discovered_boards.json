@@ -1,15 +1,15 @@
 [
  {
-  "name": "Jobgether",
-  "ats": "lever",
-  "slug": "jobgether",
-  "israel_jobs": 38
- },
- {
   "name": "Astera Labs",
   "ats": "greenhouse",
   "slug": "asteralabs",
-  "israel_jobs": 36
+  "israel_jobs": 38
+ },
+ {
+  "name": "Jobgether",
+  "ats": "lever",
+  "slug": "jobgether",
+  "israel_jobs": 30
  },
  {
   "name": "Searchapi",
@@ -27,12 +27,12 @@
   "name": "Navan",
   "ats": "greenhouse",
   "slug": "tripactions",
-  "israel_jobs": 11
+  "israel_jobs": 9
  },
  {
-  "name": "WEKA ",
+  "name": "Pagaya Israel",
   "ats": "greenhouse",
-  "slug": "wekatest",
+  "slug": "pagayais",
   "israel_jobs": 9
  },
  {
@@ -42,15 +42,9 @@
   "israel_jobs": 8
  },
  {
-  "name": "MyHeritage",
+  "name": "WEKA ",
   "ats": "greenhouse",
-  "slug": "myheritage",
-  "israel_jobs": 8
- },
- {
-  "name": "Pagaya Israel",
-  "ats": "greenhouse",
-  "slug": "pagayais",
+  "slug": "wekatest",
   "israel_jobs": 8
  },
  {
@@ -60,15 +54,21 @@
   "israel_jobs": 7
  },
  {
+  "name": "MyHeritage",
+  "ats": "greenhouse",
+  "slug": "myheritage",
+  "israel_jobs": 7
+ },
+ {
   "name": "Fundamental",
   "ats": "ashby",
   "slug": "Fundamental",
   "israel_jobs": 6
  },
  {
-  "name": "Soho House & Co.",
-  "ats": "greenhouse",
-  "slug": "sohohouseco",
+  "name": "Reindeer Ai",
+  "ats": "ashby",
+  "slug": "reindeer-ai",
   "israel_jobs": 6
  },
  {
@@ -78,9 +78,15 @@
   "israel_jobs": 6
  },
  {
-  "name": "Citadel Cyber Security",
-  "ats": "greenhouse",
-  "slug": "citadelcybersecurity",
+  "name": "Airwallex",
+  "ats": "ashby",
+  "slug": "airwallex",
+  "israel_jobs": 5
+ },
+ {
+  "name": "Crusoe",
+  "ats": "ashby",
+  "slug": "Crusoe",
   "israel_jobs": 5
  },
  {
@@ -90,9 +96,9 @@
   "israel_jobs": 5
  },
  {
-  "name": "Reindeer Ai",
+  "name": "Matx",
   "ats": "ashby",
-  "slug": "reindeer-ai",
+  "slug": "matx",
   "israel_jobs": 5
  },
  {
@@ -120,27 +126,9 @@
   "israel_jobs": 4
  },
  {
-  "name": "Airwallex",
-  "ats": "ashby",
-  "slug": "airwallex",
-  "israel_jobs": 4
- },
- {
-  "name": "April",
-  "ats": "ashby",
-  "slug": "april",
-  "israel_jobs": 4
- },
- {
-  "name": "Crusoe",
-  "ats": "ashby",
-  "slug": "Crusoe",
-  "israel_jobs": 4
- },
- {
-  "name": "DoiT",
+  "name": "Citadel Cyber Security",
   "ats": "greenhouse",
-  "slug": "doitintl",
+  "slug": "citadelcybersecurity",
   "israel_jobs": 4
  },
  {
@@ -156,27 +144,15 @@
   "israel_jobs": 4
  },
  {
-  "name": "Ping Identity",
-  "ats": "greenhouse",
-  "slug": "pingidentity",
-  "israel_jobs": 4
- },
- {
   "name": "Snowflake",
   "ats": "ashby",
   "slug": "snowflake",
   "israel_jobs": 4
  },
  {
-  "name": "Wayve",
-  "ats": "ashby",
-  "slug": "wayve",
-  "israel_jobs": 4
- },
- {
-  "name": "Weloglobal",
-  "ats": "lever",
-  "slug": "weloglobal",
+  "name": "Triple Whale",
+  "ats": "greenhouse",
+  "slug": "triplewhale",
   "israel_jobs": 4
  },
  {
@@ -192,9 +168,45 @@
   "israel_jobs": 3
  },
  {
+  "name": "DoiT",
+  "ats": "greenhouse",
+  "slug": "doitintl",
+  "israel_jobs": 3
+ },
+ {
   "name": "Guidde",
   "ats": "greenhouse",
   "slug": "guidde",
+  "israel_jobs": 3
+ },
+ {
+  "name": "Ping Identity",
+  "ats": "greenhouse",
+  "slug": "pingidentity",
+  "israel_jobs": 3
+ },
+ {
+  "name": "Soho House & Co.",
+  "ats": "greenhouse",
+  "slug": "sohohouseco",
+  "israel_jobs": 3
+ },
+ {
+  "name": "Wayve",
+  "ats": "ashby",
+  "slug": "wayve",
+  "israel_jobs": 3
+ },
+ {
+  "name": "Webbing",
+  "ats": "greenhouse",
+  "slug": "webbing",
+  "israel_jobs": 3
+ },
+ {
+  "name": "Weloglobal",
+  "ats": "lever",
+  "slug": "weloglobal",
   "israel_jobs": 3
  },
  {
@@ -204,21 +216,15 @@
   "israel_jobs": 2
  },
  {
-  "name": "Artemis",
+  "name": "April",
   "ats": "ashby",
-  "slug": "artemis",
+  "slug": "april",
   "israel_jobs": 2
  },
  {
   "name": "AutoDS",
   "ats": "greenhouse",
   "slug": "autods",
-  "israel_jobs": 2
- },
- {
-  "name": "BeyondTrust",
-  "ats": "greenhouse",
-  "slug": "beyondtrust",
   "israel_jobs": 2
  },
  {
@@ -246,9 +252,9 @@
   "israel_jobs": 2
  },
  {
-  "name": "Matx",
-  "ats": "ashby",
-  "slug": "matx",
+  "name": "Nas Company",
+  "ats": "greenhouse",
+  "slug": "nascompany",
   "israel_jobs": 2
  },
  {
@@ -318,21 +324,21 @@
   "israel_jobs": 2
  },
  {
-  "name": "Triple Whale",
-  "ats": "greenhouse",
-  "slug": "triplewhale",
-  "israel_jobs": 2
- },
- {
-  "name": "Verifone",
-  "ats": "greenhouse",
-  "slug": "verifone",
-  "israel_jobs": 2
+  "name": "Artemis",
+  "ats": "ashby",
+  "slug": "artemis",
+  "israel_jobs": 1
  },
  {
   "name": "At-Bay",
   "ats": "greenhouse",
   "slug": "atbayjobs",
+  "israel_jobs": 1
+ },
+ {
+  "name": "BeyondTrust",
+  "ats": "greenhouse",
+  "slug": "beyondtrust",
   "israel_jobs": 1
  },
  {
@@ -351,12 +357,6 @@
   "name": "Credible",
   "ats": "greenhouse",
   "slug": "credible",
-  "israel_jobs": 1
- },
- {
-  "name": "Cribl",
-  "ats": "greenhouse",
-  "slug": "cribl",
   "israel_jobs": 1
  },
  {
@@ -381,12 +381,6 @@
   "name": "Higgsfieldai",
   "ats": "ashby",
   "slug": "higgsfieldai",
-  "israel_jobs": 1
- },
- {
-  "name": "Instacart",
-  "ats": "greenhouse",
-  "slug": "instacart",
   "israel_jobs": 1
  },
  {
@@ -420,12 +414,6 @@
   "israel_jobs": 1
  },
  {
-  "name": "Pontera",
-  "ats": "greenhouse",
-  "slug": "pontera",
-  "israel_jobs": 1
- },
- {
   "name": "Sayari",
   "ats": "greenhouse",
   "slug": "sayari",
@@ -441,12 +429,6 @@
   "name": "SSV Labs",
   "ats": "greenhouse",
   "slug": "bloxstaking",
-  "israel_jobs": 1
- },
- {
-  "name": "Stripe",
-  "ats": "greenhouse",
-  "slug": "stripe",
   "israel_jobs": 1
  },
  {
@@ -468,27 +450,15 @@
   "israel_jobs": 1
  },
  {
-  "name": "Triedge Investments",
-  "ats": "ashby",
-  "slug": "triedge-investments",
-  "israel_jobs": 1
- },
- {
-  "name": "Trm Labs",
-  "ats": "ashby",
-  "slug": "trm-labs",
-  "israel_jobs": 1
- },
- {
   "name": "Veracyte",
   "ats": "greenhouse",
   "slug": "veracyte",
   "israel_jobs": 1
  },
  {
-  "name": "Webbing",
+  "name": "Verifone",
   "ats": "greenhouse",
-  "slug": "webbing",
+  "slug": "verifone",
   "israel_jobs": 1
  },
  {
