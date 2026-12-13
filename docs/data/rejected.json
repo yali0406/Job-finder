@@ -1,16 +1,4 @@
 {
- "6f73467833622717": {
-  "title": "GTM Program Manager",
-  "company": "Team8",
-  "reason": "4+ years",
-  "at": "2026-11-13T17:17:20+00:00"
- },
- "edb141ead12e1bb1": {
-  "title": "Operations & Supply Chain Specialist",
-  "company": "Molex",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-13T17:17:20+00:00"
- },
  "59e50da35081dfd6": {
   "title": "ML Ops Engineer",
   "company": "Nift",
@@ -12538,5 +12526,17 @@
   "company": "Meta",
   "reason": "8+ years",
   "at": "2026-12-13T16:17:26+00:00"
+ },
+ "578bf4fec278164a": {
+  "title": "DevOps Infrastructure Engineer",
+  "company": "Cisco",
+  "reason": "3+ years",
+  "at": "2026-12-13T17:36:44+00:00"
+ },
+ "55f664ce2e50adfa": {
+  "title": "Data Security Product Owner",
+  "company": "Thales",
+  "reason": "5+ years",
+  "at": "2026-12-13T17:36:44+00:00"
  }
 }
