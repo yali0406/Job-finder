@@ -1,16 +1,4 @@
 {
- "59e50da35081dfd6": {
-  "title": "ML Ops Engineer",
-  "company": "Nift",
-  "reason": "5+ years",
-  "at": "2026-11-13T18:17:21+00:00"
- },
- "91ca4326499634a9": {
-  "title": "Lab Operations Manager",
-  "company": "Cisco",
-  "reason": "7+ years",
-  "at": "2026-11-13T18:17:21+00:00"
- },
  "edfbc6c327c49ead": {
   "title": "Sales & Business Development Manager",
   "company": "Marmon Holdings",
@@ -12538,5 +12526,11 @@
   "company": "Thales",
   "reason": "5+ years",
   "at": "2026-12-13T17:36:44+00:00"
+ },
+ "dd01f619cf83aeb1": {
+  "title": "Growth Data Analyst",
+  "company": "SuperPlay",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-13T18:17:23+00:00"
  }
 }
