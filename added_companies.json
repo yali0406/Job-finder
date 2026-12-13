@@ -2142,45 +2142,5 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-12"
- },
- {
-  "name": "Liftedanupworkcompany",
-  "ats": "smartrecruiters",
-  "slug": "LiftedanUpworkCompany",
-  "sector": "hightech",
-  "remote_only": false,
-  "added": "2026-12-13"
- },
- {
-  "name": "Psicro",
-  "ats": "smartrecruiters",
-  "slug": "PSICRO",
-  "sector": "hightech",
-  "remote_only": false,
-  "added": "2026-12-13"
- },
- {
-  "name": "Lido.Fi",
-  "ats": "ashby",
-  "slug": "Lido.fi",
-  "sector": "fintech",
-  "remote_only": true,
-  "added": "2026-12-13"
- },
- {
-  "name": "Openhomefoundation",
-  "ats": "ashby",
-  "slug": "openhomefoundation",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-13"
- },
- {
-  "name": "Realitydefender",
-  "ats": "ashby",
-  "slug": "realitydefender",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-13"
  }
 ]
