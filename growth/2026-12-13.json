@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-13",
+ "checked": 3943,
+ "qualified": 14,
+ "added": [
+  {
+   "name": "Liftedanupworkcompany",
+   "ats": "smartrecruiters",
+   "slug": "LiftedanUpworkCompany",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior Drupal Developer",
+    "Hebrew Audio Segmentation & Transcription",
+    "Customer Service Specialists"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Psicro",
+   "ats": "smartrecruiters",
+   "slug": "PSICRO",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Clinical Research Associate (CRA)",
+    "Site Management Associate (Clinical Trials)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Lido.Fi",
+   "ats": "ashby",
+   "slug": "Lido.fi",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Senior SecOps Engineer"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Openhomefoundation",
+   "ats": "ashby",
+   "slug": "openhomefoundation",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Senior UX Designer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Realitydefender",
+   "ats": "ashby",
+   "slug": "realitydefender",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Talent Community: Future Opportunities at Reality Defender"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 0,
+ "generated": "2026-12-13T05:04:20+00:00"
+}
