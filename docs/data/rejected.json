@@ -1,10 +1,4 @@
 {
- "edfbc6c327c49ead": {
-  "title": "Sales & Business Development Manager",
-  "company": "Marmon Holdings",
-  "reason": "10+ years",
-  "at": "2026-11-13T19:17:18+00:00"
- },
  "f8e075224ca44567": {
   "title": "Technical R&D Project Manager",
   "company": "Applied Materials - Israel",
@@ -12544,5 +12538,11 @@
   "company": "CodeValue",
   "reason": "duplicate of another listing",
   "at": "2026-12-13T19:17:14+00:00"
+ },
+ "869a27c0a0be2600": {
+  "title": "Organization & Methods Project Manager",
+  "company": "comblack",
+  "reason": "3+ years",
+  "at": "2026-12-13T20:17:22+00:00"
  }
 }
