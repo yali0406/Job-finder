@@ -1,40 +1,4 @@
 {
- "0b9c73447f0364c0": {
-  "title": "FoDM - Solutions Marketing & Product Manager",
-  "company": "Roche",
-  "reason": "5+ years",
-  "at": "2026-11-13T11:17:17+00:00"
- },
- "9eb09335cd763666": {
-  "title": "Product Manager - AI SDK / Model-Serving Product Manager - IL",
-  "company": "Majestic Labs ai",
-  "reason": "8+ years",
-  "at": "2026-11-13T12:17:15+00:00"
- },
- "83f5c5c797868a1a": {
-  "title": "Product Manager - AI Infrastructure (Server HW) - US",
-  "company": "Majestic Labs ai",
-  "reason": "10+ years",
-  "at": "2026-11-13T12:17:15+00:00"
- },
- "948e43e127f5a237": {
-  "title": "Pre-Silicon Verification Engineer for AI",
-  "company": "Majestic Labs ai",
-  "reason": "startup role, weak fit (3)",
-  "at": "2026-11-13T12:17:15+00:00"
- },
- "aac82178ff1ef5fb": {
-  "title": "LLM Inference Engineer",
-  "company": "Majestic Labs ai",
-  "reason": "startup role, weak fit (8)",
-  "at": "2026-11-13T12:17:15+00:00"
- },
- "1382fc2ecfb7fb34": {
-  "title": "Compiler Engineer (PyTorch / Triton / LLVM / MLIR)",
-  "company": "Majestic Labs ai",
-  "reason": "startup role, weak fit (3)",
-  "at": "2026-11-13T12:17:15+00:00"
- },
  "056d837eb2ca786e": {
   "title": "Business Development & AI Enablement Specialist",
   "company": "IgniteTech",
@@ -12394,5 +12358,77 @@
   "company": "Sela",
   "reason": "8+ years",
   "at": "2026-12-13T11:17:14+00:00"
+ },
+ "cfd5116379aeb88c": {
+  "title": "User Acquisition Manager",
+  "company": "Chamelio",
+  "reason": "4+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "24a8cff800407c42": {
+  "title": "Security Researcher",
+  "company": "Vega",
+  "reason": "startup role, weak fit (5)",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "38fb94048df99ea4": {
+  "title": "Data Product Manager",
+  "company": "Shield.",
+  "reason": "3+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "34f9a914fba4a486": {
+  "title": "Procurement Analyst",
+  "company": "G-STAT",
+  "reason": "3+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "12efda5b5e383a34": {
+  "title": "Project Manager",
+  "company": "Compie Pro",
+  "reason": "5+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "8bb0e2943b17ff43": {
+  "title": "Operation Product Manager",
+  "company": "Helfy",
+  "reason": "4+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "feb4850ca404607e": {
+  "title": "Project Manager Contact Center (10251)",
+  "company": "Bynet Data Communications",
+  "reason": "3+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "35d01b551e0789a2": {
+  "title": "Product Manager",
+  "company": "Personetics",
+  "reason": "5+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "40c75d1c5fbf01e4": {
+  "title": "Digital Systems Analyst",
+  "company": "Matrix",
+  "reason": "3+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "6da1e4e4dbd9fb1f": {
+  "title": "Engineering Project Manager | Energy & Natural Gas",
+  "company": "Melkam Group Ltd",
+  "reason": "3+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "78ed704d25fbc0dd": {
+  "title": "Creator & Partnerships Operations Specialist",
+  "company": "RealPlay",
+  "reason": "4+ years",
+  "at": "2026-12-13T12:17:16+00:00"
+ },
+ "fcf4bbd0154b6184": {
+  "title": "Technical Program Manager",
+  "company": "KLA",
+  "reason": "8+ years",
+  "at": "2026-12-13T12:17:16+00:00"
  }
 }
