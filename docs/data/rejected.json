@@ -1,22 +1,4 @@
 {
- "056d837eb2ca786e": {
-  "title": "Business Development & AI Enablement Specialist",
-  "company": "IgniteTech",
-  "reason": "3+ years",
-  "at": "2026-11-13T13:17:16+00:00"
- },
- "bfa636dafd32987c": {
-  "title": "Sodastream: FP&A Analyst",
-  "company": "PepsiCo",
-  "reason": "4+ years",
-  "at": "2026-11-13T13:17:16+00:00"
- },
- "15c4b7c13a60e45d": {
-  "title": "People Operations Specialist - Temporary",
-  "company": "Nuvei",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-13T13:17:16+00:00"
- },
  "4a90bb77307d6e5e": {
   "title": "AI Platform Engineer Expert, ML Engineering — Development Platform",
   "company": "SAP Labs Israel",
@@ -12430,5 +12412,65 @@
   "company": "KLA",
   "reason": "8+ years",
   "at": "2026-12-13T12:17:16+00:00"
+ },
+ "11f34b1148b57f3f": {
+  "title": "Technical R&D Project Manager",
+  "company": "Applied Materials Israel",
+  "reason": "5+ years",
+  "at": "2026-12-13T13:17:17+00:00"
+ },
+ "948e43e127f5a237": {
+  "title": "Pre-Silicon Verification Engineer for AI",
+  "company": "Majestic Labs ai",
+  "reason": "startup role, weak fit (5)",
+  "at": "2026-12-13T13:17:17+00:00"
+ },
+ "9eb09335cd763666": {
+  "title": "Product Manager - AI SDK / Model-Serving Product Manager - IL",
+  "company": "Majestic Labs ai",
+  "reason": "8+ years",
+  "at": "2026-12-13T13:17:17+00:00"
+ },
+ "aac82178ff1ef5fb": {
+  "title": "LLM Inference Engineer",
+  "company": "Majestic Labs ai",
+  "reason": "startup role, weak fit (8)",
+  "at": "2026-12-13T13:17:17+00:00"
+ },
+ "1382fc2ecfb7fb34": {
+  "title": "Compiler Engineer (PyTorch / Triton / LLVM / MLIR)",
+  "company": "Majestic Labs ai",
+  "reason": "startup role, weak fit (5)",
+  "at": "2026-12-13T13:17:17+00:00"
+ },
+ "16b67fe73998f46d": {
+  "title": "Security Researcher",
+  "company": "Vega Ventures",
+  "reason": "startup role, weak fit (5)",
+  "at": "2026-12-13T13:17:17+00:00"
+ },
+ "0a6f0d58b9407d11": {
+  "title": "Business Development Manager - Israel Market",
+  "company": "XTEND ",
+  "reason": "5+ years",
+  "at": "2026-12-13T13:17:17+00:00"
+ },
+ "9edda289fc993604": {
+  "title": "Technical Project Manager",
+  "company": "Priority Software",
+  "reason": "3+ years",
+  "at": "2026-12-13T13:17:17+00:00"
+ },
+ "248d2787f3cbb09a": {
+  "title": "BI Developer and Systems Analyst",
+  "company": "Logica-IT",
+  "reason": "3+ years",
+  "at": "2026-12-13T13:17:17+00:00"
+ },
+ "0e3cca012ae4e5f6": {
+  "title": "Junior System Integration Engineer",
+  "company": "Parallel Wireless",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-13T13:17:17+00:00"
  }
 }
