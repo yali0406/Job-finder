@@ -88,6 +88,14 @@ def harvest(done):
     return sorted(found), [a.split("/")[-1].replace("-index", "") for a in apis]
 
 
+def _comeet_uid(kind, slug):
+    """The company uid inside any Comeet slug form ("name/52.004", "52.004|token", site urls)."""
+    if not str(kind).startswith("comeet"):
+        return None
+    m = re.search(r"(?<![\w.])([0-9A-F]{2}\.[0-9]{3})(?![\w])", str(slug), re.I)
+    return ("comeet_uid", m.group(1).upper()) if m else None
+
+
 def _known():
     """Boards and company names already in the scan, so nothing is added twice."""
     cfg = yaml.safe_load((ROOT / "sources.yaml").read_text())
@@ -103,13 +111,16 @@ def _known():
         names.add(norm(e.get("name", "")))
         if e.get("slug"):
             boards.add((e.get("ats"), str(e["slug"]).lower()))
+            boards.add(_comeet_uid(e.get("ats"), e["slug"]))
     for n, v in _load(ROOT / "docs" / "data" / "ats_cache.json", {}).items():
         names.add(norm(n))
         if v.get("ats"):
             boards.add((v["ats"], str(v["slug"]).lower()))
+            boards.add(_comeet_uid(v["ats"], v["slug"]))
     for q in cfg.get("linkedin_queries", []) or []:
         names.add(norm(str(q)))
     names.discard("")
+    boards.discard(None)
     return boards, names
 
 
@@ -308,7 +319,7 @@ def main():
     # VC portfolio companies first (known tech companies with Israeli ties), then the crawl pool.
     for kind, slug, name in seen_li + vc + [(c[0], c[1], None) for c in pool["candidates"]]:
         key = (kind, slug.lower())
-        if (kind not in ats.FETCHERS and kind != "site") or key in boards or key in seen or (name and norm(name) in names) or not due(kind, slug):
+        if (kind not in ats.FETCHERS and kind != "site") or key in boards or _comeet_uid(kind, slug) in boards or key in seen or (name and norm(name) in names) or not due(kind, slug):
             continue
         seen.add(key)
         todo.append((kind, slug, name))
@@ -322,7 +333,7 @@ def main():
     # Qualifying boards not classified on an earlier day (more than the daily target) come first.
     hits, used = [], set(names)
     for h in pool.get("pending", []) + [r for r in results if r]:
-        if (h["ats"], h["slug"].lower()) in boards:
+        if (h["ats"], h["slug"].lower()) in boards or _comeet_uid(h["ats"], h["slug"]) in boards:
             continue
         if h and norm(h["name"]) not in used:
             used.add(norm(h["name"]))
