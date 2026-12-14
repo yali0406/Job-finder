@@ -2142,5 +2142,13 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-12"
+ },
+ {
+  "name": "Innoviz Technologies",
+  "ats": "comeet",
+  "slug": "innoviz/52.004",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-14"
  }
 ]
