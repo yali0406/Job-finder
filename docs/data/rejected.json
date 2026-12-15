@@ -1,22 +1,4 @@
 {
- "5c86095251a89ed6": {
-  "title": "Enterprise Business Development Representative",
-  "company": "REAL",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-15T16:17:17+00:00"
- },
- "47f8165a8772a463": {
-  "title": "Product Manager for Virtuozzo Infrastructure System",
-  "company": "Virtuozzo",
-  "reason": "5+ years",
-  "at": "2026-11-15T17:17:14+00:00"
- },
- "74c32619b9818055": {
-  "title": "Product Manager (Idira, Agent Identity Security)",
-  "company": "Palo Alto Networks",
-  "reason": "5+ years",
-  "at": "2026-11-15T17:17:14+00:00"
- },
  "d7c59142e9b957b5": {
   "title": "Data Analyst",
   "company": "Voyantis",
@@ -12718,5 +12700,23 @@
   "company": "Base44",
   "reason": "3+ years",
   "at": "2026-12-15T16:17:14+00:00"
+ },
+ "c4a57ed1f4a858fd": {
+  "title": "DevOps / Cloud Engineer 22148295",
+  "company": "Logica-IT",
+  "reason": "5+ years",
+  "at": "2026-12-15T17:17:14+00:00"
+ },
+ "34626caae92f61a1": {
+  "title": "System Analyst",
+  "company": "Shavit Software",
+  "reason": "5+ years",
+  "at": "2026-12-15T17:17:14+00:00"
+ },
+ "c7a9fbabc308f138": {
+  "title": "Program Manager",
+  "company": "Elsight",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-15T17:17:14+00:00"
  }
 }
