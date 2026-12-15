@@ -13,7 +13,7 @@ import yaml
 from .common import log
 from .match import MAX_YEARS, Scorer, prefilter, required_years, STARTUP_OPEN_CATEGORY, STARTUP_OPEN_MIN_SCORE
 from .notify import send_digest
-from .sources import ats, getro, linkedin, remote, workable_search
+from .sources import ats, getro, linkedin, linkedin_posts, remote, workable_search
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
@@ -120,6 +120,8 @@ def collect(cfg, with_linkedin: bool):
         half = datetime.now(timezone.utc).hour % 2
         jobs += _safe("LinkedIn", linkedin.fetch_queries, (cfg.get("linkedin_queries", []) or [])[half::2])
         jobs += _safe("LinkedIn remote", linkedin.fetch_remote_queries, cfg.get("linkedin_remote_queries", []))
+        # Hiring posts from the LinkedIn feed, found through a search engine (no LinkedIn account is used).
+        jobs += _safe("LinkedIn posts", linkedin_posts.fetch, cfg.get("linkedin_posts"))
 
     CACHE_FILE.write_text(json.dumps(cache, indent=1, ensure_ascii=False, sort_keys=True))
     (CACHE_FILE.parent / "discovered.json").write_text(
@@ -144,7 +146,7 @@ def _norm_company(s):
 
 def _source_rank(d):
     src = d.get("source", "")
-    return 2 if src == "linkedin" else 1 if src.startswith("vc:") else 0
+    return 3 if src == "linkedin-post" else 2 if src == "linkedin" else 1 if src.startswith("vc:") else 0
 
 
 def _dedupe(jobs):
@@ -235,7 +237,7 @@ def main():
     log.info("%d pass the title filter", len(relevant))
 
     rejected = load_json(REJECTED_FILE, {})
-    direct_companies = {j.company.lower() for j in found if not j.source.startswith("vc:") and j.source != "linkedin"}
+    direct_companies = {j.company.lower() for j in found if not j.source.startswith("vc:") and not j.source.startswith("linkedin")}
     scorer = Scorer(profile)
     new_count = scored = 0
     new_jobs = []
@@ -247,7 +249,7 @@ def main():
             old["last_seen"] = now_s
             old["url"] = j.url or old["url"]
             old["broad"] = j.extra.get("broad", "")  # the early-stage rule may have changed since it was stored
-            if not old.get("years_checked") and j.source != "linkedin" and rechecked < RECHECK_PER_RUN:
+            if not old.get("years_checked") and not j.source.startswith("linkedin") and rechecked < RECHECK_PER_RUN:
                 # Jobs stored before descriptions were read everywhere: check the years requirement once.
                 rechecked += 1
                 ats.fetch_description(j)
@@ -265,7 +267,9 @@ def main():
             continue  # the company's own board has it (or it's closed); see below
         if scored >= MAX_SCORE_PER_RUN or time.monotonic() - STARTED > SCORE_UNTIL_MINUTES * 60:
             continue  # picked up next run
-        if j.source == "linkedin" and not j.description:
+        if j.source == "linkedin-post":
+            pass  # the post's text is already the description
+        elif j.source == "linkedin" and not j.description:
             linkedin.fetch_description(j)
         else:
             ats.fetch_description(j)
@@ -295,10 +299,11 @@ def main():
     # its company lost the 🐣 tag that let a "foot in the door" title in) is dropped.
     scanned = {(j.source, j.company) for j in found}
     jobs = [j for j in existing.values() if j.get("last_seen", "") >= cutoff and _still_relevant(j)
-            and not ((j.get("source"), j.get("company")) in scanned and j.get("last_seen") != now_s)]
+            and not (j.get("source") != "linkedin-post"  # a post drops out of search results long before the job closes
+                     and (j.get("source"), j.get("company")) in scanned and j.get("last_seen") != now_s)]
     # When a company's own job board answered this run, it is the source of truth: copies from VC
     # boards are either duplicates or stale (the VC board still lists closed jobs).
-    direct = {j.company.lower() for j in found if not j.source.startswith("vc:") and j.source != "linkedin"}
+    direct = {j.company.lower() for j in found if not j.source.startswith("vc:") and not j.source.startswith("linkedin")}
     # LinkedIn only shows jobs posted in the last day, so its copies aren't stale; they are kept even
     # for companies scanned directly (a job may be on LinkedIn only), and true duplicates merge below.
     jobs = [j for j in jobs if not (j.get("source", "").startswith("vc:") and (j.get("company") or "").lower() in direct)]

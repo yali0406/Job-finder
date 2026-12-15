@@ -1130,3 +1130,17 @@ linkedin_remote_queries:
   - DevOps
   - Business Development Representative
   - Customer Success
+
+# Hiring posts people and recruiters write in the LinkedIn feed (not listings), found through the Brave Search
+# API (secret BRAVE_API_KEY; $5 free credit a month = ~1,000 searches). No LinkedIn account is used.
+# Searches run on scans where the Israel-time hour divides by every_hours (every 3 hours = 6 scans a day),
+# so 5 queries cost ~30 searches a day, ~900 a month. Keep queries x scans a day x 30 under 1,000.
+linkedin_posts:
+  every_hours: 3
+  freshness: pw   # posts from the last week (pd = last day)
+  queries:
+    - site:linkedin.com/posts (hiring OR מגייסים OR דרושים OR מחפשים) Israel (DevOps OR SRE OR Cloud OR "Production Support")
+    - site:linkedin.com/posts (hiring OR מגייסים OR דרושים OR מחפשים) Israel (Analyst OR אנליסט OR BI)
+    - site:linkedin.com/posts (hiring OR מגייסים OR דרושים OR מחפשים) Israel ("Project Manager" OR PMO OR "Product Manager" OR "מנהל פרויקטים")
+    - site:linkedin.com/posts (hiring OR מגייסים OR דרושים OR מחפשים) Israel (Payments OR Operations OR תפעול OR "Integration Engineer")
+    - site:linkedin.com/posts (מגייסים OR דרושים OR "we're hiring") (junior OR ג'וניור OR "ללא ניסיון") תל אביב
