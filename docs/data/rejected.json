@@ -1,10 +1,4 @@
 {
- "7f88323fb1de9d80": {
-  "title": "Technical Project Manager",
-  "company": "Mobileye",
-  "reason": "5+ years",
-  "at": "2026-11-15T09:30:41+00:00"
- },
  "e570d22b248a9c19": {
   "title": "Strategic Business Analyst",
   "company": "Wix",
@@ -12838,5 +12832,17 @@
   "company": "MatchPointIT",
   "reason": "3+ years",
   "at": "2026-12-15T09:17:17+00:00"
+ },
+ "0a20d2c818962e60": {
+  "title": "Site Reliability Engineer - Algorithmic Trading",
+  "company": "DRW",
+  "reason": "3+ years",
+  "at": "2026-12-15T09:50:21+00:00"
+ },
+ "6a984795eaccba5c": {
+  "title": "Customer Operations Manager",
+  "company": "ZyG",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-15T09:50:21+00:00"
  }
 }
