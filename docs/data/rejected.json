@@ -1,16 +1,4 @@
 {
- "02832ab4ee14c4fd": {
-  "title": "Sales Operations Specialist",
-  "company": "D-Fend Solutions",
-  "reason": "5+ years",
-  "at": "2026-11-16T18:17:17+00:00"
- },
- "20df8e004689278a": {
-  "title": "Project Manager",
-  "company": "א. אור פרויקטים בע\"מ",
-  "reason": "3+ years",
-  "at": "2026-11-16T18:17:17+00:00"
- },
  "c4d233594b4d0c86": {
   "title": "Integrator & DevOps Engineer",
   "company": "ERO Group Engineering, Ventures and Projects LTD",
@@ -12616,5 +12604,35 @@
   "company": "Gotfriends",
   "reason": "5+ years",
   "at": "2026-12-16T17:17:15+00:00"
+ },
+ "adf350305cf99c0a": {
+  "title": "Business Analyst",
+  "company": "ppltx (השמה)",
+  "reason": "4+ years",
+  "at": "2026-12-16T18:17:18+00:00"
+ },
+ "025957b5a54deace": {
+  "title": "Mid-level Product Manager",
+  "company": "ppltx (השמה)",
+  "reason": "3+ years",
+  "at": "2026-12-16T18:17:18+00:00"
+ },
+ "57ac8ab1722cae2a": {
+  "title": "Project Management Officer PMO 592",
+  "company": "Utron",
+  "reason": "5+ years",
+  "at": "2026-12-16T18:17:18+00:00"
+ },
+ "842032d3df9a3d07": {
+  "title": "Program Manager",
+  "company": "Fetcherr",
+  "reason": "5+ years",
+  "at": "2026-12-16T18:17:18+00:00"
+ },
+ "7371a8d9ab7601dc": {
+  "title": "Product Manager",
+  "company": "Candex",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-16T18:17:18+00:00"
  }
 }
