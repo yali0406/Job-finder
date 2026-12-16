@@ -1,10 +1,4 @@
 {
- "f4b9fc593f066a45": {
-  "title": "DevOps Engineer",
-  "company": "Gotfriends",
-  "reason": "8+ years",
-  "at": "2026-11-16T07:17:15+00:00"
- },
  "a0f0b0797acc5829": {
   "title": "Business Intelligence System Analyst",
   "company": "Aqurate Data",
@@ -12730,5 +12724,23 @@
   "company": "Jobist",
   "reason": "5+ years",
   "at": "2026-12-16T06:17:22+00:00"
+ },
+ "1fe5a2b18caaf578": {
+  "title": "Technical Production Engineer (Junior)",
+  "company": "Trigo",
+  "reason": "3+ years",
+  "at": "2026-12-16T07:17:17+00:00"
+ },
+ "0ec1f028c5604ae2": {
+  "title": "Product Manager (Idira, Agent Identity Security)",
+  "company": "Palo Alto Networks (incl. CyberArk)",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-16T07:17:17+00:00"
+ },
+ "eda6a1734b1612c7": {
+  "title": "AI Platform Engineer",
+  "company": "Supabase",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-16T07:17:17+00:00"
  }
 }
