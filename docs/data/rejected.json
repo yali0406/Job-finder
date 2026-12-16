@@ -1,10 +1,4 @@
 {
- "ea9730481788559b": {
-  "title": "Technical Project Manager",
-  "company": "videoga.me",
-  "reason": "4+ years",
-  "at": "2026-11-16T06:17:16+00:00"
- },
  "f4b9fc593f066a45": {
   "title": "DevOps Engineer",
   "company": "Gotfriends",
@@ -12724,5 +12718,17 @@
   "company": "Cloudinary",
   "reason": "10+ years",
   "at": "2026-12-16T05:17:15+00:00"
+ },
+ "c9014a41079493f9": {
+  "title": "Site Reliability Engineer",
+  "company": "Supabase",
+  "reason": "7+ years",
+  "at": "2026-12-16T06:17:22+00:00"
+ },
+ "1ecc1ce0f08f7e36": {
+  "title": "SAP Delivery Manager לארגון גלובלי באזור המרכז",
+  "company": "Jobist",
+  "reason": "5+ years",
+  "at": "2026-12-16T06:17:22+00:00"
  }
 }
