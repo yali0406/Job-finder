@@ -1,16 +1,4 @@
 {
- "92642dfe72637222": {
-  "title": "24418 - Technical Product Manager",
-  "company": "QualityAI",
-  "reason": "5+ years",
-  "at": "2026-11-17T16:17:24+00:00"
- },
- "e6cfb68a6527d854": {
-  "title": "HRIS Project Manager",
-  "company": "Moveo Source",
-  "reason": "3+ years",
-  "at": "2026-11-17T16:17:24+00:00"
- },
  "c9ce1fbb1c01b1e6": {
   "title": "Platform Engineer - Compute",
   "company": "Supabase",
@@ -12682,5 +12670,23 @@
   "company": "Cisco",
   "reason": "3+ years",
   "at": "2026-12-17T16:17:19+00:00"
+ },
+ "6c593418bc35675d": {
+  "title": "DevOps Infrastructure Engineer",
+  "company": "Veriti",
+  "reason": "5+ years",
+  "at": "2026-12-17T17:17:16+00:00"
+ },
+ "f4a20a82e2872784": {
+  "title": "Automation Engineer - Manufacturing Operations",
+  "company": "Stratasys",
+  "reason": "3+ years",
+  "at": "2026-12-17T17:17:16+00:00"
+ },
+ "10bee0b3f447beef": {
+  "title": "Product Analytics Manager, Growth",
+  "company": "Hello Heart",
+  "reason": "7+ years",
+  "at": "2026-12-17T17:17:16+00:00"
  }
 }
