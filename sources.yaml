@@ -62,6 +62,7 @@ linkedin_queries:
   - Anyclip
   - {name: "Glassbox", ats: greenhouse, slug: "glassboxltd"}
   - Trax Retail
+  - Airis Labs
   - DevOps Engineer
   - Junior DevOps
   - Cloud Engineer
@@ -957,10 +958,17 @@ startups:
   - {name: "Wonderful", ats: ashby, slug: "wonderful"}
   - {name: "Guardz", ats: greenhouse, slug: "guardz"}
   - {name: "Sweet Security", ats: greenhouse, slug: "sweetsecurity"}
+  # added 2026-12-17 from a LinkedIn startup-jobs post
+  - {name: "Ora", ats: ashby, slug: "ora"}
+  - {name: "Aryon Security", ats: careers_page, slug: "https://www.aryon.security/careers"}
+  - Airis Labs   # no public job board found; auto-detected on the next scan
+  - {name: "Cycle", ats: careers_page, slug: "https://cycle-ai.com/"}   # no jobs page yet; Cycle Israel Ltd
 
 # Remote-first companies abroad: only their fully remote jobs are kept, and only when the location
 # allows working from Israel (worldwide / EMEA / Israel). Remote job boards are scanned too.
 remote_companies:
+  - {name: "Voltify", ats: breezy, slug: "voltify"}   # US (Cerritos, CA), jobs at careers.voltify.com
+  - Encore AI   # NYC, no public job board found; auto-detected on the next scan
   - {name: "Datadog", ats: greenhouse, slug: "datadog"}
   - {name: "Cloudflare", ats: greenhouse, slug: "cloudflare"}
   - {name: "Brex", ats: greenhouse, slug: "brex"}
