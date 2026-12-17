@@ -1,70 +1,4 @@
 {
- "4f31b676a46b78a5": {
-  "title": "Product Manager",
-  "company": "Comm-IT",
-  "reason": "3+ years",
-  "at": "2026-11-17T08:17:31+00:00"
- },
- "d1817e28272f9a15": {
-  "title": "Project Manager",
-  "company": "Maof - מעוף",
-  "reason": "3+ years",
-  "at": "2026-11-17T08:17:31+00:00"
- },
- "10d3a2cb5039a546": {
-  "title": "Product Manager",
-  "company": "WeSki",
-  "reason": "5+ years",
-  "at": "2026-11-17T08:17:31+00:00"
- },
- "b3b7daecef8fe726": {
-  "title": "Application Infrastructure Engineer",
-  "company": "comblack",
-  "reason": "3+ years",
-  "at": "2026-11-17T08:17:31+00:00"
- },
- "ba116bb44215c4bb": {
-  "title": "Product Manager",
-  "company": "Sedric",
-  "reason": "5+ years",
-  "at": "2026-11-17T08:17:31+00:00"
- },
- "d0a084186811589f": {
-  "title": "Procurement & Project Manager – Defense Sector- 4766",
-  "company": "Bynet Software Systems Ltd.",
-  "reason": "4+ years",
-  "at": "2026-11-17T08:17:31+00:00"
- },
- "fae5780ccd083a80": {
-  "title": "Product Manager – AI Transformation",
-  "company": "Similarweb",
-  "reason": "4+ years",
-  "at": "2026-11-17T09:17:18+00:00"
- },
- "0998dc2a4e981c5c": {
-  "title": "Software Platform, Infrastructure & DevOps Manager",
-  "company": "Insightec",
-  "reason": "5+ years",
-  "at": "2026-11-17T09:17:18+00:00"
- },
- "d1eaf4fc821aa1b2": {
-  "title": "Production Operations Manager",
-  "company": "AT&T Israel R&D Center",
-  "reason": "8+ years",
-  "at": "2026-11-17T09:17:18+00:00"
- },
- "e080a6aa96f500e9": {
-  "title": "HR & Operations Manager",
-  "company": "DSG.AI",
-  "reason": "4+ years",
-  "at": "2026-11-17T09:17:18+00:00"
- },
- "666c3734eaf79396": {
-  "title": "DevOps Engineer",
-  "company": "comblack",
-  "reason": "6+ years",
-  "at": "2026-11-17T09:17:18+00:00"
- },
  "9fc80f1e757cf75e": {
   "title": "Product Analyst",
   "company": "Claroty",
@@ -12664,5 +12598,35 @@
   "company": "monday.com",
   "reason": "duplicate of another listing",
   "at": "2026-12-17T08:17:17+00:00"
+ },
+ "383f8bdd64345f35": {
+  "title": "Product Manager, Platform",
+  "company": "Silverfort",
+  "reason": "7+ years",
+  "at": "2026-12-17T09:17:40+00:00"
+ },
+ "1031fbd5d59fecfd": {
+  "title": "DevOps Engineer",
+  "company": "Gotfriends",
+  "reason": "5+ years",
+  "at": "2026-12-17T09:17:40+00:00"
+ },
+ "008a90eba4d3ba46": {
+  "title": "Product Manager - Hospitality Division",
+  "company": "Priority Software",
+  "reason": "3+ years",
+  "at": "2026-12-17T09:17:40+00:00"
+ },
+ "3ac045287d010bad": {
+  "title": "Salesforce Product Manager",
+  "company": "Aman Group",
+  "reason": "4+ years",
+  "at": "2026-12-17T09:17:40+00:00"
+ },
+ "e10326d7008f99bf": {
+  "title": "Solutions Engineer",
+  "company": "Dynatrace",
+  "reason": "5+ years",
+  "at": "2026-12-17T09:17:40+00:00"
  }
 }
