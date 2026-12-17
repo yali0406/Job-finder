@@ -1,82 +1,4 @@
 {
- "9fc80f1e757cf75e": {
-  "title": "Product Analyst",
-  "company": "Claroty",
-  "reason": "4+ years",
-  "at": "2026-11-17T10:17:18+00:00"
- },
- "7f86d18278ee7221": {
-  "title": "Product Analyst",
-  "company": "Claroty",
-  "reason": "4+ years",
-  "at": "2026-11-17T10:17:18+00:00"
- },
- "e49438942b8c76ec": {
-  "title": "International Marketing & Business Development Manager",
-  "company": "Elbit Systems Israel",
-  "reason": "5+ years",
-  "at": "2026-11-17T10:17:18+00:00"
- },
- "bea057a7874c5636": {
-  "title": "Python Platform Engineer (AI InfoSec)",
-  "company": "Revolut",
-  "reason": "5+ years",
-  "at": "2026-11-17T10:17:18+00:00"
- },
- "6d0c73ef5433119b": {
-  "title": "*DevOps Engineer",
-  "company": "Buildots",
-  "reason": "5+ years",
-  "at": "2026-11-17T10:17:18+00:00"
- },
- "c4d07aac7835e64c": {
-  "title": "Social Media Manager",
-  "company": "Wonderful",
-  "reason": "startup role, weak fit (22)",
-  "at": "2026-11-17T11:17:14+00:00"
- },
- "327006bb169eedb9": {
-  "title": "Global Communications Manager",
-  "company": "Wonderful",
-  "reason": "startup role, weak fit (8)",
-  "at": "2026-11-17T11:17:14+00:00"
- },
- "f5c3b734c083925e": {
-  "title": "Multi-Layer C-UAS - Product Manager",
-  "company": "D-Fend Solutions",
-  "reason": "5+ years",
-  "at": "2026-11-17T11:17:14+00:00"
- },
- "f146c05606ba1fa6": {
-  "title": "OT Infrastructure Project Manager",
-  "company": "Logica-IT",
-  "reason": "3+ years",
-  "at": "2026-11-17T11:17:14+00:00"
- },
- "2f4b24bb9a239bf3": {
-  "title": "Site Reliability Engineer",
-  "company": "Port.io",
-  "reason": "5+ years",
-  "at": "2026-11-17T11:17:14+00:00"
- },
- "3063d4b0fbd343fa": {
-  "title": "Product Manager",
-  "company": "VOYE",
-  "reason": "3+ years",
-  "at": "2026-11-17T11:17:14+00:00"
- },
- "62e559937358b010": {
-  "title": "Freelance DevOps Engineer – Azure",
-  "company": "TLVTech",
-  "reason": "3+ years",
-  "at": "2026-11-17T11:17:14+00:00"
- },
- "10cab1333f354b6c": {
-  "title": "🚀 דרוש/ה מנהל/ת תפעול ואופרציה | רכש ולוגיסטיקה",
-  "company": "Pacaya HR Experts",
-  "reason": "5+ years",
-  "at": "2026-11-17T11:17:14+00:00"
- },
  "78f1b84e1bb0aab8": {
   "title": "Platform Engineer",
   "company": "Linx Security",
@@ -12670,5 +12592,41 @@
   "company": "Nova Ltd.",
   "reason": "duplicate of another listing",
   "at": "2026-12-17T10:17:17+00:00"
+ },
+ "b9a74619ffd0c0cc": {
+  "title": "Product Analytics Manager, Growth",
+  "company": "Hello Heart",
+  "reason": "7+ years",
+  "at": "2026-12-17T11:17:16+00:00"
+ },
+ "dababe78be268c0c": {
+  "title": "Integration Engineer",
+  "company": "KLA",
+  "reason": "4+ years",
+  "at": "2026-12-17T11:17:16+00:00"
+ },
+ "6ed0a020b6974f7c": {
+  "title": "DevOps Engineer",
+  "company": "Quantum Machines",
+  "reason": "5+ years",
+  "at": "2026-12-17T11:17:16+00:00"
+ },
+ "5eb8f2a4eac5f4c0": {
+  "title": "Operations & Housing Department Manager | מנהל/ת מחלקת תפעול ומגורים",
+  "company": "Unite -  פתרונות להעסקת עובדים זרים",
+  "reason": "3+ years",
+  "at": "2026-12-17T11:17:16+00:00"
+ },
+ "11f860cb020b2a18": {
+  "title": "Product Manager",
+  "company": "Upwind Security",
+  "reason": "5+ years",
+  "at": "2026-12-17T11:17:16+00:00"
+ },
+ "537973cfbecf7075": {
+  "title": "Marketing Analyst",
+  "company": "Play Perfect",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-17T11:17:16+00:00"
  }
 }
