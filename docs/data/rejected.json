@@ -1,28 +1,4 @@
 {
- "341f5daa478729ea": {
-  "title": "Treasury Analyst",
-  "company": "Check Point",
-  "reason": "3+ years",
-  "at": "2026-11-18T14:17:16+00:00"
- },
- "f8e4ff58091a69f1": {
-  "title": "Platform Engineer",
-  "company": "SAP Labs Israel",
-  "reason": "8+ years",
-  "at": "2026-11-18T14:17:16+00:00"
- },
- "d7bfedf8ac372f19": {
-  "title": "Appsec Product Manager",
-  "company": "Ox Security",
-  "reason": "3+ years",
-  "at": "2026-11-18T14:17:16+00:00"
- },
- "ceb7f6d8f67a885f": {
-  "title": "Product Manager",
-  "company": "TheLotter",
-  "reason": "3+ years",
-  "at": "2026-11-18T14:17:16+00:00"
- },
  "b1c815fa40aa8f7f": {
   "title": "GTM Operations Manager",
   "company": "Kaltura",
@@ -12550,5 +12526,11 @@
   "company": "KLA",
   "reason": "duplicate of another listing",
   "at": "2026-12-18T13:17:21+00:00"
+ },
+ "356131b414c20828": {
+  "title": "Sales Ops Manager ",
+  "company": "Databento",
+  "reason": "3+ years",
+  "at": "2026-12-18T14:17:16+00:00"
  }
 }
