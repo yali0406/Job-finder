@@ -63,6 +63,8 @@ linkedin_queries:
   - {name: "Glassbox", ats: greenhouse, slug: "glassboxltd"}
   - Trax Retail
   - Airis Labs
+  - Hush Security
+  - Euno
   - DevOps Engineer
   - Junior DevOps
   - Cloud Engineer
@@ -963,6 +965,9 @@ startups:
   - {name: "Aryon Security", ats: careers_page, slug: "https://www.aryon.security/careers"}
   - Airis Labs   # no public job board found; auto-detected on the next scan
   - {name: "Cycle", ats: careers_page, slug: "https://cycle-ai.com/"}   # no jobs page yet; Cycle Israel Ltd
+  # portfolio companies of Battery Ventures and N47 (both in Sarona) not already scanned
+  - {name: "Tenzai", ats: careers_page, slug: "https://www.tenzai.com/careers"}   # Battery
+  - {name: "Radiant Security", ats: greenhouse, slug: "radiantsecurity"}   # N47
 
 # Remote-first companies abroad: only their fully remote jobs are kept, and only when the location
 # allows working from Israel (worldwide / EMEA / Israel). Remote job boards are scanned too.
