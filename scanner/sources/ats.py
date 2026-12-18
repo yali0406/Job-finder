@@ -313,13 +313,13 @@ def _careers_page(slug, company):
     if not r or r.status_code != 200:
         return None
     jobs, seen = [], set()
-    for m in re.finditer(r'<a\b[^>]*href="([^"#]+)"[^>]*>([\s\S]{2,300}?)</a>', r.text, re.I):
+    for m in re.finditer(r'<a\b[^>]*href="([^"#]+)"[^>]*>([\s\S]{0,300}?)</a>', r.text, re.I):
         href, inner = m.groups()
         text = re.sub(r"\s+", " ", strip_html(inner)).strip()
         parts = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"<[^>]+>", inner)]
         title = _unescape(next((p for p in parts if _JOB_TITLE.search(p)), text))[:120]
-        if _GENERIC_LINK.match(text) and _ROLE_PAGE.search(href) and len(jobs) < 40:
-            # cards whose link just says "View role": the title is on the job's own page
+        if (not text or _GENERIC_LINK.match(text)) and _ROLE_PAGE.search(href) and len(jobs) < 40:
+            # cards whose link just says "View role" (or is an empty overlay link): the title is on the job's own page
             title = _page_title(requests.compat.urljoin(r.url, _unescape(href))) or title
         if not (4 < len(title) < 100) or len(title.split()) < 2:
             continue
