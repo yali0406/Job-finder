@@ -1,22 +1,4 @@
 {
- "253972368721b96f": {
-  "title": "Datacenter Site Operations Manager",
-  "company": "Microsoft",
-  "reason": "6+ years",
-  "at": "2026-11-18T16:17:20+00:00"
- },
- "23c0007e6e747a9b": {
-  "title": "Data Analyst (Armis/Veza)",
-  "company": "ServiceNow",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-18T16:17:20+00:00"
- },
- "d423d77e8c77a5f7": {
-  "title": "CTO Data Analyst",
-  "company": "Wiz",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-18T16:17:20+00:00"
- },
  "ebc6048bc038ba20": {
   "title": "Sustaining Operations Engineer",
   "company": "Canonical",
@@ -12526,5 +12508,17 @@
   "company": "Databento",
   "reason": "3+ years",
   "at": "2026-12-18T14:17:16+00:00"
+ },
+ "9806bf856dbfef6c": {
+  "title": "Marketing Operations Manager",
+  "company": "Perimeter 81",
+  "reason": "3+ years",
+  "at": "2026-12-18T16:17:20+00:00"
+ },
+ "0a5d4ba33ed97866": {
+  "title": "Treasury Analyst",
+  "company": "Veriti",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-18T16:17:20+00:00"
  }
 }
