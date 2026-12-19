@@ -1,10 +1,4 @@
 {
- "0a26c1fdc2c3884b": {
-  "title": "SW Engineering Program Manager",
-  "company": "Apple",
-  "reason": "8+ years",
-  "at": "2026-11-19T10:17:15+00:00"
- },
  "132ae86ef4b2a32d": {
   "title": "Product Manager",
   "company": "Spines",
@@ -12394,5 +12388,11 @@
   "company": "Surgimate",
   "reason": "5+ years",
   "at": "2026-12-19T04:17:42+00:00"
+ },
+ "1e107a0164f1f817": {
+  "title": "Technical Program Manager",
+  "company": "Mobileye",
+  "reason": "3+ years",
+  "at": "2026-12-19T10:17:21+00:00"
  }
 }
