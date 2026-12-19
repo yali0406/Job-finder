@@ -1,16 +1,4 @@
 {
- "019789f165157756": {
-  "title": "Engineering Manager - MLOps & Analytics",
-  "company": "Canonical",
-  "reason": "5+ years",
-  "at": "2026-11-18T21:17:30+00:00"
- },
- "87a91c4ff06e60ee": {
-  "title": "Business Development & Account Manager - A2P SMS Wholesale",
-  "company": "Beem",
-  "reason": "5+ years",
-  "at": "2026-11-18T21:17:30+00:00"
- },
  "8d0307cfe3f6feeb": {
   "title": "Analyst, Workforce (R14368)",
   "company": "Oportun",
@@ -12442,5 +12430,17 @@
   "company": "Woloyem",
   "reason": "3+ years",
   "at": "2026-12-18T21:17:23+00:00"
+ },
+ "9044d81ba62a7cf2": {
+  "title": "Solutions Engineer",
+  "company": "PlanetScale",
+  "reason": "5+ years",
+  "at": "2026-12-19T04:17:42+00:00"
+ },
+ "52563c04c2d967bd": {
+  "title": "Software Engineer - Platform and Operations",
+  "company": "Surgimate",
+  "reason": "5+ years",
+  "at": "2026-12-19T04:17:42+00:00"
  }
 }
