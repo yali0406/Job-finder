@@ -1,16 +1,4 @@
 {
- "b66b9442a6997d2f": {
-  "title": "DevOps Engineer ",
-  "company": "Cato Networks",
-  "reason": "5+ years",
-  "at": "2026-11-19T15:17:15+00:00"
- },
- "b274ee73c9e20642": {
-  "title": "Manager, Payments & Reconciliation",
-  "company": "Maven Clinic",
-  "reason": "6+ years",
-  "at": "2026-11-19T15:17:15+00:00"
- },
  "d542df32a8e1e29a": {
   "title": "Finance Operations Specialist",
   "company": "WeSki",
@@ -12226,5 +12214,23 @@
   "company": "Mobileye",
   "reason": "3+ years",
   "at": "2026-12-19T10:17:21+00:00"
+ },
+ "b5da80f5a640b3fd": {
+  "title": "i3 Insider Risk Analyst, EMEA",
+  "company": "DTEX Systems",
+  "reason": "3+ years",
+  "at": "2026-12-19T15:17:35+00:00"
+ },
+ "0833f3130552e4b2": {
+  "title": "Storage Platform Engineer",
+  "company": "Supabase",
+  "reason": "7+ years",
+  "at": "2026-12-19T15:17:35+00:00"
+ },
+ "1f2bcfa7e72c3cc6": {
+  "title": "Systems Analyst",
+  "company": "comblack",
+  "reason": "5+ years",
+  "at": "2026-12-19T15:17:35+00:00"
  }
 }
