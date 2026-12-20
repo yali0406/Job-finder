@@ -1,12 +1,12 @@
 {
- "run": "2026-12-20T19:17:20+00:00",
+ "run": "2026-12-20T20:17:16+00:00",
  "collected_by_source": {
   "smartrecruiters": 129,
-  "greenhouse": 1199,
+  "greenhouse": 1198,
   "workday": 14,
   "careers_page": 94,
-  "lever": 272,
-  "comeet": 1788,
+  "lever": 270,
+  "comeet": 1786,
   "workable": 211,
   "ashby": 515,
   "ppltx": 23,
@@ -29,13 +29,13 @@
   "remote:himalayas": 8,
   "remote:jobicy": 53,
   "remote:weworkremotely": 72,
-  "linkedin": 490
+  "linkedin": 489
  },
  "relevant_by_source": {
   "smartrecruiters": 24,
   "greenhouse": 111,
-  "lever": 32,
-  "comeet": 293,
+  "lever": 31,
+  "comeet": 292,
   "workable": 17,
   "careers_page": 18,
   "ashby": 76,
@@ -57,13 +57,14 @@
   "remote:himalayas": 1,
   "remote:jobicy": 7,
   "remote:weworkremotely": 4,
-  "linkedin": 64
+  "linkedin": 63
  },
  "log": [
   "WARNING CyberArk: workday/paloaltonetworks|wd5|panwexternalcareers stopped responding",
   "WARNING Nvidia Israel: workday/nvidia|wd5|NVIDIAExternalCareerSite stopped responding",
   "WARNING Intel Israel: workday/intel|wd1|External stopped responding",
   "WARNING Palo Alto Networks (incl. CyberArk): workday/paloaltonetworks|wd5|panwexternalcareers stopped responding",
+  "WARNING Red Hat Israel: workday/redhat|wd5|jobs stopped responding",
   "WARNING Imperva (Thales Israel): workday/thales|wd3|Careers stopped responding",
   "WARNING eToro: comeet/etoro/41.009 stopped responding",
   "WARNING Tabnine: comeet/tabnine/39.006 stopped responding",
@@ -77,7 +78,6 @@
   "WARNING Dynamic Yield: workday/mastercard|wd1|CorporateCareers stopped responding",
   "WARNING Cadence Israel: workday/cadence|wd1|External_Careers stopped responding",
   "WARNING Citi Israel: workday/citi|wd5|2 stopped responding",
-  "WARNING eBay Israel: workday/ebay|wd5|apply stopped responding",
   "WARNING SciPlay: workday/lnw|wd5|SciPlayExternalCareersSite stopped responding",
   "WARNING SAM Seamless Network: comeet/securingsam/D4.000 stopped responding",
   "WARNING Daylight: greenhouse/daylight stopped responding",
@@ -161,18 +161,13 @@
   "WARNING Automattic: greenhouse/automatticcareers stopped responding",
   "WARNING Abnormal Security: greenhouse/abnormalsecurity stopped responding",
   "WARNING Funded.club: greenhouse/fundedclub stopped responding",
-  "WARNING Cengage Group: workday/cengage|wd5|CengageEMEACareers stopped responding",
-  "WARNING Cengage Group (US): workday/cengage|wd5|CengageNorthAmericaCareers stopped responding",
   "WARNING McGraw Hill: jibe/https://careers.mheducation.com stopped responding",
   "WARNING DocuSign: jibe/https://careers.docusign.com stopped responding",
-  "INFO Remote: 4823 collected, 577 open to Israel",
-  "WARNING LinkedIn search 'SQLink' blocked or failed (none)",
-  "INFO LinkedIn: 403 jobs",
-  "INFO LinkedIn remote: 87 jobs",
-  "INFO LinkedIn posts: 0 posts from 5 searches",
-  "INFO LinkedIn posts: 0 roles",
-  "INFO Collected 7383 jobs in Israel",
-  "INFO 891 pass the title filter",
+  "INFO Remote: 4825 collected, 577 open to Israel",
+  "INFO LinkedIn: 401 jobs",
+  "INFO LinkedIn remote: 88 jobs",
+  "INFO Collected 7377 jobs in Israel",
+  "INFO 888 pass the title filter",
   "INFO New: 0, total kept: 502"
  ]
 }
