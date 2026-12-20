@@ -119,6 +119,7 @@ class Scorer:
     def __init__(self, profile_text: str, model: str | None = None):
         self.model = model or os.environ.get("CLAUDE_MODEL", "claude-opus-5-5")
         self.client = None
+        self.auth_failed = False  # the API key was rejected (expired, revoked, out of credit)
         if os.environ.get("ANTHROPIC_API_KEY"):
             import anthropic
             self.client = anthropic.Anthropic()
@@ -126,9 +127,13 @@ class Scorer:
             log.warning("ANTHROPIC_API_KEY not set: using keyword scoring only")
         self.system = SYSTEM.format(profile=profile_text)
 
-    def score(self, job: Job):
+    KEYWORD_MARK = "(דירוג לפי מילות מפתח)"
+
+    def score(self, job: Job) -> bool:
+        """Scores the job; True when Claude scored it, False when it fell back to keywords."""
         if not self.client:
-            return self._keyword_score(job)
+            self._keyword_score(job)
+            return False
         import anthropic
         try:
             resp = self.client.messages.parse(
@@ -146,20 +151,27 @@ class Scorer:
             )
         except anthropic.RateLimitError:
             log.warning("Rate limited while scoring; falling back to keywords for %s", job.title)
-            return self._keyword_score(job)
+            self._keyword_score(job)
+            return False
         except anthropic.APIStatusError as e:
             log.warning("Claude API error %s for %s", e.status_code, job.title)
-            return self._keyword_score(job)
+            if e.status_code in (401, 403) or (e.status_code == 400 and "credit" in str(e).lower()):
+                self.auth_failed = True
+            self._keyword_score(job)
+            return False
         except anthropic.APIConnectionError:
-            return self._keyword_score(job)
+            self._keyword_score(job)
+            return False
         if resp.stop_reason == "refusal" or not resp.parsed_output:
-            return self._keyword_score(job)
+            self._keyword_score(job)
+            return False
         v = resp.parsed_output
         job.extra["years_required"] = max(v.years_required, required_years(job.description))
         job.score = max(0, min(100, v.score))
         if v.level_fit == "too_senior":
             job.score = min(job.score, 40)
         job.reason = v.reason_he
+        return True
 
     SKILLS = ["linux", "docker", "kubernetes", "k8s", "aws", "eks", "terraform", "ci/cd", "github actions",
               "python", "sql", "jenkins", "monitoring", "grafana", "prometheus", "sap", "agile", "jira",
@@ -182,4 +194,4 @@ class Scorer:
         if need >= 2:
             parts.append(f"דורשת {need}+ שנות ניסיון")
         job.reason = ". ".join(parts) if parts else "התאמה לפי שם התפקיד בלבד"
-        job.reason += " (דירוג לפי מילות מפתח)"
+        job.reason += " " + self.KEYWORD_MARK

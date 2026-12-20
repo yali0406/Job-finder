@@ -10,9 +10,9 @@ from pathlib import Path
 
 import yaml
 
-from .common import log
+from .common import Job, log
 from .match import MAX_YEARS, Scorer, prefilter, required_years, STARTUP_OPEN_CATEGORY, STARTUP_OPEN_MIN_SCORE
-from .notify import send_digest
+from .notify import MIN_SCORE, send_alert, send_digest
 from .sources import ats, getro, linkedin, linkedin_posts, remote, workable_search
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,6 +27,7 @@ MAX_SCORE_PER_RUN = 300  # safety cap on Claude calls per run
 SCORE_UNTIL_MINUTES = 32  # stop scoring this long after the run started (the rest waits for the next run),
 STARTED = time.monotonic()  # so results are always saved before the workflow's time limit
 RECHECK_PER_RUN = 200    # stored jobs re-read for a years requirement per run
+ALERTS_FILE = DATA / "alerts.json"  # when each warning email was last sent, so it goes out at most once a day
 
 
 def load_json(path, default):
@@ -84,7 +85,7 @@ def _added_companies(cache):
     return out
 
 
-def collect(cfg, with_linkedin: bool):
+def collect(cfg, with_linkedin: bool, catchup_days: int = 0):
     jobs = []
     cache = load_json(CACHE_FILE, {})
 
@@ -117,8 +118,13 @@ def collect(cfg, with_linkedin: bool):
     if with_linkedin:
         # LinkedIn searches cover the last 24 hours, so each run reads half the queries (alternating by hour):
         # every query still runs every two hours, and a run stays well inside the workflow's time limit.
-        half = datetime.now(timezone.utc).hour % 2
-        jobs += _safe("LinkedIn", linkedin.fetch_queries, (cfg.get("linkedin_queries", []) or [])[half::2])
+        # A catch-up run (after an outage) reads every query over the last N days, and more pages of each.
+        queries = cfg.get("linkedin_queries", []) or []
+        if catchup_days:
+            jobs += _safe("LinkedIn", linkedin.fetch_queries, queries, catchup_days * 24, 4)
+        else:
+            half = datetime.now(timezone.utc).hour % 2
+            jobs += _safe("LinkedIn", linkedin.fetch_queries, queries[half::2])
         jobs += _safe("LinkedIn remote", linkedin.fetch_remote_queries, cfg.get("linkedin_remote_queries", []))
         # Hiring posts from the LinkedIn feed, found through a search engine (no LinkedIn account is used).
         jobs += _safe("LinkedIn posts", linkedin_posts.fetch, cfg.get("linkedin_posts"))
@@ -127,6 +133,31 @@ def collect(cfg, with_linkedin: bool):
     (CACHE_FILE.parent / "discovered.json").write_text(
         json.dumps({k: list(v) for k, v in sorted(getro.DISCOVERED.items())}, indent=1, ensure_ascii=False))
     return jobs
+
+
+def _job_from_dict(d) -> Job:
+    """A stored job as a Job again, to fetch its description and score it anew."""
+    j = Job(title=d.get("title", ""), company=d.get("company", ""), url=d.get("url", ""),
+            location=d.get("location", ""), source=d.get("source", ""), posted=d.get("posted", ""),
+            id=d["id"], category=d.get("category", ""))
+    if d.get("broad"):
+        j.extra["broad"] = d["broad"]
+    if d.get("remote"):
+        j.extra["remote"] = True
+    if j.source == "linkedin":
+        m = re.search(r"-(\d+)$", j.url) or re.search(r"(\d{8,})", j.url)
+        j.extra["li_id"] = m.group(1) if m else None
+    return j
+
+
+def _alert_once(key, subject, body, now):
+    """A warning email, at most once a day per kind."""
+    sent = load_json(ALERTS_FILE, {})
+    if sent.get(key, "") >= (now - timedelta(hours=24)).isoformat():
+        return
+    if send_alert(subject, body):
+        sent[key] = now.isoformat(timespec="seconds")
+        ALERTS_FILE.write_text(json.dumps(sent, indent=1))
 
 
 def _still_relevant(d):
@@ -202,7 +233,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--linkedin", choices=["auto", "yes", "no"], default="auto",
                     help="auto = only on runs where the Israel-time hour is divisible by 3")
+    ap.add_argument("--catchup-days", type=int, default=0,
+                    help="read LinkedIn back this many days (after an outage), with a longer scoring window")
     args = ap.parse_args()
+    global SCORE_UNTIL_MINUTES, MAX_SCORE_PER_RUN
+    if args.catchup_days:
+        SCORE_UNTIL_MINUTES, MAX_SCORE_PER_RUN = 95, 900
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     log.addHandler(DIAG)
 
@@ -221,7 +257,7 @@ def main():
         if not old or (j.get("first_seen", ""), j.get("last_seen", "")) > (old.get("first_seen", ""), old.get("last_seen", "")):
             existing[j["id"]] = j
 
-    found = collect(cfg, with_li)
+    found = collect(cfg, with_li, args.catchup_days)
     _remember_companies(found, now.date().isoformat())
     log.info("Collected %d jobs in Israel", len(found))
 
@@ -293,6 +329,42 @@ def main():
         new_count += 1
         new_jobs.append(d)
 
+    # Jobs scored by keywords only (Claude unavailable, e.g. a rejected API key) are scored again by Claude
+    # once it answers; one that now reaches the email threshold is emailed as news.
+    upgraded = []
+    pending = sorted((d for d in existing.values() if Scorer.KEYWORD_MARK in (d.get("reason") or "")),
+                     key=lambda d: d.get("first_seen", ""), reverse=True)
+    for d in pending:
+        if (not scorer.client or scorer.auth_failed or scored >= MAX_SCORE_PER_RUN
+                or time.monotonic() - STARTED > SCORE_UNTIL_MINUTES * 60):
+            break
+        j = _job_from_dict(d)
+        if j.source == "linkedin":
+            linkedin.fetch_description(j)
+        else:
+            ats.fetch_description(j)
+        before = d.get("score") or 0
+        ok = scorer.score(j)
+        scored += 1
+        if not ok:
+            continue
+        if j.extra.get("years_required", 0) >= MAX_YEARS or (
+                d.get("category") == STARTUP_OPEN_CATEGORY and (j.score or 0) < STARTUP_OPEN_MIN_SCORE):
+            rejected[d["id"]] = {"title": d.get("title"), "company": d.get("company"),
+                                 "reason": f"rescored: {j.extra.get('years_required', 0)}+ years / score {j.score}", "at": now_s}
+            del existing[d["id"]]
+            continue
+        d["score"], d["reason"] = j.score, j.reason
+        if (j.score or 0) >= MIN_SCORE > before:
+            upgraded.append(d)
+    if pending:
+        log.info("Rescored keyword-only jobs: %d waiting, %d now reach %d+", len(pending), len(upgraded), MIN_SCORE)
+    if scorer.auth_failed:
+        _alert_once("api_key", "⚠️ Job Finder: מפתח ה-Claude API נדחה",
+                    "הסורק לא מצליח לדרג משרות עם Claude (שגיאת הרשאה 401/403), אז הן מדורגות לפי מילות מפתח בלבד "
+                    "ורוב ההתראות לא נשלחות. צריך להחליף את הסוד ANTHROPIC_API_KEY ב-GitHub. "
+                    "אחרי ההחלפה המשרות האלה ידורגו מחדש אוטומטית.", now)
+
     # Jobs from sources we didn't scan this run (e.g. LinkedIn off-hours) keep their last_seen.
     cutoff = (now - timedelta(days=KEEP_DAYS)).isoformat()
     # A stored job whose company's source answered this run but no longer passing the filter (closed, or
@@ -341,6 +413,8 @@ def main():
     # A new copy that merged with a job already listed (e.g. LinkedIn yesterday, a VC board today) keeps the
     # older first_seen in _dedupe, so it isn't news and isn't emailed again.
     fresh = [j for j in new_jobs if j in jobs and j.get("first_seen") == now_s]
+    kept_ids = {j["id"] for j in jobs}
+    fresh += [d for d in upgraded if d["id"] in kept_ids and d not in fresh]
     if os.environ.get("EMAIL_AFTER_DEPLOY"):
         # the workflow sends it once the site is up, so the email never links to jobs the site doesn't show yet
         Path(os.environ["EMAIL_AFTER_DEPLOY"]).write_text(json.dumps(fresh, ensure_ascii=False))
@@ -348,7 +422,7 @@ def main():
         send_digest(fresh, os.environ.get("SITE_URL", ""))
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-            f.write(f"new_jobs={new_count}\n")
+            f.write(f"new_jobs={new_count + len(upgraded)}\n")
 
 
 if __name__ == "__main__":

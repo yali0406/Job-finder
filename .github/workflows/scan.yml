@@ -10,6 +10,10 @@ on:
         default: auto
         type: choice
         options: [auto, "yes", "no"]
+      catchup_days:
+        description: "Catch-up: read LinkedIn back this many days (0 = normal run)"
+        default: "0"
+        type: string
 
 permissions:
   contents: write
@@ -22,7 +26,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 130  # a normal run takes ~35 min; a catch-up run can take two hours
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,7 +46,7 @@ jobs:
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
           SITE_URL: https://job-finder-d29.pages.dev
           EMAIL_AFTER_DEPLOY: ${{ runner.temp }}/email_pending.json
-        run: python -m scanner.main --linkedin "${{ inputs.linkedin || 'auto' }}"
+        run: python -m scanner.main --linkedin "${{ inputs.linkedin || 'auto' }}" --catchup-days "${{ inputs.catchup_days || '0' }}"
       # GitHub's own schedule for grow.yml is delayed by hours, so the first scan of the day starts it.
       - name: Start today's company-list growth run
         continue-on-error: true

@@ -49,6 +49,25 @@ def send_digest(jobs: list[dict], site_url: str = ""):
         log.warning("Email failed: %s", ex)
 
 
+def send_alert(subject: str, body: str) -> bool:
+    """A plain warning email (e.g. the Claude API key stopped working). True when it was sent."""
+    user, password = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
+    if not (user and password):
+        log.warning("Alert not emailed (no Gmail secrets): %s", subject)
+        return False
+    msg = EmailMessage()
+    msg["Subject"], msg["From"], msg["To"] = subject, f"Job Finder <{user}>", os.environ.get("NOTIFY_EMAIL") or user
+    msg.set_content(body)
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as s:
+            s.login(user, password)
+            s.send_message(msg)
+        return True
+    except (smtplib.SMTPException, OSError) as ex:
+        log.warning("Alert email failed: %s", ex)
+        return False
+
+
 if __name__ == "__main__":
     import json
     import logging
