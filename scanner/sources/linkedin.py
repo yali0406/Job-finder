@@ -66,10 +66,10 @@ def fetch_description(job: Job):
         job.description = strip_html(str(body))[:6000]
 
 
-def fetch_queries(queries):
+def fetch_queries(queries, hours=24, pages=2):
     out, seen = [], set()
     for q in queries:
-        for j in search(q):
+        for j in search(q, hours=hours, pages=pages):
             if j.id not in seen:
                 seen.add(j.id)
                 out.append(j)
