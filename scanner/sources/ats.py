@@ -279,6 +279,27 @@ def _recruitee(slug, company):
             for x in rows]
 
 
+def _json_api(slug, company):
+    """Careers pages that load their jobs from a plain JSON list (e.g. Xpend Marketing's /api/jobs).
+    slug is '<api url>|<job page url with {id}>'; each item has id, title, location, description."""
+    api, _, page = slug.partition("|")
+    r = get(api)
+    if not r or r.status_code != 200:
+        return None
+    try:
+        rows = r.json()
+    except ValueError:
+        return None
+    if isinstance(rows, dict):
+        rows = rows.get("jobs") or []
+    return [Job(title=x.get("title", ""), company=company,
+                url=page.format(id=x.get("id")) if page else api,
+                location=x.get("location") or "Israel",
+                description=strip_html(" ".join(str(x.get(k) or "") for k in ("description", "requirements", "experience"))),
+                posted=x.get("updated_at") or x.get("created_at") or "", source="careers_page")
+            for x in rows if isinstance(x, dict)]
+
+
 # Links that lead to a single job posting, on a company's own careers page.
 _JOB_HREF = re.compile(r"job|career|position|opening|vacanc|apply|/role|/co/|comeet|greenhouse|lever\.co|ashbyhq|"
                        r"workable|bamboohr|breezy|recruitee|teamtailor|hibob|jobvite|icims|personio|pinpoint|"
@@ -313,13 +334,13 @@ def _careers_page(slug, company):
     if not r or r.status_code != 200:
         return None
     jobs, seen = [], set()
-    for m in re.finditer(r'<a\b[^>]*href="([^"#]+)"[^>]*>([\s\S]{2,300}?)</a>', r.text, re.I):
+    for m in re.finditer(r'<a\b[^>]*href="([^"#]+)"[^>]*>([\s\S]{0,300}?)</a>', r.text, re.I):
         href, inner = m.groups()
         text = re.sub(r"\s+", " ", strip_html(inner)).strip()
         parts = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"<[^>]+>", inner)]
         title = _unescape(next((p for p in parts if _JOB_TITLE.search(p)), text))[:120]
-        if _GENERIC_LINK.match(text) and _ROLE_PAGE.search(href) and len(jobs) < 40:
-            # cards whose link just says "View role": the title is on the job's own page
+        if (not text or _GENERIC_LINK.match(text)) and _ROLE_PAGE.search(href) and len(jobs) < 40:
+            # cards whose link just says "View role" (or is an empty overlay link): the title is on the job's own page
             title = _page_title(requests.compat.urljoin(r.url, _unescape(href))) or title
         if not (4 < len(title) < 100) or len(title.split()) < 2:
             continue
@@ -448,6 +469,7 @@ FETCHERS = {
     "breezy": _breezy,
     "recruitee": _recruitee,
     "careers_page": _careers_page,
+    "json_api": _json_api,
     "comeet_api": _comeet_api,
     "linkedin_links": _linkedin_links,
     "jibe": _jibe,
