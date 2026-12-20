@@ -45,6 +45,8 @@ linkedin_queries:
   - Operations Manager
   - Payment Operations
   - 365Scores
+  - Bigabid
+  - BrandShield
   - {name: "Geckos Games", ats: linkedin_links, slug: "https://www.geckos-games.com/"}
   - FTX Games
   - We Create Stuff
@@ -409,8 +411,9 @@ companies:
   - Gett
   - Tipranks
   - Vcita
-  - {name: "Bigabid", ats: careers_page, slug: "https://bigabid.com/careers"}
-  - {name: "BrandShield", ats: linkedin_links, slug: "https://www.brandshield.com/careers/"}
+  # Bigabid and BrandShield block the scanner's servers (Cloudflare / CloudFront), so they are searched on LinkedIn by name
+  - Bigabid
+  - BrandShield
   - Hour One
   - D-ID
   - {name: "Viz.ai", ats: ashby, slug: "Viz.ai"}
