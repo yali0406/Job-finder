@@ -1,10 +1,4 @@
 {
- "0fb9fa3586c9cad3": {
-  "title": "Technical Operations Manager",
-  "company": "Moon Active",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-21T11:17:18+00:00"
- },
  "6e158da65167d2bc": {
   "title": "Product Manager",
   "company": "StageOne Ventures",
@@ -12706,5 +12700,29 @@
   "company": "Youropa Realestate",
   "reason": "5+ years",
   "at": "2026-12-21T10:17:19+00:00"
+ },
+ "67bcc261f9c97226": {
+  "title": "MLOps & AI",
+  "company": "Rise Codes",
+  "reason": "startup role, weak fit (18)",
+  "at": "2026-12-21T11:17:21+00:00"
+ },
+ "60bf862ce4406859": {
+  "title": "CRM System Analyst & Project Manager 22354",
+  "company": "Logica-IT",
+  "reason": "3+ years",
+  "at": "2026-12-21T11:17:21+00:00"
+ },
+ "da5575bf5e239a2c": {
+  "title": "DevOps Engineer",
+  "company": "MatchPointIT",
+  "reason": "3+ years",
+  "at": "2026-12-21T11:17:21+00:00"
+ },
+ "d6e570b9fc4e748f": {
+  "title": "DevOps Engineer",
+  "company": "Helfy",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-21T11:17:21+00:00"
  }
 }
