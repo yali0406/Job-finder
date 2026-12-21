@@ -263,7 +263,7 @@
     "Concept Artist- Remote- Brazil / Europe",
     "Styleguides Artist – Licensing & Consumer Products | Remote - EU/ Brazil/ Thailand"
    ],
-   "sector": "hightech"
+   "sector": "gaming"
   },
   {
    "name": "VYBS",
@@ -339,7 +339,7 @@
    "sector": "hightech"
   },
   {
-   "name": "Smithsgroup2",
+   "name": "Smiths Group",
    "ats": "smartrecruiters",
    "slug": "SmithsGroup2",
    "israel_jobs": 2,
@@ -375,17 +375,6 @@
    "sector": "hightech"
   },
   {
-   "name": "Manyone",
-   "ats": "breezy",
-   "slug": "manyone",
-   "israel_jobs": 1,
-   "remote_jobs": 1,
-   "titles": [
-    "Senior Experience Designer"
-   ],
-   "sector": "hightech"
-  },
-  {
    "name": "accessiBe",
    "ats": "greenhouse",
    "slug": "accessibe",
@@ -415,17 +404,6 @@
    "remote_jobs": 0,
    "titles": [
     "Solutions Engineer - Israel"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "EWOR",
-   "ats": "lever",
-   "slug": "ewor",
-   "israel_jobs": 1,
-   "remote_jobs": 0,
-   "titles": [
-    "DeepTech Co-Founder / Head of Sales (100 % remote) (m/f/d)"
    ],
    "sector": "hightech"
   },
@@ -470,129 +448,6 @@
    "remote_jobs": 0,
    "titles": [
     "Deployment Strategist"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "Boosta",
-   "ats": "greenhouse",
-   "slug": "boosta",
-   "israel_jobs": 0,
-   "remote_jobs": 12,
-   "titles": [
-    "Boost Your Career at Boosta",
-    "Human Resources Director | Head Office",
-    "Middle Creative Designer | Traffic7",
-    "Middle Creative Marketing Manager | Brainer",
-    "Middle Project Manager | Traffic7",
-    "Middle UI/UX Designer (iOS/Android) | Traffic7",
-    "Senior Creative Marketing Manager | Brainer",
-    "Senior SEO Specialist (Trustpilot iGaming) | Yeep"
-   ],
-   "sector": "gaming"
-  },
-  {
-   "name": "Kayzen",
-   "ats": "greenhouse",
-   "slug": "kayzen",
-   "israel_jobs": 0,
-   "remote_jobs": 4,
-   "titles": [
-    "Business Development Lead - Media Buyers (m/f/d)",
-    "Customer Success Manager- Apps (m/f/d)",
-    "Demand Generation Manager (m/f/d)",
-    "(Senior) Product Marketing Manager (m/f/d)"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "Talkiatry",
-   "ats": "ashby",
-   "slug": "talkiatry",
-   "israel_jobs": 0,
-   "remote_jobs": 3,
-   "titles": [
-    "Remote Psychiatrist (MD/DO) - National",
-    "Remote Psychiatric Nurse Practitioner (PMHNP) - Nationwide",
-    "Manager, Provider Partnerships - Future Considerations & Upcoming Opportunities "
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "Osmosis",
-   "ats": "greenhouse",
-   "slug": "osmosis",
-   "israel_jobs": 0,
-   "remote_jobs": 2,
-   "titles": [
-    "General Application",
-    "Osmosis Nursing Content Creator "
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "AST SpaceMobile",
-   "ats": "greenhouse",
-   "slug": "astspacemobile",
-   "israel_jobs": 0,
-   "remote_jobs": 1,
-   "titles": [
-    "Partner Technical Lead - Africa"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "Brainlabs",
-   "ats": "greenhouse",
-   "slug": "brainlabs",
-   "israel_jobs": 0,
-   "remote_jobs": 1,
-   "titles": [
-    "Speculative Application "
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "Druva",
-   "ats": "greenhouse",
-   "slug": "druva",
-   "israel_jobs": 0,
-   "remote_jobs": 1,
-   "titles": [
-    "Join Druva's Talent Community"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "Emilabs",
-   "ats": "lever",
-   "slug": "emilabs",
-   "israel_jobs": 0,
-   "remote_jobs": 1,
-   "titles": [
-    "General Applications"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "ShareGate",
-   "ats": "greenhouse",
-   "slug": "sharegate",
-   "israel_jobs": 0,
-   "remote_jobs": 1,
-   "titles": [
-    "Gestionnaire de comptes, canal EMEA - ShareGate"
-   ],
-   "sector": "hightech"
-  },
-  {
-   "name": "Xbowcareers",
-   "ats": "ashby",
-   "slug": "xbowcareers",
-   "israel_jobs": 0,
-   "remote_jobs": 1,
-   "titles": [
-    "Content Marketing Lead"
    ],
    "sector": "hightech"
   }

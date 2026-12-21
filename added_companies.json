@@ -2275,7 +2275,7 @@
   "name": "Pazu",
   "ats": "comeet",
   "slug": "pazu/67.001",
-  "sector": "hightech",
+  "sector": "gaming",
   "remote_only": false,
   "added": "2026-12-21"
  },
@@ -2328,7 +2328,7 @@
   "added": "2026-12-21"
  },
  {
-  "name": "Smithsgroup2",
+  "name": "Smiths Group",
   "ats": "smartrecruiters",
   "slug": "SmithsGroup2",
   "sector": "hightech",
@@ -2347,14 +2347,6 @@
   "name": "Trivago",
   "ats": "comeet",
   "slug": "holisto/76.001",
-  "sector": "hightech",
-  "remote_only": false,
-  "added": "2026-12-21"
- },
- {
-  "name": "Manyone",
-  "ats": "breezy",
-  "slug": "manyone",
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-21"
@@ -2379,14 +2371,6 @@
   "name": "Cloudbees",
   "ats": "ashby",
   "slug": "cloudbees",
-  "sector": "hightech",
-  "remote_only": false,
-  "added": "2026-12-21"
- },
- {
-  "name": "EWOR",
-  "ats": "lever",
-  "slug": "ewor",
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-21"
@@ -2421,86 +2405,6 @@
   "slug": "wisor",
   "sector": "hightech",
   "remote_only": false,
-  "added": "2026-12-21"
- },
- {
-  "name": "Boosta",
-  "ats": "greenhouse",
-  "slug": "boosta",
-  "sector": "gaming",
-  "remote_only": true,
-  "added": "2026-12-21"
- },
- {
-  "name": "Kayzen",
-  "ats": "greenhouse",
-  "slug": "kayzen",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-21"
- },
- {
-  "name": "Talkiatry",
-  "ats": "ashby",
-  "slug": "talkiatry",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-21"
- },
- {
-  "name": "Osmosis",
-  "ats": "greenhouse",
-  "slug": "osmosis",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-21"
- },
- {
-  "name": "AST SpaceMobile",
-  "ats": "greenhouse",
-  "slug": "astspacemobile",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-21"
- },
- {
-  "name": "Brainlabs",
-  "ats": "greenhouse",
-  "slug": "brainlabs",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-21"
- },
- {
-  "name": "Druva",
-  "ats": "greenhouse",
-  "slug": "druva",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-21"
- },
- {
-  "name": "Emilabs",
-  "ats": "lever",
-  "slug": "emilabs",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-21"
- },
- {
-  "name": "ShareGate",
-  "ats": "greenhouse",
-  "slug": "sharegate",
-  "sector": "hightech",
-  "remote_only": true,
-  "added": "2026-12-21"
- },
- {
-  "name": "Xbowcareers",
-  "ats": "ashby",
-  "slug": "xbowcareers",
-  "sector": "hightech",
-  "remote_only": true,
   "added": "2026-12-21"
  }
 ]
