@@ -1,0 +1,603 @@
+{
+ "date": "2026-12-21",
+ "checked": 938,
+ "qualified": 73,
+ "added": [
+  {
+   "name": "Quantum-Art",
+   "ats": "comeet",
+   "slug": "quantum_art/1B.005",
+   "israel_jobs": 22,
+   "remote_jobs": 0,
+   "titles": [
+    "EO Lab Technician",
+    "Experimental Physicist - EO",
+    "Experimental Physicist - QPU",
+    "Experimental Physicist - Trap",
+    "Full-Stack Software Engineer",
+    "General Application",
+    "Lab Technician",
+    "Mechanical Designer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Asio Technologies",
+   "ats": "comeet",
+   "slug": "asiotechnologies/7B.002",
+   "israel_jobs": 11,
+   "remote_jobs": 0,
+   "titles": [
+    "C# / WPF Software Engineer",
+    "Director of Global Sales",
+    "Director of Sales - Israel",
+    "Electronics Engineer",
+    "Embedded Software Team Leader",
+    "Field Application Specialist- Drone System",
+    "Mechanical Assembler",
+    "Office Manager"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Artlist",
+   "ats": "comeet",
+   "slug": "artlist/85.003",
+   "israel_jobs": 10,
+   "remote_jobs": 0,
+   "titles": [
+    "Account Manager",
+    "AI Enterprise Solution Expert",
+    "AI Video Creator",
+    "Assistant controller",
+    "Billing / Collections Specialist",
+    "Commercial Legal Counsel",
+    "Creative Producer & Editor",
+    "Model Partnerships Lead"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Hemispheric",
+   "ats": "greenhouse",
+   "slug": "hemispheric",
+   "israel_jobs": 10,
+   "remote_jobs": 0,
+   "titles": [
+    "Clinical Data - Site Head",
+    "Clinical Operations & Recruitment Lead",
+    "Deep Learning Research Engineer",
+    "Deep Learning Research Scientist",
+    "Director of Data Operations",
+    "Participant Recruitment Marketing Manager",
+    "Research Scientist",
+    "Software Engineer - AI platform Engineer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "McCANN",
+   "ats": "comeet",
+   "slug": "mccann/33.00C",
+   "israel_jobs": 10,
+   "remote_jobs": 0,
+   "titles": [
+    "Data & AI Architect",
+    "Frontend Team Lead",
+    "Junior Advertising Manager",
+    "Junior Client Success Manager",
+    "Junior Onboarding Manager",
+    "Marketing Analyst",
+    "Marketing Automation",
+    "Product Manager"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "IONIX",
+   "ats": "comeet",
+   "slug": "ionix/08.003",
+   "israel_jobs": 8,
+   "remote_jobs": 0,
+   "titles": [
+    "Backend Engineer",
+    "Bookkeeper and Payroll Controller",
+    "Product Manager",
+    "Security & Compliance Manager",
+    "Security Researcher",
+    "Senior Backend Engineer - Assessment",
+    "Senior Backend Engineer - Data",
+    "Senior Backend Engineer - Platform"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Guideline",
+   "ats": "comeet",
+   "slug": "guideline/89.009",
+   "israel_jobs": 7,
+   "remote_jobs": 0,
+   "titles": [
+    "CSM",
+    "Junior Product Support Specialist",
+    "Product Manager",
+    "Senior Full stack developer",
+    "Senior Product Manager",
+    "VP Sales & Customer Experience",
+    "איש/אשת מכירות"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "BIScience",
+   "ats": "comeet_api",
+   "slug": "0A.00B|A0B464D1E213237141603C42282CA0B5058",
+   "israel_jobs": 5,
+   "remote_jobs": 0,
+   "titles": [
+    "Customer Success Manager",
+    "Director CSM",
+    "Junior Data Analyst",
+    "Marketing Manager (9-Month Maternity Leave Cover)",
+    "Sr. Data Product Manager - Maternity Leave Replacement – 6-Month Position"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Rooms",
+   "ats": "comeet",
+   "slug": "rooms/0A.002",
+   "israel_jobs": 5,
+   "remote_jobs": 0,
+   "titles": [
+    "Community Manager",
+    "Handyman / איש.ת תחזוקה",
+    "Junior Inbound Sales Coordinator",
+    "Member Experience & Operation Specialist",
+    "Sales Operations Coordinator - Maternity Leave Cover"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Finubit",
+   "ats": "comeet",
+   "slug": "finubit/A9.002",
+   "israel_jobs": 4,
+   "remote_jobs": 0,
+   "titles": [
+    "Production Troubleshooting & Incident Expert",
+    "QA Engineer",
+    "Senior Infrastructure Engineer",
+    "Software Engineer - Core"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "MAX Security Solutions",
+   "ats": "comeet",
+   "slug": "max_security/2B.004",
+   "israel_jobs": 4,
+   "remote_jobs": 0,
+   "titles": [
+    "Customer Success Manager (German speaker)",
+    "Geopolitical Intelligence Analyst",
+    "Legal & Compliance Specialist",
+    "Sales Executive"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Ubeya",
+   "ats": "comeet",
+   "slug": "ubeya/6B.002",
+   "israel_jobs": 4,
+   "remote_jobs": 0,
+   "titles": [
+    "DevOps Engineer (Security Focus)",
+    "Office Manager & Executive Assistant",
+    "Product Manager",
+    "Senior Full Stack Engineer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Above Security",
+   "ats": "comeet",
+   "slug": "abovesecurity/FA.00D",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior AI Engineer",
+    "Senior Full-Stack Engineer",
+    "Senior Software Engineer - Platform"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "FrontStory",
+   "ats": "comeet",
+   "slug": "frontstory/04.008",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Demand Operations Manager",
+    "Head of Demand",
+    "Head of demand operations - Ad-tech programmatic"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Mosaic AI",
+   "ats": "comeet",
+   "slug": "mosaicai/1A.00C",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Applied AI Research Lead",
+    "Head of Engineering",
+    "Research Student"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "oak",
+   "ats": "ashby",
+   "slug": "oak",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior Backend Engineer",
+    "Senior Product Security Researcher",
+    "Product Marketing Manager"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Pazu",
+   "ats": "comeet",
+   "slug": "pazu/67.001",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Brand Design Manager",
+    "Concept Artist- Remote- Brazil / Europe",
+    "Styleguides Artist – Licensing & Consumer Products | Remote - EU/ Brazil/ Thailand"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "VYBS",
+   "ats": "greenhouse",
+   "slug": "vybs",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Director of Analytics",
+    "Senior Backend Engineer",
+    "Senior Game Economy Manager"
+   ],
+   "sector": "gaming"
+  },
+  {
+   "name": "Browsi",
+   "ats": "comeet_api",
+   "slug": "F3.00B|3FB13E7FEC13E70BF1BF13FB13E7BF1",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Account Executive IL",
+    "Customer Success Manager"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Cyolo",
+   "ats": "comeet",
+   "slug": "cyolo/F5.005",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Bookkeeper & Payroll Controller",
+    "Director of Product Management"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Hypercore",
+   "ats": "ashby",
+   "slug": "hypercore",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Bookkeeper",
+    "Director of Finance"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Imagen",
+   "ats": "comeet",
+   "slug": "imagen-ai/78.00F",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Product Marketing Manager",
+    "Senior Product Designer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "RADCOM",
+   "ats": "comeet_api",
+   "slug": "1A.003|A1346851E393C7203C72284C284C14263C72",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior Bookkeeper",
+    "Software Team Lead"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Smithsgroup2",
+   "ats": "smartrecruiters",
+   "slug": "SmithsGroup2",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Field Service Engineer - Israel",
+    "Israel Service Logistics Coordinator"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Solidus Labs",
+   "ats": "comeet",
+   "slug": "soliduslabs/E6.007",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Data Team Lead",
+    "Security Operations Engineer"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Trivago",
+   "ats": "comeet",
+   "slug": "holisto/76.001",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "HR Operations & Integration Specialist",
+    "Senior Data Analyst"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Manyone",
+   "ats": "breezy",
+   "slug": "manyone",
+   "israel_jobs": 1,
+   "remote_jobs": 1,
+   "titles": [
+    "Senior Experience Designer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "accessiBe",
+   "ats": "greenhouse",
+   "slug": "accessibe",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Full Stack Developer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "AlgoSec",
+   "ats": "comeet",
+   "slug": "algosec/71.006",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "AI Enablement Team Lead, Israel"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Cloudbees",
+   "ats": "ashby",
+   "slug": "cloudbees",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Solutions Engineer - Israel"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "EWOR",
+   "ats": "lever",
+   "slug": "ewor",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "DeepTech Co-Founder / Head of Sales (100 % remote) (m/f/d)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Pebl",
+   "ats": "ashby",
+   "slug": "pebl",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Sales Development Representative (EMEA)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "ryze beyond",
+   "ats": "comeet",
+   "slug": "ryzebeyond/37.006",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Visual Creative Desinger"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Surgimate",
+   "ats": "ashby",
+   "slug": "surgimate",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Software Engineer - Platform and Operations"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Wisor",
+   "ats": "bamboohr",
+   "slug": "wisor",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Deployment Strategist"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Boosta",
+   "ats": "greenhouse",
+   "slug": "boosta",
+   "israel_jobs": 0,
+   "remote_jobs": 12,
+   "titles": [
+    "Boost Your Career at Boosta",
+    "Human Resources Director | Head Office",
+    "Middle Creative Designer | Traffic7",
+    "Middle Creative Marketing Manager | Brainer",
+    "Middle Project Manager | Traffic7",
+    "Middle UI/UX Designer (iOS/Android) | Traffic7",
+    "Senior Creative Marketing Manager | Brainer",
+    "Senior SEO Specialist (Trustpilot iGaming) | Yeep"
+   ],
+   "sector": "gaming"
+  },
+  {
+   "name": "Kayzen",
+   "ats": "greenhouse",
+   "slug": "kayzen",
+   "israel_jobs": 0,
+   "remote_jobs": 4,
+   "titles": [
+    "Business Development Lead - Media Buyers (m/f/d)",
+    "Customer Success Manager- Apps (m/f/d)",
+    "Demand Generation Manager (m/f/d)",
+    "(Senior) Product Marketing Manager (m/f/d)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Talkiatry",
+   "ats": "ashby",
+   "slug": "talkiatry",
+   "israel_jobs": 0,
+   "remote_jobs": 3,
+   "titles": [
+    "Remote Psychiatrist (MD/DO) - National",
+    "Remote Psychiatric Nurse Practitioner (PMHNP) - Nationwide",
+    "Manager, Provider Partnerships - Future Considerations & Upcoming Opportunities "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Osmosis",
+   "ats": "greenhouse",
+   "slug": "osmosis",
+   "israel_jobs": 0,
+   "remote_jobs": 2,
+   "titles": [
+    "General Application",
+    "Osmosis Nursing Content Creator "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "AST SpaceMobile",
+   "ats": "greenhouse",
+   "slug": "astspacemobile",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Partner Technical Lead - Africa"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Brainlabs",
+   "ats": "greenhouse",
+   "slug": "brainlabs",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Speculative Application "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Druva",
+   "ats": "greenhouse",
+   "slug": "druva",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Join Druva's Talent Community"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Emilabs",
+   "ats": "lever",
+   "slug": "emilabs",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "General Applications"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "ShareGate",
+   "ats": "greenhouse",
+   "slug": "sharegate",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Gestionnaire de comptes, canal EMEA - ShareGate"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Xbowcareers",
+   "ats": "ashby",
+   "slug": "xbowcareers",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Content Marketing Lead"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 6,
+ "generated": "2026-12-21T04:48:57+00:00"
+}
