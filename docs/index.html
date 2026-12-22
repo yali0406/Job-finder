@@ -46,6 +46,8 @@
   .title:hover { text-decoration: underline; }
   .meta { color: var(--muted); font-size: 13px; margin-top: 2px; }
   .reason { font-size: 14px; margin-top: 6px; }
+  .tag.label { background: #fef3c7; border-color: #f59e0b; color: #92400e; cursor: pointer; }
+  .tag.addlabel { opacity: .45; cursor: pointer; margin-inline-start: 2px; }
   .tag { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); margin-inline-start: 6px; }
   .tag.new { background: var(--new); color: #fff; border-color: var(--new); }
   .tag.broad { color: var(--warn); border-color: var(--warn); }
@@ -271,6 +273,13 @@ function renderCats() {
 const openedTag = (j) => opened[j.id]
   ? `<span class="tag opened" data-toggle="${j.id}" title="נפתח ב-${fmt(opened[j.id])} · לחיצה תסמן כלא נכנסתי">👁 נכנסתי</span>`
   : `<span class="tag unopened" data-toggle="${j.id}" title="לחיצה תסמן כנכנסתי">לא נכנסתי</span>`;
+// A label on a company (e.g. a contact there) shows on all its jobs and syncs with the marks.
+const labelKey = (company) => "label:" + (company || "").trim().toLowerCase().slice(0, 56);
+const labelTag = (j) => {
+  const t = marks[labelKey(j.company)];
+  return t ? `<span class="tag label" data-label="${esc(j.company)}" title="תווית לכל המשרות של ${esc(j.company)} · לחיצה לעריכה">👤 ${esc(t)}</span>`
+           : `<span class="tag addlabel" data-label="${esc(j.company)}" title="הוסף תווית לכל המשרות של ${esc(j.company)}">🏷️</span>`;
+};
 const picked = new Set();
 let shown = [];
 
@@ -295,7 +304,7 @@ function jobHtml(j) {
       ${j.gone ? '<span class="tag" title="המשרה כבר לא מופיעה בסריקה (נסגרה או ישנה)">ירדה מהאתר</span>' : isNew(j) ? '<span class="tag new">חדש</span>' : ""}
       ${openedTag(j)}
       ${j.category ? `<span class="tag ${j.broad ? "broad" : ""}">${esc(j.category)}</span>` : ""}
-      <div class="meta">${esc(j.company)} · ${esc(j.location)} · נמצא ${fmt(j.first_seen)}${j.source ? " · " + esc(j.source) : ""}</div>
+      <div class="meta">${esc(j.company)} ${labelTag(j)} · ${esc(j.location)} · נמצא ${fmt(j.first_seen)}${j.source ? " · " + esc(j.source) : ""}</div>
       ${j.reason ? `<div class="reason">${esc(j.reason)}</div>` : ""}
     </div>
     <div class="actions">
@@ -362,6 +371,16 @@ function render() {
   shown = jobs.map(j => j.id);
   $("list").querySelectorAll("[data-toggle]").forEach(t => t.onclick = () => {
     setOpened([t.dataset.toggle], !opened[t.dataset.toggle]);
+    render();
+  });
+  $("list").querySelectorAll("[data-label]").forEach(t => t.onclick = () => {
+    const company = t.dataset.label, k = labelKey(company);
+    const v = prompt(`תווית לכל המשרות של ${company} (ריק = מחיקה):`, marks[k] || "");
+    if (v === null) return;
+    const text = v.trim().slice(0, 80);
+    text ? (marks[k] = text) : delete marks[k];
+    store.set("marks", marks);
+    touched([k]);
     render();
   });
   $("list").querySelectorAll("[data-pick]").forEach(c => c.onchange = () => {

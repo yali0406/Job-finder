@@ -31,7 +31,9 @@ export async function onRequestPost({ request, env }) {
   const stmts = [];
   for (const u of updates) {
     if (typeof u?.job_id !== "string" || !u.job_id || u.job_id.length > 64) continue;
-    if (u.status != null && !STATUSES.has(u.status)) continue;
+    // "label:<company>" rows hold a free-text company label (e.g. a contact there) in status
+    const isLabel = u.job_id.startsWith("label:");
+    if (u.status != null && (isLabel ? typeof u.status !== "string" || u.status.length > 80 : !STATUSES.has(u.status))) continue;
     if (u.opened_at != null && !iso(u.opened_at)) continue;
     if (!iso(u.updated_at)) continue;
     stmts.push(env.DB.prepare(
