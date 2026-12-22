@@ -1,76 +1,4 @@
 {
- "2db40a0bc0b5eae2": {
-  "title": "Technical Program Manager",
-  "company": "Nova",
-  "reason": "4+ years",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "c835bce94fa6b2bf": {
-  "title": "Workplace Operations Coordinator",
-  "company": "Navan",
-  "reason": "3+ years",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "ba0bd59434e208bd": {
-  "title": "Product Manager - Book with AI",
-  "company": "Navan",
-  "reason": "4+ years",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "a0495e347d6adabb": {
-  "title": "Localization Project Manager - EMEA",
-  "company": "Translated Srl",
-  "reason": "3+ years",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "c71c17b024aad07e": {
-  "title": "Business Development Specialist II, Business Development Pricer",
-  "company": "Catholic Relief Services",
-  "reason": "3+ years",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "5465381698bb15d1": {
-  "title": "System Analyst",
-  "company": "Nisha Pro",
-  "reason": "3+ years",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "b651907d31afc4c9": {
-  "title": "Credit Analyst",
-  "company": "Discount Bank בנק דיסקונט",
-  "reason": "3+ years",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "ce5bccb383447591": {
-  "title": "Hardware Project Manager",
-  "company": "Gotfriends",
-  "reason": "6+ years",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "e8a439441331e0ef": {
-  "title": "Product Data Analyst",
-  "company": "Arpeely",
-  "reason": "3+ years",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "dbeea46f3c342ab1": {
-  "title": "Financial Analyst – PCB Division",
-  "company": "KLA",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-22T11:26:25+00:00"
- },
- "8eec1fbce9508b74": {
-  "title": "AS400 Systems Analyst",
-  "company": "Confidental",
-  "reason": "3+ years",
-  "at": "2026-11-22T12:17:14+00:00"
- },
- "1c65327ddc8da46d": {
-  "title": "System Analyst",
-  "company": "Confidental",
-  "reason": "5+ years",
-  "at": "2026-11-22T12:17:14+00:00"
- },
  "462267f2be591570": {
   "title": "Technical Product Manager - AI & Algorithms",
   "company": "Mobileye",
@@ -12550,5 +12478,23 @@
   "company": "Confidentiel",
   "reason": "5+ years",
   "at": "2026-12-22T11:17:24+00:00"
+ },
+ "b48a72321c500382": {
+  "title": "DevOps Engineer",
+  "company": "CodeValue",
+  "reason": "5+ years",
+  "at": "2026-12-22T12:17:21+00:00"
+ },
+ "e579be1d02180f9b": {
+  "title": "DevOps Engineer",
+  "company": "CodeValue",
+  "reason": "5+ years",
+  "at": "2026-12-22T12:17:21+00:00"
+ },
+ "885d27053ecca037": {
+  "title": "Customer Facing Data Analyst",
+  "company": "Stealth Startup",
+  "reason": "8+ years",
+  "at": "2026-12-22T12:17:21+00:00"
  }
 }
