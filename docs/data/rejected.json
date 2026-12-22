@@ -1,160 +1,4 @@
 {
- "8c9ad163a9a0f0e3": {
-  "title": "AI Analyst",
-  "company": "Wix",
-  "reason": "4+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "257478037213f950": {
-  "title": "DevOps Engineer - Cloud Infra Team",
-  "company": "Wix",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "779c66c5da17a83c": {
-  "title": "Product Manager - Base44",
-  "company": "Wix",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "20a63c7bcae35cf4": {
-  "title": "DevOps Engineer - Base44",
-  "company": "Wix",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "e2fc479fc701f1ba": {
-  "title": "Product Manager",
-  "company": "Check Point",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "e543a7611559172e": {
-  "title": "DevOps Engineer - Autonomous Workspace Platform",
-  "company": "Check Point",
-  "reason": "4+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "f6c2dcd99025ea01": {
-  "title": "Execution Program Manager",
-  "company": "Mobileye",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "df21c34e392be1e7": {
-  "title": "Execution Program Manager",
-  "company": "Mobileye",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "286726fcef7e6143": {
-  "title": "DevOps Engineer",
-  "company": "Wiz",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "f4d14e1142b8a46d": {
-  "title": "Product Manager, AI ",
-  "company": "Wiz",
-  "reason": "3+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "ce9a332935749b41": {
-  "title": "Product Manager - Data Security ",
-  "company": "Cato Networks",
-  "reason": "3+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "fc266085f46536f7": {
-  "title": "Product Manager - Network",
-  "company": "Cato Networks",
-  "reason": "3+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "0f92148c33cfc3ab": {
-  "title": "Product Manager – Network Backbone & Platform",
-  "company": "Cato Networks",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "8b1a829e5aa51f8f": {
-  "title": "IS Product Manager",
-  "company": "JFrog",
-  "reason": "7+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "681cdb5bbb6958c5": {
-  "title": "Site Reliability Engineer, Traffic Infrastructure",
-  "company": "Taboola",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "64a250abb70a1013": {
-  "title": "Big Data Analyst",
-  "company": "Similarweb",
-  "reason": "4+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "7cad68acd9b804ab": {
-  "title": "DevOps Engineer",
-  "company": "Similarweb",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "2b8ff961d342ef0d": {
-  "title": "ML & Big Data Analyst",
-  "company": "Similarweb",
-  "reason": "3+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "b06cc4de55333bf0": {
-  "title": "Commission Analyst",
-  "company": "AppsFlyer",
-  "reason": "3+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "c6308412ef0fbafa": {
-  "title": "Payment Fraud Product Manager",
-  "company": "Riskified",
-  "reason": "3+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "746f681b1d45826f": {
-  "title": "Payments Product Manager",
-  "company": "Riskified",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "d21bddc0adb2c378": {
-  "title": "Website Product Manager",
-  "company": "Connecteam",
-  "reason": "3+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "c2d870b80b18557f": {
-  "title": "Technical Product Manager",
-  "company": "Finout",
-  "reason": "3+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "ab5e2e6858462c60": {
-  "title": "FP&A Analyst",
-  "company": "Moon Active",
-  "reason": "6+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "a506fa48df18847d": {
-  "title": "Group Product Manager",
-  "company": "Classiq",
-  "reason": "5+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
- "42a375e0b930aab9": {
-  "title": "Cloud Product Manager",
-  "company": "Pentera",
-  "reason": "6+ years",
-  "at": "2026-11-22T05:17:15+00:00"
- },
  "de9dc58eec9cb88b": {
   "title": "Product Manager",
   "company": "Papaya Global",
@@ -12808,5 +12652,17 @@
   "company": "SAP Labs Israel",
   "reason": "3+ years",
   "at": "2026-12-22T04:17:22+00:00"
+ },
+ "05095a79e3282407": {
+  "title": "Silicon Photonics Technical Program Manager",
+  "company": "Credo",
+  "reason": "5+ years",
+  "at": "2026-12-22T05:17:18+00:00"
+ },
+ "a72e42d98fb57aa7": {
+  "title": "Flight Operations Manager",
+  "company": "JobsSeek",
+  "reason": "10+ years",
+  "at": "2026-12-22T05:17:18+00:00"
  }
 }
