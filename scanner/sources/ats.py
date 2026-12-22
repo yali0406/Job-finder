@@ -250,7 +250,8 @@ def _bamboohr(slug, company):
             where = where or ", ".join(v for v in [loc.get("city"), loc.get("state"), loc.get("country")] if v)
         if not where:
             # no location: a title like "Engineer (LatAm Only)" says where it is; otherwise assume the Israeli office
-            m = re.search(r"\(([^)]*?)\s+only\)", title, re.I)
+            m = (re.search(r"\(([^)]*?)\s+only\)", title, re.I)
+                 or re.search(r"\b(latam|europe|emea|argentina|brazil|mexico|chile|colombia|peru|uruguay|usa?|uk)\b", title, re.I))
             where = m.group(1) if m else "Israel"
         jobs.append(Job(title=title, company=company,
                         url=f"https://{slug}.bamboohr.com/careers/{x.get('id')}",
