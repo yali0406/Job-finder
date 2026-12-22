@@ -13,18 +13,12 @@ jobs:
       - run: |
           python - <<'PY'
           import re, requests
-          from scanner.sources import ats, linkedin
-          from scanner.common import in_israel
+          from scanner.sources import ats
           UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
           t = requests.get("https://justt.ai/careers/", headers=UA, timeout=20).text
-          print("JUSTT", re.findall(r"[0-9A-F]{2}\.[0-9A-F]{3}", t)[:5], re.findall(r"token[\"'=:\s]+([0-9A-F]{20,})", t)[:3], re.findall(r"comeet\.co[^\"'\s<>]{0,120}", t)[:6])
-          t = requests.get("https://r2.co/", headers=UA, timeout=20).text
-          print("R2", re.findall(r"[\w-]+\.bamboohr\.com[^\"'\s<>]{0,60}", t)[:5])
-          for s in ["r2","r2co","r2financial"]:
-              try:
-                  js = ats.FETCHERS["bamboohr"](s, "R2"); print("R2B", s, None if js is None else len(js), [(j.title, j.location) for j in (js or [])][:6])
-              except Exception as e: print("R2B", s, e)
-          js = ats.FETCHERS["comeet_api"]("28.009|82930F628CD28CD8291052082941484971", "Tymely"); print("TYM", len(js or []), [(j.title,j.location) for j in js or []][:6])
-          for q in ["Habana Labs", "Justt", "R2"]:
-              js = linkedin.search(q, hours=24*14, pages=1); print("LI", q, [(j.title, j.company) for j in js if q.split()[0].lower() in j.company.lower()][:5])
+          i = t.find("6312526631018C41EF518C431883188C62"); print("CTX", t[max(0,i-400):i+200].replace("\n"," "))
+          t2 = requests.get("https://www.tymely.ai/careers", headers=UA, timeout=20).text
+          i = t2.find("28.009"); print("TCTX", t2[max(0,i-200):i+300].replace("\n"," "))
+          r = requests.get("https://www.comeet.co/careers-api/2.0/company/28.009/positions?token=82930F628CD28CD8291052082941484971", headers=UA, timeout=20); print("TAPI", r.status_code, r.text[:300])
+          js = ats.FETCHERS["bamboohr"]("r2", "R2"); print("R2", [(j.title, j.location) for j in js])
           PY

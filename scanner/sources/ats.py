@@ -244,11 +244,17 @@ def _bamboohr(slug, company):
         return None
     jobs = []
     for x in rows:
-        loc = x.get("location") or {}
-        jobs.append(Job(title=x.get("jobOpeningName", ""), company=company,
+        title = x.get("jobOpeningName", "")
+        where = ""
+        for loc in (x.get("location") or {}, x.get("atsLocation") or {}):
+            where = where or ", ".join(v for v in [loc.get("city"), loc.get("state"), loc.get("country")] if v)
+        if not where:
+            # no location: a title like "Engineer (LatAm Only)" says where it is; otherwise assume the Israeli office
+            m = re.search(r"\(([^)]*?)\s+only\)", title, re.I)
+            where = m.group(1) if m else "Israel"
+        jobs.append(Job(title=title, company=company,
                         url=f"https://{slug}.bamboohr.com/careers/{x.get('id')}",
-                        location=", ".join(v for v in [loc.get("city"), loc.get("state"), loc.get("country")] if v) or "Israel",
-                        source="bamboohr"))
+                        location=where, source="bamboohr"))
     return jobs
 
 
