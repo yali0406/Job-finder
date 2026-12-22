@@ -55,7 +55,7 @@ def prefilter(job: Job):
     return None
 
 
-YEARS_RE = re.compile(r"(\d{1,2})\s*(?:\+|-\s*\d{1,2})?\s*(?:\+\s*)?(?:years|yrs|שנות|שנים)", re.I)
+YEARS_RE = re.compile(r"(\d{1,2})\s*(?:\+|(?:-|–|—|to|עד)\s*\d{1,2})?\s*(?:\+\s*)?(?:years|yrs|שנות|שנים)", re.I)
 MAX_YEARS = 3  # jobs requiring this many years (or more) are dropped entirely
 
 
