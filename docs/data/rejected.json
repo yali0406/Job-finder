@@ -1,28 +1,4 @@
 {
- "6630ffd162cc4e1a": {
-  "title": "Technical Product Manager",
-  "company": "Applied Materials Israel",
-  "reason": "3+ years",
-  "at": "2026-11-22T17:17:15+00:00"
- },
- "2572630aeda0787f": {
-  "title": "Operations Data Analyst",
-  "company": "KLA",
-  "reason": "3+ years",
-  "at": "2026-11-22T17:17:15+00:00"
- },
- "36de9d74a33b4af3": {
-  "title": "Service Operations Specialist",
-  "company": "BioCatch",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-22T17:17:15+00:00"
- },
- "8fb4e82a8e46758b": {
-  "title": "Global operations Planner",
-  "company": "KLA",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-22T17:17:15+00:00"
- },
  "972ba0c72486a3c1": {
   "title": "Fraud Operations Specialist",
   "company": "ONE ZERO BANK",
@@ -12484,5 +12460,23 @@
   "company": "INCRMNTAL",
   "reason": "duplicate of another listing",
   "at": "2026-12-22T16:17:21+00:00"
+ },
+ "223de5e6c82bb8df": {
+  "title": "DevOps Engineering Expert",
+  "company": "SAP Labs Israel",
+  "reason": "5+ years",
+  "at": "2026-12-22T17:17:20+00:00"
+ },
+ "6f30c1696dfc509c": {
+  "title": "GTM Enablement Manager",
+  "company": "Tenzai",
+  "reason": "startup role, weak fit (22)",
+  "at": "2026-12-22T17:17:20+00:00"
+ },
+ "f7bf761b431ec751": {
+  "title": "DevOps Engineer",
+  "company": "Nexxen",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-22T17:17:20+00:00"
  }
 }
