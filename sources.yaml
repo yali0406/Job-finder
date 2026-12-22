@@ -131,6 +131,19 @@ linkedin_queries:
   - "Limy AI"
   - "Charm Security"
   - "Atera"  # its Comeet board sits behind a bot block
+  # big employers whose own career sites can't be read from here (checked 22.12: LinkedIn lists their Israel jobs)
+  - "Google"
+  - "Microsoft"
+  - "Amazon"
+  - "Apple"
+  - "Meta"
+  - "Oracle"
+  - "Cisco"
+  - "Qualcomm"
+  - "Elbit Systems"
+  - "Rafael"
+  - "Israel Aerospace Industries"
+  - "monday.com"
   # large Israeli employers with no public job board of their own
   - "comblack"
   - "Logica-IT"
@@ -760,7 +773,6 @@ companies:
   - "Prospera"
   - {name: "Arbe Robotics", ats: comeet_api, slug: "C6.001|6C12886D821B0414432886144328862F472F47"}
   - "Eviation"
-  - "IAI"
   - "Elta"
   - "Aeronautics"
   - "Xtend"
