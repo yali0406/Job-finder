@@ -1,16 +1,4 @@
 {
- "ba53d8f77dafe8cf": {
-  "title": "Forward Deployed Engineer",
-  "company": "Wonderful",
-  "reason": "startup role, weak fit (18)",
-  "at": "2026-11-22T14:17:14+00:00"
- },
- "e52cc4f100efc01f": {
-  "title": "Decision Analyst",
-  "company": "Forter",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-22T14:17:14+00:00"
- },
  "451286c59454ef27": {
   "title": "Fraud Operations Specialist",
   "company": "One Zero Bank",
@@ -12448,5 +12436,77 @@
   "company": "Zerto",
   "reason": "duplicate of another listing",
   "at": "2026-12-22T13:17:19+00:00"
+ },
+ "247500de0e258765": {
+  "title": "Project Manager (PM) - SAP Next Gen - Academy for Services & Adoption - Romania (Hybrid)",
+  "company": "SAP Labs Israel",
+  "reason": "3+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "2f91ef55d5f50949": {
+  "title": "Collection Analyst",
+  "company": "JFrog",
+  "reason": "3+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "c0221f818d09f3be": {
+  "title": "Operations Data Analyst",
+  "company": "KLA Israel",
+  "reason": "3+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "e0823bb41db65b8d": {
+  "title": "FP&A Analyst",
+  "company": "Maytronics",
+  "reason": "3+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "8c902d42bbaadb97": {
+  "title": "Quality Data & Trend Analyst",
+  "company": "Lumenis",
+  "reason": "4+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "fd4cf1a3392cf617": {
+  "title": "Operations Manager, Lawyer Network",
+  "company": "Atticus",
+  "reason": "7+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "1d3ee26dc6501acc": {
+  "title": "Collection Analyst",
+  "company": "JFrog",
+  "reason": "3+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "a7e9b25c6a41d4d5": {
+  "title": "FP&A Analyst",
+  "company": "Maytronics",
+  "reason": "3+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "fc483cec85ac82c0": {
+  "title": "AI Project Manager",
+  "company": "Shavit Software",
+  "reason": "3+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "e5f42530b64cc8a3": {
+  "title": "Sales Operations Manager",
+  "company": "Fibernet Ltd.",
+  "reason": "3+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "4a5710da5941222e": {
+  "title": "Security Data  Analyst",
+  "company": "Zero Networks",
+  "reason": "4+ years",
+  "at": "2026-12-22T14:17:19+00:00"
+ },
+ "b6a6b141e1f7fd73": {
+  "title": "Project Manager",
+  "company": "LTS Device Technologies",
+  "reason": "4+ years",
+  "at": "2026-12-22T14:17:19+00:00"
  }
 }
