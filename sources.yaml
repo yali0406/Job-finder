@@ -873,7 +873,7 @@ companies:
   - {name: AITAN, careers: "https://www.aitan.ai/careers"}
   - {name: "Glow Security", ats: ashby, slug: "glow"}
   - {name: "Neo Security", ats: greenhouse, slug: "neosecurityinc"}
-  - {name: Enso, careers: "https://www.enso.ai/careers"}
+  - {name: Enso, ats: careers_links, slug: "https://www.enso.bot/careers"}  # Tel Aviv; its own site
   # grown past early stage: target titles only, no 🐣
   - {name: "Dream", ats: comeet, slug: "dreamgroup/99.002"}
   - {name: "Skai", ats: comeet, slug: "kenshoo/22.00A"}

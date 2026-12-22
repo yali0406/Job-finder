@@ -359,6 +359,28 @@ def _careers_page(slug, company):
     return jobs
 
 
+def _careers_links(slug, company):
+    """Careers pages whose job cards are links one level below the page (e.g. /careers/<role>) with the
+    title split across tags: slug is the page URL, and each title is read from the job's own page."""
+    from urllib.parse import urlparse
+    r = get(slug)
+    if not r or r.status_code != 200:
+        return None
+    base = urlparse(r.url).path.rstrip("/")
+    jobs = []
+    for href in dict.fromkeys(re.findall(r'href="([^"#?]+)"', r.text)):
+        url = requests.compat.urljoin(r.url, _unescape(href))
+        path = urlparse(url).path.rstrip("/")
+        if not path.startswith(base + "/") or "/" in path[len(base) + 1:] or len(jobs) >= 40:
+            continue
+        title = _page_title(url)
+        if not title or not (4 < len(title) < 120):
+            continue
+        title = re.split(r"\s+[|·–-]\s+", title)[0].strip()
+        jobs.append(Job(title=title, company=company, url=url, location="Israel", source="careers_page"))
+    return jobs
+
+
 def _linkedin_links(slug, company):
     """Careers pages that just link each opening to its LinkedIn post (e.g. Geckos Games): slug is the page URL.
     Each post is read through LinkedIn's public job page."""
@@ -469,6 +491,7 @@ FETCHERS = {
     "breezy": _breezy,
     "recruitee": _recruitee,
     "careers_page": _careers_page,
+    "careers_links": _careers_links,
     "json_api": _json_api,
     "comeet_api": _comeet_api,
     "linkedin_links": _linkedin_links,

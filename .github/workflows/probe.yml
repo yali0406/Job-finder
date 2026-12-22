@@ -14,7 +14,7 @@ jobs:
           python - <<'PY'
           from scanner.sources import ats
           from scanner.common import get
-          js = ats.FETCHERS["careers_page"]("https://www.enso.bot/careers", "Enso")
+          js = ats.FETCHERS["careers_links"]("https://www.enso.bot/careers", "Enso")
           print("N", None if js is None else len(js))
           for j in js or []: print("JOB", j.title, "|", j.location, "|", j.url)
           r = get("https://www.enso.bot/careers"); print("ST", r.status_code if r else None, len(r.text) if r else 0)
