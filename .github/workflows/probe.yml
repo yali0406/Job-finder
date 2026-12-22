@@ -9,7 +9,7 @@ jobs:
       - run: |
           python3 - <<'PY'
           import json, re, urllib.request
-          d = json.load(urllib.request.urlopen("https://api.ashbyhq.com/posting-api/job-board/credo"))
+          d = json.load(urllib.request.urlopen(urllib.request.Request("https://api.ashbyhq.com/posting-api/job-board/credo", headers={"User-Agent": "Mozilla/5.0 (job-finder)"})))
           for j in d["jobs"]:
               if "Israel" in json.dumps(j) and j["title"] in ("IT Specialist", "Product Configuration Engineer"):
                   print("JOB", j["title"], "|", j["location"], "|", j["jobUrl"])
