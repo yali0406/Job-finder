@@ -1,0 +1,35 @@
+name: probe
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import re, json
+          from scanner.sources import linkedin
+          from scanner.common import get
+          names = ["Apple","Google","Amazon","Microsoft","Meta","Oracle","Cisco","Elbit Systems","Rafael","Israel Aerospace Industries","monday.com","Qualcomm","Similarweb","Credo"]
+          for n in names:
+              js = linkedin.search(n, hours=24*7, pages=2)
+              own = [j for j in js if n.split()[0].lower() in j.company.lower()]
+              print("LI", n, len(js), len(own), [j.title for j in own][:4])
+          r = get("https://www.amazon.jobs/en/search.json", params={"loc_query":"Israel","result_limit":10})
+          print("AMZN", r.status_code if r else None, (r.json().get("hits") if r is not None and r.status_code==200 else None))
+          r = get("https://boards-api.greenhouse.io/v1/boards/iai/jobs")
+          print("IAI-GH", r.status_code if r else None, [ (x['title'],x['location']['name']) for x in (r.json().get('jobs',[]) if r is not None and r.status_code==200 else [])][:5])
+          for u in ["https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs","https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&location=Israel&num=10"]:
+              try:
+                  r = get(u) if "api/apply" in u else None
+                  if r is None:
+                      import requests
+                      r = requests.post(u, json={"limit":5,"offset":0,"searchText":"Israel","appliedFacets":{}}, timeout=20)
+                  print("QC", u, r.status_code, r.text[:300].replace("\n"," "))
+              except Exception as e: print("QC", u, e)
+          PY
