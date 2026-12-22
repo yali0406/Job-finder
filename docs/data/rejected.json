@@ -1,22 +1,4 @@
 {
- "c91c33e9f8d45a1a": {
-  "title": "Business Operations Associate",
-  "company": "Trust Wallet",
-  "reason": "3+ years",
-  "at": "2026-11-22T08:17:23+00:00"
- },
- "6f0fc9e2a5cd889e": {
-  "title": "Information Systems Project Manager",
-  "company": "Moveo Source",
-  "reason": "5+ years",
-  "at": "2026-11-22T08:17:23+00:00"
- },
- "86f95366d9fab8a9": {
-  "title": "Business Development & Ecosystem Manager",
-  "company": "Extreme",
-  "reason": "5+ years",
-  "at": "2026-11-22T08:17:23+00:00"
- },
  "cb02fb530fdb78a4": {
   "title": "Project Manager & Systems Analyst – Business Customer Systems Development (5518)",
   "company": "INGIMA",
@@ -12484,5 +12466,65 @@
   "company": "Ethosia",
   "reason": "7+ years",
   "at": "2026-12-22T08:17:22+00:00"
+ },
+ "bc5ef32663059870": {
+  "title": "Project Manager",
+  "company": "mPrest",
+  "reason": "5+ years",
+  "at": "2026-12-22T09:17:23+00:00"
+ },
+ "73e97f82fd20b95d": {
+  "title": "Technical Product Manager - Security",
+  "company": "Guardio",
+  "reason": "5+ years",
+  "at": "2026-12-22T09:17:23+00:00"
+ },
+ "fef9adf5ac782f39": {
+  "title": "*DevOps Engineer",
+  "company": "Buildots",
+  "reason": "5+ years",
+  "at": "2026-12-22T09:17:23+00:00"
+ },
+ "435418359c49f70d": {
+  "title": "Data Infrastructure Engineer",
+  "company": "Speedata",
+  "reason": "5+ years",
+  "at": "2026-12-22T09:17:23+00:00"
+ },
+ "9aba9e2f1ea2a52a": {
+  "title": "Product Manager",
+  "company": "SiteAware",
+  "reason": "5+ years",
+  "at": "2026-12-22T09:17:23+00:00"
+ },
+ "28ec208c1cba1456": {
+  "title": "Data Analyst",
+  "company": "Atidot",
+  "reason": "3+ years",
+  "at": "2026-12-22T09:17:23+00:00"
+ },
+ "13e59eb17b6ddc66": {
+  "title": "Group Product Manager - Product Growth",
+  "company": "Swish AI",
+  "reason": "7+ years",
+  "at": "2026-12-22T09:17:23+00:00"
+ },
+ "2912087a845334e0": {
+  "title": "Project Manager and System Analyst",
+  "company": "Matrix",
+  "reason": "4+ years",
+  "at": "2026-12-22T09:17:23+00:00"
+ },
+ "a2774dee5ac56fbd": {
+  "title": "AI Imaging Project Manager & Systems Analyst",
+  "company": "SQLink Group",
+  "reason": "4+ years",
+  "at": "2026-12-22T09:17:23+00:00"
+ },
+ "9e96da0ec2f69e41": {
+  "title": "Payment Product Manager",
+  "company": "Confidentiel",
+  "reason": "4+ years",
+  "at": "2026-12-22T09:17:23+00:00"
  }
 }
