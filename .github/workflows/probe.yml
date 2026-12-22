@@ -4,7 +4,7 @@ permissions: {contents: read}
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -12,28 +12,19 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: |
           python - <<'PY'
-          import re
-          from scanner.sources import ats
-          from scanner.common import get, in_israel
-          tries = [("walkme","lever","walkme"),("tipalti","greenhouse","tipaltisolutions"),("plainid","comeet","plainid/C4.00C"),("crazylabs","comeet","crazylabs/32.00E")]
-          for n in ["justt","tymely","r2","r2financial","r2fintech"]:
-              for k in ["greenhouse","ashby","lever","workable","comeet"]:
-                  if k != "comeet": tries.append((n,k,n))
-          for name, k, slug in tries:
-              try: js = ats.FETCHERS[k](slug, name)
-              except Exception as e: js = None
-              if js: print("OK", name, k, slug, len(js), sum(in_israel(j.location) for j in js), [j.title for j in js if in_israel(j.location)][:3])
+          import re, requests
+          from scanner.sources import ats, linkedin
+          from scanner.common import in_israel
           UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
-          import requests
-          for u in ["https://www.justt.ai/careers","https://justt.ai/careers","https://www.tymely.ai/careers","https://tymely.ai/careers","https://www.r2.co/careers","https://r2.co/careers","https://habana.ai/careers/"]:
+          t = requests.get("https://justt.ai/careers/", headers=UA, timeout=20).text
+          print("JUSTT", re.findall(r"[0-9A-F]{2}\.[0-9A-F]{3}", t)[:5], re.findall(r"token[\"'=:\s]+([0-9A-F]{20,})", t)[:3], re.findall(r"comeet\.co[^\"'\s<>]{0,120}", t)[:6])
+          t = requests.get("https://r2.co/", headers=UA, timeout=20).text
+          print("R2", re.findall(r"[\w-]+\.bamboohr\.com[^\"'\s<>]{0,60}", t)[:5])
+          for s in ["r2","r2co","r2financial"]:
               try:
-                  r = requests.get(u, headers=UA, timeout=20); t = r.text
-                  hits = sorted(set(re.findall(r"(?:comeet|greenhouse|ashbyhq|lever\.co|workable|bamboohr|breezy|myworkdayjobs|smartrecruiters|hibob)[^\"'\s<>]{0,100}", t)))[:8]
-                  print("PAGE", u, r.status_code, r.url, hits, re.findall(r"comeetvar[^;]{0,200}", t)[:1])
-              except Exception as e: print("PAGE", u, e)
-          for slug in ["intel|wd1|External"]:
-              try:
-                  js = ats.FETCHERS["workday"](slug, "Intel") if "workday" in ats.FETCHERS else None
-                  print("INTEL", None if js is None else len(js), [ (j.title,j.location) for j in (js or []) if "habana" in (j.title+j.description).lower()][:5])
-              except Exception as e: print("INTEL", e)
+                  js = ats.FETCHERS["bamboohr"](s, "R2"); print("R2B", s, None if js is None else len(js), [(j.title, j.location) for j in (js or [])][:6])
+              except Exception as e: print("R2B", s, e)
+          js = ats.FETCHERS["comeet_api"]("28.009|82930F628CD28CD8291052082941484971", "Tymely"); print("TYM", len(js or []), [(j.title,j.location) for j in js or []][:6])
+          for q in ["Habana Labs", "Justt", "R2"]:
+              js = linkedin.search(q, hours=24*14, pages=1); print("LI", q, [(j.title, j.company) for j in js if q.split()[0].lower() in j.company.lower()][:5])
           PY
