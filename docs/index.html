@@ -275,8 +275,10 @@ const openedTag = (j) => opened[j.id]
   : `<span class="tag unopened" data-toggle="${j.id}" title="לחיצה תסמן כנכנסתי">לא נכנסתי</span>`;
 // A label on a company (e.g. a contact there) shows on all its jobs and syncs with the marks.
 const labelKey = (company) => "label:" + (company || "").trim().toLowerCase().slice(0, 56);
+let defaultLabels = {};  // data/labels.json: built-in labels by lower-case company name; a label set on the site wins
+const labelOf = (company) => marks[labelKey(company)] || defaultLabels[(company || "").trim().toLowerCase()] || "";
 const labelTag = (j) => {
-  const t = marks[labelKey(j.company)];
+  const t = labelOf(j.company);
   return t ? `<span class="tag label" data-label="${esc(j.company)}" title="תווית לכל המשרות של ${esc(j.company)} · לחיצה לעריכה">👤 ${esc(t)}</span>`
            : `<span class="tag addlabel" data-label="${esc(j.company)}" title="הוסף תווית לכל המשרות של ${esc(j.company)}">🏷️</span>`;
 };
@@ -375,7 +377,7 @@ function render() {
   });
   $("list").querySelectorAll("[data-label]").forEach(t => t.onclick = () => {
     const company = t.dataset.label, k = labelKey(company);
-    const v = prompt(`תווית לכל המשרות של ${company} (ריק = מחיקה):`, marks[k] || "");
+    const v = prompt(`תווית לכל המשרות של ${company} (ריק = מחיקה):`, labelOf(company));
     if (v === null) return;
     const text = v.trim().slice(0, 80);
     text ? (marks[k] = text) : delete marks[k];
@@ -641,6 +643,10 @@ function loadJobs() {
 loadJobs();
 // a tab left open (common on phones) picks up new scans when it comes back into view
 document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - loadedAt > 60000) loadJobs(); });
+fetch("data/labels.json", { cache: "no-store" })
+  .then(r => r.ok ? r.json() : {})
+  .then(l => { defaultLabels = l || {}; if (data.jobs.length) render(); })
+  .catch(() => {});
 fetch("data/archive.json", { cache: "no-store" })
   .then(r => r.ok ? r.json() : {})
   .then(a => { archive = a || {}; if (data.jobs.length) { indexMarks(); render(); } })
