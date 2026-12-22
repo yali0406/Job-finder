@@ -1,0 +1,39 @@
+name: probe
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import re
+          from scanner.sources import ats
+          from scanner.common import get, in_israel
+          tries = [("walkme","lever","walkme"),("tipalti","greenhouse","tipaltisolutions"),("plainid","comeet","plainid/C4.00C"),("crazylabs","comeet","crazylabs/32.00E")]
+          for n in ["justt","tymely","r2","r2financial","r2fintech"]:
+              for k in ["greenhouse","ashby","lever","workable","comeet"]:
+                  if k != "comeet": tries.append((n,k,n))
+          for name, k, slug in tries:
+              try: js = ats.FETCHERS[k](slug, name)
+              except Exception as e: js = None
+              if js: print("OK", name, k, slug, len(js), sum(in_israel(j.location) for j in js), [j.title for j in js if in_israel(j.location)][:3])
+          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+          import requests
+          for u in ["https://www.justt.ai/careers","https://justt.ai/careers","https://www.tymely.ai/careers","https://tymely.ai/careers","https://www.r2.co/careers","https://r2.co/careers","https://habana.ai/careers/"]:
+              try:
+                  r = requests.get(u, headers=UA, timeout=20); t = r.text
+                  hits = sorted(set(re.findall(r"(?:comeet|greenhouse|ashbyhq|lever\.co|workable|bamboohr|breezy|myworkdayjobs|smartrecruiters|hibob)[^\"'\s<>]{0,100}", t)))[:8]
+                  print("PAGE", u, r.status_code, r.url, hits, re.findall(r"comeetvar[^;]{0,200}", t)[:1])
+              except Exception as e: print("PAGE", u, e)
+          for slug in ["intel|wd1|External"]:
+              try:
+                  js = ats.FETCHERS["workday"](slug, "Intel") if "workday" in ats.FETCHERS else None
+                  print("INTEL", None if js is None else len(js), [ (j.title,j.location) for j in (js or []) if "habana" in (j.title+j.description).lower()][:5])
+              except Exception as e: print("INTEL", e)
+          PY
