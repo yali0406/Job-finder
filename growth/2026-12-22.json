@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-22",
+ "checked": 1543,
+ "qualified": 1,
+ "added": [
+  {
+   "name": "Credo",
+   "ats": "ashby",
+   "slug": "credo",
+   "israel_jobs": 10,
+   "remote_jobs": 0,
+   "titles": [
+    "Product Configuration Engineer",
+    "Senior Buyer",
+    "Senior Material Buyer",
+    "Senior Infrastructure Engineer",
+    "IT Specialist",
+    "Quality Manager",
+    "Silicon Photonics Technical Program Manager",
+    "Assistant Controller"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 6,
+ "generated": "2026-12-22T04:46:04+00:00"
+}
