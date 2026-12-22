@@ -1,0 +1,23 @@
+name: probe
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import re, json, urllib.request
+          UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
+          def get(u):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20); return r.status, r.read().decode("utf-8", "replace")
+              except Exception as e: return str(e), ""
+          for u in ["https://www.enso.ai/careers", "https://enso.ai/careers"]:
+              st, t = get(u); print("PAGE", u, st, len(t))
+              for m in sorted(set(re.findall(r"(?:comeet|greenhouse|ashbyhq|lever\.co|workable|bamboohr|breezy|recruitee|smartrecruiters|teamtailor|hibob|careers-page)[^\"'\s<>]{0,120}", t)))[:30]: print("HIT", m)
+              for m in sorted(set(re.findall(r'href="([^"]+)"', t)))[:80]: print("HREF", m)
+          for u in ["https://api.ashbyhq.com/posting-api/job-board/enso", "https://boards-api.greenhouse.io/v1/boards/enso/jobs", "https://api.lever.co/v0/postings/enso?mode=json", "https://apply.workable.com/api/v1/widget/accounts/enso", "https://api.ashbyhq.com/posting-api/job-board/enso.ai"]:
+              st, t = get(u); print("API", u, st, t[:400].replace("\n", " "))
+          PY
