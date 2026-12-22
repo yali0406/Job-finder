@@ -1,28 +1,4 @@
 {
- "972ba0c72486a3c1": {
-  "title": "Fraud Operations Specialist",
-  "company": "ONE ZERO BANK",
-  "reason": "3+ years",
-  "at": "2026-11-22T18:17:25+00:00"
- },
- "32f43b6778ed85a9": {
-  "title": "GRC Operations Specialist",
-  "company": "Fireblocks",
-  "reason": "3+ years",
-  "at": "2026-11-22T18:17:25+00:00"
- },
- "926ae15d427d5f64": {
-  "title": "AMER Data Analyst - Sales Strategy and Operations",
-  "company": "Stripe",
-  "reason": "5+ years",
-  "at": "2026-11-22T19:17:19+00:00"
- },
- "c78cc45c743bd0e3": {
-  "title": "Junior Infrastructure Engineer – Storage & Virtualization",
-  "company": "Final",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-22T19:17:19+00:00"
- },
  "e5c9bb515eafc63f": {
   "title": "Business Development Rep, Enterprise, DACH",
   "company": "Fivetran (Census)",
@@ -12484,5 +12460,17 @@
   "company": "Applied Materials - Israel",
   "reason": "3+ years",
   "at": "2026-12-22T18:17:21+00:00"
+ },
+ "e716b7f31961aab1": {
+  "title": "Technical Project Manager",
+  "company": "Comm-IT",
+  "reason": "3+ years",
+  "at": "2026-12-22T19:17:23+00:00"
+ },
+ "8eb029db82920ba8": {
+  "title": "Product Analyst",
+  "company": "Justt",
+  "reason": "3+ years",
+  "at": "2026-12-22T19:17:23+00:00"
  }
 }
