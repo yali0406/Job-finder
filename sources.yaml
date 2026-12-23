@@ -229,6 +229,7 @@ companies:
   - Nuvei
   - {name: "Rapyd", ats: comeet, slug: "rapyd/73.00E"}
   - {name: "Tipalti", ats: greenhouse, slug: "tipaltisolutions"}
+  - {name: "Airwallex", ats: ashby, slug: "airwallex"}
   - Melio
   - {name: "Papaya Global", ats: comeet, slug: "papayaglobal/16.005"}
   - Pagaya
