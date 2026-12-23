@@ -1,10 +1,4 @@
 {
- "bd87efe6d784e4d4": {
-  "title": "Incident Response Analyst",
-  "company": "Perception Point",
-  "reason": "3+ years",
-  "at": "2026-11-23T05:17:15+00:00"
- },
  "293393171c8abf2e": {
   "title": "International People Ops Analyst, Benefits",
   "company": "Cribl",
@@ -12502,5 +12496,11 @@
   "company": "INCRMNTAL",
   "reason": "duplicate of another listing",
   "at": "2026-12-23T04:17:23+00:00"
+ },
+ "dcd59430449d4c19": {
+  "title": "DevSecOps Engineering Specialist - Intelligent Operations (5-12 yrs.)",
+  "company": "SAP Labs Israel",
+  "reason": "5+ years",
+  "at": "2026-12-23T05:17:34+00:00"
  }
 }
