@@ -368,12 +368,14 @@ def _careers_page(slug, company):
 
 def _careers_links(slug, company):
     """Careers pages whose job cards are links one level below the page (e.g. /careers/<role>) with the
-    title split across tags: slug is the page URL, and each title is read from the job's own page."""
+    title split across tags: slug is the page URL (or "URL|/path" when the roles sit under /path),
+    and each title is read from the job's own page."""
     from urllib.parse import urlparse
+    slug, _, prefix = slug.partition("|")  # "page|/positions" when the role pages sit under another path
     r = get(slug)
     if not r or r.status_code != 200:
         return None
-    base = urlparse(r.url).path.rstrip("/")
+    base = (prefix or urlparse(r.url).path).rstrip("/")
     jobs = []
     for href in dict.fromkeys(re.findall(r'href="([^"#?]+)"', r.text)):
         url = requests.compat.urljoin(r.url, _unescape(href))

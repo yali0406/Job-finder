@@ -14,8 +14,8 @@ jobs:
           python - <<'PY'
           import re, requests
           from scanner.sources import ats
-          for k in ["careers_page", "careers_links"]:
-              js = ats.FETCHERS[k]("https://www.aryon.security/careers", "Aryon Security")
+          for k in ["careers_links"]:
+              js = ats.FETCHERS[k]("https://www.aryon.security/careers|/positions", "Aryon Security")
               print("F", k, None if js is None else [(j.title, j.location, j.url) for j in js])
           UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
           r = requests.get("https://www.aryon.security/careers", headers=UA, timeout=20); t = r.text

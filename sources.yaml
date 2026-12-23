@@ -981,7 +981,7 @@ startups:
   - {name: "Sweet Security", ats: greenhouse, slug: "sweetsecurity"}
   # added 2026-12-17 from a LinkedIn startup-jobs post
   - {name: "Ora", ats: ashby, slug: "ora"}
-  - {name: "Aryon Security", ats: careers_page, slug: "https://www.aryon.security/careers"}
+  - {name: "Aryon Security", ats: careers_links, slug: "https://www.aryon.security/careers|/positions"}
   - Airis Labs   # no public job board found; auto-detected on the next scan
   - {name: "Cycle", ats: careers_page, slug: "https://cycle-ai.com/"}   # no jobs page yet; Cycle Israel Ltd
   # portfolio companies of Battery Ventures and N47 (both in Sarona) not already scanned
