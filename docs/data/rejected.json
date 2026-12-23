@@ -1,118 +1,4 @@
 {
- "a88c74911ee3bc47": {
-  "title": "Operations Manager, Oasis",
-  "company": "Mixtiles",
-  "reason": "3+ years",
-  "at": "2026-11-23T09:17:27+00:00"
- },
- "bf47677151ba3948": {
-  "title": "Data Analyst",
-  "company": "Ezmatch -איזימץ' התאמות כרטיסי אשראי",
-  "reason": "5+ years",
-  "at": "2026-11-23T09:17:27+00:00"
- },
- "b07da35a8597955c": {
-  "title": "Marketing Automation Systems Analyst",
-  "company": "SQLink Group",
-  "reason": "3+ years",
-  "at": "2026-11-23T09:17:27+00:00"
- },
- "9e7eb857d26daf93": {
-  "title": "System Analyst CRM",
-  "company": "Nogamy",
-  "reason": "5+ years",
-  "at": "2026-11-23T09:17:27+00:00"
- },
- "b80f59faae5a91d0": {
-  "title": "Data Analyst",
-  "company": "Dialog",
-  "reason": "3+ years",
-  "at": "2026-11-23T09:17:27+00:00"
- },
- "c00baf1e8bb8237d": {
-  "title": "Business Analyst (f/m/d) for Delos Cloud – Business Intelligence",
-  "company": "SAP Labs Israel",
-  "reason": "3+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "1c1f8f7d3224dc7e": {
-  "title": "Data Systems Analyst | Data Engineering, BI & DWH",
-  "company": "Log-On Software",
-  "reason": "4+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "ed186f936f07ecf8": {
-  "title": "Project Infrastructure & Operations Manager",
-  "company": "IAI - Israel Aerospace Industries",
-  "reason": "5+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "187abd9e07e1ae63": {
-  "title": "AI Business & Product Project Manager",
-  "company": "Matrix",
-  "reason": "3+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "7edb2ad395c6ebc3": {
-  "title": "Supply Chain Analyst",
-  "company": "Intel",
-  "reason": "5+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "590e76327ebc6697": {
-  "title": "Supply Chain Analyst",
-  "company": "Intel",
-  "reason": "5+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "f32ffcf92fa4247c": {
-  "title": "Platform Engineer",
-  "company": "Stealth Startup",
-  "reason": "5+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "822a9896c3b48a00": {
-  "title": "Technical Product Manager",
-  "company": "Rounds",
-  "reason": "5+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "be3e657cfca74163": {
-  "title": "Strategic Marketing & Business Development Manager",
-  "company": "Cust2Mate - A2Z (NASDAQ: AZ)",
-  "reason": "7+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "1a8f4a5d35703a22": {
-  "title": "DevOps Engineer",
-  "company": "Medulla",
-  "reason": "4+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "d37b49eba50a8ca1": {
-  "title": "Antenna Project Manager",
-  "company": "IAI - Israel Aerospace Industries",
-  "reason": "5+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "f8dcd3123d1ab4e3": {
-  "title": "Airborne Systems Development Project Manager",
-  "company": "IAI - Israel Aerospace Industries",
-  "reason": "3+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "9de5e003f4a44ba6": {
-  "title": "Devsecops Engineer",
-  "company": "Dialog",
-  "reason": "5+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
- "54302d239f8b6cf3": {
-  "title": "Airborne Weapons Project Manager",
-  "company": "IAI - Israel Aerospace Industries",
-  "reason": "5+ years",
-  "at": "2026-11-23T10:17:16+00:00"
- },
  "862d868997964c3c": {
   "title": "Application Engineer - Intelligent Operations (T4) (f/m/d)",
   "company": "SAP Labs Israel",
@@ -12478,5 +12364,59 @@
   "company": "ONE datAI",
   "reason": "3+ years",
   "at": "2026-12-23T09:17:18+00:00"
+ },
+ "16ee243b346efe5b": {
+  "title": "US ADAS/AD Business Development Manager - Relocation to Detroit",
+  "company": "Mobileye",
+  "reason": "5+ years",
+  "at": "2026-12-23T10:17:18+00:00"
+ },
+ "b9c408d403b5d2a3": {
+  "title": "Implementation Engineer",
+  "company": "TailorMed",
+  "reason": "4+ years",
+  "at": "2026-12-23T10:17:18+00:00"
+ },
+ "aa8735b757116396": {
+  "title": "Security Product Manager",
+  "company": "RADCOM",
+  "reason": "5+ years",
+  "at": "2026-12-23T10:17:18+00:00"
+ },
+ "6ddd03648651e86c": {
+  "title": "Business Project Manager - Maternity Leave",
+  "company": "max מקס",
+  "reason": "3+ years",
+  "at": "2026-12-23T10:17:18+00:00"
+ },
+ "ca4d1165db429d17": {
+  "title": "Project Manager & Business Systems Analyst",
+  "company": "Extreme",
+  "reason": "5+ years",
+  "at": "2026-12-23T10:17:18+00:00"
+ },
+ "4db4fd1ad7815f4d": {
+  "title": "Project Manager & Business Systems Analyst",
+  "company": "abra",
+  "reason": "5+ years",
+  "at": "2026-12-23T10:17:18+00:00"
+ },
+ "0f1d34b2b1b41f40": {
+  "title": "BI System Analyst",
+  "company": "Shavit Software",
+  "reason": "3+ years",
+  "at": "2026-12-23T10:17:18+00:00"
+ },
+ "3df234eaca0208ef": {
+  "title": "Production Engineer (975747)",
+  "company": "SpearUAV",
+  "reason": "3+ years",
+  "at": "2026-12-23T10:17:18+00:00"
+ },
+ "7b6941eebe0a7b9a": {
+  "title": "Technical Project Manager- AV",
+  "company": "Mobileye",
+  "reason": "5+ years",
+  "at": "2026-12-23T10:17:18+00:00"
  }
 }
