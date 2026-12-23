@@ -1,16 +1,4 @@
 {
- "83fcaf9c1ff947ab": {
-  "title": "Operations Manager",
-  "company": "Syd Life AI",
-  "reason": "3+ years",
-  "at": "2026-11-23T04:17:18+00:00"
- },
- "f999a2436efeafa6": {
-  "title": "Project Manager: Center for Renewable Energy and Circular Economy in Agriculture",
-  "company": "MIGAL Galilee Research Institute",
-  "reason": "3+ years",
-  "at": "2026-11-23T04:17:18+00:00"
- },
  "bd87efe6d784e4d4": {
   "title": "Incident Response Analyst",
   "company": "Perception Point",
@@ -12478,5 +12466,41 @@
   "company": "Yodo1",
   "reason": "3+ years",
   "at": "2026-12-22T21:17:22+00:00"
+ },
+ "e6976580bceee4d0": {
+  "title": "Business Development Manager - AdTech",
+  "company": "Yodo1",
+  "reason": "3+ years",
+  "at": "2026-12-23T04:17:23+00:00"
+ },
+ "5fcf9b943fc8ecc9": {
+  "title": "Specialist, Financial & Operations Accounting - WWF International",
+  "company": "WWF International",
+  "reason": "5+ years",
+  "at": "2026-12-23T04:17:23+00:00"
+ },
+ "e1666ce0bcd83337": {
+  "title": "Engineering Program Manager",
+  "company": "Cisco",
+  "reason": "5+ years",
+  "at": "2026-12-23T04:17:23+00:00"
+ },
+ "076496e391f1675c": {
+  "title": "Technical Project Manager",
+  "company": "Commit",
+  "reason": "3+ years",
+  "at": "2026-12-23T04:17:23+00:00"
+ },
+ "1bb74155582b63fd": {
+  "title": "Business Intelligence Developer",
+  "company": "ONE datAI",
+  "reason": "3+ years",
+  "at": "2026-12-23T04:17:23+00:00"
+ },
+ "00b413c0f0988c92": {
+  "title": "integration specialist",
+  "company": "INCRMNTAL",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-23T04:17:23+00:00"
  }
 }
