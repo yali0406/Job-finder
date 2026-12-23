@@ -2414,5 +2414,37 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-22"
+ },
+ {
+  "name": "Candex",
+  "ats": "ashby",
+  "slug": "candex",
+  "sector": "fintech",
+  "remote_only": false,
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Blaise",
+  "ats": "ashby",
+  "slug": "blaise",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-23"
+ },
+ {
+  "name": "BrainPOP",
+  "ats": "greenhouse",
+  "slug": "brainpop",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-23"
+ },
+ {
+  "name": "MetalBear",
+  "ats": "comeet",
+  "slug": "metalbear-co/8A.002",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-23"
  }
 ]

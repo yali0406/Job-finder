@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-23",
+ "checked": 1613,
+ "qualified": 4,
+ "added": [
+  {
+   "name": "Candex",
+   "ats": "ashby",
+   "slug": "candex",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Product Manager ",
+    "Customer Support Specialist - Italian Speaker",
+    "GRC Analyst"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Blaise",
+   "ats": "ashby",
+   "slug": "blaise",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior Backend Engineer",
+    "Business Operations Manager"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "BrainPOP",
+   "ats": "greenhouse",
+   "slug": "brainpop",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    " Senior Full Stack Developer"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "MetalBear",
+   "ats": "comeet",
+   "slug": "metalbear-co/8A.002",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Customer Success Manager"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 6,
+ "generated": "2026-12-23T04:46:25+00:00"
+}
