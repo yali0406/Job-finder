@@ -385,7 +385,7 @@ def _careers_links(slug, company):
         title = _page_title(url)
         if not title or not (4 < len(title) < 120):
             continue
-        title = re.split(r"\s+[|·–-]\s+", title)[0].strip()
+        title = re.split(r"\s+[|·]\s+", title)[0].strip()  # "Role | Company" page titles; keep "Role - US East"
         jobs.append(Job(title=title, company=company, url=url, location="Israel", source="careers_page"))
     return jobs
 
