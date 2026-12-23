@@ -1,0 +1,25 @@
+name: probe
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import re, requests
+          from scanner.sources import ats
+          for k in ["careers_page", "careers_links"]:
+              js = ats.FETCHERS[k]("https://www.aryon.security/careers", "Aryon Security")
+              print("F", k, None if js is None else [(j.title, j.location, j.url) for j in js])
+          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+          r = requests.get("https://www.aryon.security/careers", headers=UA, timeout=20); t = r.text
+          print("PAGE", r.status_code, r.url, len(t))
+          print("HITS", sorted(set(re.findall(r"(?:comeet|greenhouse|ashbyhq|lever\.co|workable|bamboohr|breezy|hibob|smartrecruiters)[^\"'\s<>]{0,120}", t)))[:10], re.findall(r'"company-uid":\s*"[^"]+"|"token":\s*"[^"]+"', t)[:2])
+          print("HREF", sorted(set(re.findall(r'href="([^"]+)"', t)))[:60])
+          PY
