@@ -1,28 +1,4 @@
 {
- "8c68d47bafaed3b5": {
-  "title": "Algorithm Developer",
-  "company": "Zipher",
-  "reason": "startup role, weak fit (15)",
-  "at": "2026-11-23T18:17:14+00:00"
- },
- "46dab2c9a1b9a165": {
-  "title": "Product Designer",
-  "company": "Zipher",
-  "reason": "startup role, weak fit (8)",
-  "at": "2026-11-23T18:17:14+00:00"
- },
- "788b8111274c2f95": {
-  "title": "Technical Support Engineer",
-  "company": "Zipher",
-  "reason": "3+ years",
-  "at": "2026-11-23T18:17:14+00:00"
- },
- "f23a22ed96da5626": {
-  "title": "DevOps Development Engineer",
-  "company": "Applied Materials - Israel",
-  "reason": "3+ years",
-  "at": "2026-11-23T18:17:14+00:00"
- },
  "1f4c9742ead38b87": {
   "title": "Manager, Payments & Reconciliation",
   "company": "Maven Clinic",
@@ -12508,5 +12484,17 @@
   "company": "Chamelio",
   "reason": "3+ years",
   "at": "2026-12-23T17:17:19+00:00"
+ },
+ "990ccc3295ffa27f": {
+  "title": "Program Manager",
+  "company": "DRS RADA Technologies",
+  "reason": "4+ years",
+  "at": "2026-12-23T18:17:22+00:00"
+ },
+ "33bcf9aa37399c41": {
+  "title": "Product Manager",
+  "company": "Linx Security",
+  "reason": "3+ years",
+  "at": "2026-12-23T18:17:22+00:00"
  }
 }
