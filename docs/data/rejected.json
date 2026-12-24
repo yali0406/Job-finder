@@ -1,40 +1,4 @@
 {
- "d72aa2970f4eec6c": {
-  "title": "Regulatory Compliance Program Manager",
-  "company": "Playtech",
-  "reason": "5+ years",
-  "at": "2026-11-24T09:17:15+00:00"
- },
- "371086c5d190472a": {
-  "title": "Technical Program Manager",
-  "company": "Nova Ltd.",
-  "reason": "4+ years",
-  "at": "2026-11-24T09:17:15+00:00"
- },
- "03bdf1380b3f802c": {
-  "title": "DevOps Expert",
-  "company": "IAI - Israel Aerospace Industries",
-  "reason": "4+ years",
-  "at": "2026-11-24T09:17:15+00:00"
- },
- "adb078ee69576ff1": {
-  "title": "Project Manager",
-  "company": "IAI - Israel Aerospace Industries",
-  "reason": "5+ years",
-  "at": "2026-11-24T09:17:15+00:00"
- },
- "e3614fcce9924277": {
-  "title": "AI Product Manager- 2626",
-  "company": "Shabak - Israeli Security Agency - Career",
-  "reason": "3+ years",
-  "at": "2026-11-24T09:17:15+00:00"
- },
- "a840bd6bd35eb0d0": {
-  "title": "Project Manager",
-  "company": "Baya Zicon",
-  "reason": "3+ years",
-  "at": "2026-11-24T09:17:15+00:00"
- },
  "cdca370d741a8c30": {
   "title": "Product Manager",
   "company": "Okoora",
@@ -12508,5 +12472,41 @@
   "company": "Altshuler Shaham",
   "reason": "3+ years",
   "at": "2026-12-24T08:17:22+00:00"
+ },
+ "cb3c59c0d5af95d4": {
+  "title": "Client Program Manager",
+  "company": "Frame Security",
+  "reason": "4+ years",
+  "at": "2026-12-24T09:17:23+00:00"
+ },
+ "703b9184b8d7787d": {
+  "title": "Quality Manager",
+  "company": "Regulus",
+  "reason": "startup role, weak fit (8)",
+  "at": "2026-12-24T09:17:23+00:00"
+ },
+ "96455a67256e771d": {
+  "title": "Technical Project Manager & System Analyst 22391",
+  "company": "Logica-IT",
+  "reason": "3+ years",
+  "at": "2026-12-24T09:17:23+00:00"
+ },
+ "0208fbcf77551904": {
+  "title": "QA Engineer & Production Support 198801",
+  "company": "Altshuler Shaham",
+  "reason": "3+ years",
+  "at": "2026-12-24T09:17:23+00:00"
+ },
+ "def8287c074223e4": {
+  "title": "Project Manager & Operation- CISO Office",
+  "company": "Checkmarx",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-24T09:17:23+00:00"
+ },
+ "76d3f315734b79dc": {
+  "title": "Data Analyst",
+  "company": "Global-e",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-24T09:17:23+00:00"
  }
 }
