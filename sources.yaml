@@ -67,6 +67,7 @@ linkedin_queries:
   - Airis Labs
   - Hush Security
   - Euno
+  - Radiant Security
   - DevOps Engineer
   - Junior DevOps
   - Cloud Engineer
@@ -986,7 +987,6 @@ startups:
   - {name: "Cycle", ats: careers_page, slug: "https://cycle-ai.com/"}   # no jobs page yet; Cycle Israel Ltd
   # portfolio companies of Battery Ventures and N47 (both in Sarona) not already scanned
   - {name: "Tenzai", ats: careers_page, slug: "https://www.tenzai.com/careers"}   # Battery
-  - {name: "Radiant Security", ats: greenhouse, slug: "radiantsecurity"}   # N47
   - {name: "Xpend Marketing", ats: json_api, slug: "https://www.xpendmarketing.com/api/jobs|https://www.xpendmarketing.com/careers/{id}"}
 
 # Remote-first companies abroad: only their fully remote jobs are kept, and only when the location
