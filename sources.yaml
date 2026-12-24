@@ -131,6 +131,7 @@ linkedin_queries:
   - "Limy AI"
   - "Charm Security"
   - "Atera"  # its Comeet board sits behind a bot block
+  - "Spinomenal"  # its careers site blocks automated visits
   # big employers whose own career sites can't be read from here (checked 22.12: LinkedIn lists their Israel jobs)
   - "Google"
   - "Microsoft"
