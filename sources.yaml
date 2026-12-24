@@ -132,6 +132,9 @@ linkedin_queries:
   - "Charm Security"
   - "Atera"  # its Comeet board sits behind a bot block
   - "Spinomenal"  # its careers site blocks automated visits
+  # companies still in stealth post on LinkedIn as "Stealth Startup" / "Stealth Mode"
+  - "stealth startup"
+  - "stealth mode"
   # big employers whose own career sites can't be read from here (checked 22.12: LinkedIn lists their Israel jobs)
   - "Google"
   - "Microsoft"
@@ -956,6 +959,7 @@ startups:
   - {name: "Chamelio", ats: ashby, slug: "chamelio"}
   - {name: "Novee Security", ats: comeet_api, slug: "AA.008|AA84A983FF0002AA01FF8155035483FF0"}
   - {name: "Team8 (stealth startups)", ats: comeet, slug: "team8/61.003"}
+  - {name: "Stealth DTC digital health (Ra'anana)", ats: ashby, slug: "stealth2026"}
   - {name: "ShieldFC", ats: comeet, slug: "shieldfc/A5.00E"}
   - {name: "Ask-AI", ats: comeet, slug: "askai/1A.00C"}
   - {name: "Clover Security", ats: comeet, slug: "clover_security/7A.00A"}
