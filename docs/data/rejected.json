@@ -1,22 +1,4 @@
 {
- "66e56470ee146e4c": {
-  "title": "Program Manager, Marketing",
-  "company": "Port",
-  "reason": "4+ years",
-  "at": "2026-11-24T15:17:32+00:00"
- },
- "b5cdcd4c0ed2f39b": {
-  "title": "FPGA HW Design Engineer",
-  "company": "Regulus",
-  "reason": "startup role, weak fit (5)",
-  "at": "2026-11-24T15:17:32+00:00"
- },
- "203cdf6f5e82521f": {
-  "title": "Global HR Operations Manager (C&B, HRIS, Analytics)",
-  "company": "Bringg",
-  "reason": "5+ years",
-  "at": "2026-11-24T15:17:32+00:00"
- },
  "5b4217e1ce8fbebf": {
   "title": "Partner Enablement & Operations Manager ",
   "company": "Riskified",
@@ -12688,5 +12670,65 @@
   "company": "Confidential",
   "reason": "5+ years",
   "at": "2026-12-24T14:17:19+00:00"
+ },
+ "f25b79eb1747421e": {
+  "title": "Logistics and Compliance Specialist",
+  "company": "Regulus",
+  "reason": "3+ years",
+  "at": "2026-12-24T15:17:36+00:00"
+ },
+ "1724cd75a838f24a": {
+  "title": "NPI engineer",
+  "company": "Regulus",
+  "reason": "startup role, weak fit (8)",
+  "at": "2026-12-24T15:17:36+00:00"
+ },
+ "2ef6f9d681793020": {
+  "title": "Product Manager",
+  "company": "Base",
+  "reason": "3+ years",
+  "at": "2026-12-24T15:17:36+00:00"
+ },
+ "6da22f62bbbf3232": {
+  "title": "Product Operations Manager",
+  "company": "Varonis",
+  "reason": "4+ years",
+  "at": "2026-12-24T15:17:36+00:00"
+ },
+ "083ffe6145f5668c": {
+  "title": "Technical Project Manager - 26492",
+  "company": "comblack",
+  "reason": "3+ years",
+  "at": "2026-12-24T15:17:36+00:00"
+ },
+ "928801449a945f5d": {
+  "title": "Salesforce Systems Analyst - 26493",
+  "company": "comblack",
+  "reason": "5+ years",
+  "at": "2026-12-24T15:17:36+00:00"
+ },
+ "808185fc202354e1": {
+  "title": "Integration Engineer - 25948",
+  "company": "comblack",
+  "reason": "4+ years",
+  "at": "2026-12-24T15:17:36+00:00"
+ },
+ "d6b3a37123d658eb": {
+  "title": "מנהל פרויקטים טכנולוגים ומנתח מערכות",
+  "company": "ONE Technologies",
+  "reason": "3+ years",
+  "at": "2026-12-24T15:17:36+00:00"
+ },
+ "2cc1b29cb6244d2c": {
+  "title": "BI Developer- Qlik Sense",
+  "company": "ONE datAI",
+  "reason": "3+ years",
+  "at": "2026-12-24T15:17:36+00:00"
+ },
+ "a33a0b16c1066fb8": {
+  "title": "PMO - 26490",
+  "company": "comblack",
+  "reason": "3+ years",
+  "at": "2026-12-24T15:17:36+00:00"
  }
 }
