@@ -47,11 +47,11 @@ linkedin_queries:
   - 365Scores
   - Bigabid
   - BrandShield
-  - {name: "Geckos Games", ats: linkedin_links, slug: "https://www.geckos-games.com/"}
+  - Geckos Games
   - FTX Games
   - We Create Stuff
   - Gavra Games
-  - {name: "TabTale", ats: comeet_api, slug: "32.00E|23E8F811F0B360FB20142E8F8142E"}
+  - TabTale
   - Pazu Games
   - Bengigi
   - Kooply
@@ -60,9 +60,9 @@ linkedin_queries:
   - Tilting Point Tel Aviv
   - Jelly Button Games
   - WSC Sports
-  - {name: "Pixellot", ats: comeet_api, slug: "BA.00B|ABB4B1D4062203155D855D8203155D815762031"}
+  - Pixellot
   - Anyclip
-  - {name: "Glassbox", ats: greenhouse, slug: "glassboxltd"}
+  - Glassbox
   - Trax Retail
   - Airis Labs
   - Hush Security
@@ -472,7 +472,7 @@ companies:
   - {name: "365Scores", careers: "https://www.365scores.com/careers"}
   - {name: "Minute Media", careers: "https://www.minutemedia.com/careers"}
   - {name: "WSC Sports", careers: "https://wsc-sports.com/careers/"}
-  - {name: "Pixellot", careers: "https://www.pixellot.tv/careers/"}
+  - {name: "Pixellot", ats: comeet_api, slug: "BA.00B|ABB4B1D4062203155D855D8203155D815762031"}
   - {name: "Ex.co", ats: comeet_api, slug: "F0.005|F53D41EA5BE5BE89D1EA2DF7A8F5"}
   - Yango
   - {name: "SciPlay", ats: workday, slug: "lnw|wd5|SciPlayExternalCareersSite"}
@@ -482,7 +482,7 @@ companies:
   - {name: "Digital Turbine", ats: workday, slug: "digitalturbine|wd501|Digital_Turbine_External_Careers"}
   - Singular
   - {name: "Anyclip", careers: "https://anyclip.com/careers/"}
-  - {name: "Glassbox", careers: "https://www.glassbox.com/careers/"}
+  - {name: "Glassbox", ats: greenhouse, slug: "glassboxltd"}
   - {name: "Madlan", careers: "https://www.madlan.co.il/careers"}
   - Homie
   - {name: "Buyme", ats: comeet, slug: "buyme/B2.008"}
@@ -936,7 +936,7 @@ gaming:
   - FTX Games
   - We Create Stuff
   - Gavra Games
-  - TabTale
+  - {name: "TabTale", ats: comeet_api, slug: "32.00E|23E8F811F0B360FB20142E8F8142E"}
   - Pazu Games
   - Bengigi
   - Gliding Deer
