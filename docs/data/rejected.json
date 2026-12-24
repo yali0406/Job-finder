@@ -1,16 +1,4 @@
 {
- "0e0f645de96b7b5c": {
-  "title": "Construction Project Manager",
-  "company": "2link",
-  "reason": "3+ years",
-  "at": "2026-11-24T12:17:17+00:00"
- },
- "43c98ed879f4a44c": {
-  "title": "מומחה DevOps",
-  "company": "IAI - Israel Aerospace Industries",
-  "reason": "4+ years",
-  "at": "2026-11-24T12:17:17+00:00"
- },
  "ae9272fc55f125dc": {
   "title": "Platform Engineer (f/m/d) - Intelligent Operations",
   "company": "SAP Labs Israel",
@@ -12616,5 +12604,41 @@
   "company": "Matrix",
   "reason": "5+ years",
   "at": "2026-12-24T11:17:20+00:00"
+ },
+ "2aa02e50985da548": {
+  "title": "Compiler Engineer (Triton / LLVM / MLIR)",
+  "company": "Majestic Labs",
+  "reason": "startup role, weak fit (5)",
+  "at": "2026-12-24T12:17:21+00:00"
+ },
+ "11e21d950ca7e362": {
+  "title": "IT Project Manager and Systems Analyst (38554)",
+  "company": "מרטנס | Mertens – מקבוצת מלם תים",
+  "reason": "3+ years",
+  "at": "2026-12-24T12:17:21+00:00"
+ },
+ "a8b92d504d44ac1f": {
+  "title": "PMO (38553)",
+  "company": "מרטנס | Mertens – מקבוצת מלם תים",
+  "reason": "3+ years",
+  "at": "2026-12-24T12:17:21+00:00"
+ },
+ "1faee0060fd66322": {
+  "title": "Business Analyst -  Temporary for 3 months",
+  "company": "Papaya Global",
+  "reason": "5+ years",
+  "at": "2026-12-24T12:17:21+00:00"
+ },
+ "08db9eac5fba3443": {
+  "title": "BI Systems Analyst  (38559)",
+  "company": "מרטנס | Mertens – מקבוצת מלם תים",
+  "reason": "3+ years",
+  "at": "2026-12-24T12:17:21+00:00"
+ },
+ "41aa9e00701159cf": {
+  "title": "Dynamics CRM Systems Analyst (38352)",
+  "company": "מרטנס | Mertens – מקבוצת מלם תים",
+  "reason": "6+ years",
+  "at": "2026-12-24T12:17:21+00:00"
  }
 }
