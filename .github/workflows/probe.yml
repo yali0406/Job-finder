@@ -1,0 +1,39 @@
+name: probe
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import json, re, urllib.request
+          from scanner.sources import ats, linkedin
+          from scanner.common import in_israel
+          def ashby(s):
+              try:
+                  return json.load(urllib.request.urlopen(urllib.request.Request(f"https://api.ashbyhq.com/posting-api/job-board/{s}", headers={"User-Agent": "Mozilla/5.0 (job-finder)"}), timeout=20))
+              except Exception as e: return None
+          d = ashby("stealth2026")
+          if d:
+              print("ORG", json.dumps({k: v for k, v in d.items() if k != "jobs"})[:300])
+              for j in d["jobs"]:
+                  print("JOB", j["title"], "|", j.get("location"), "|", j["jobUrl"]); print("DESC", re.sub(r"\s+", " ", j.get("descriptionPlain", ""))[:1500])
+          names = ["stealth","stealth-startup","stealthstartup","stealth-mode","stealthmode","stealth2025","stealth-2026","stealth-israel","stealthisrael","stealthco","stealth-co","stealthai","stealth-ai","stealth1","stealth2","stealth3","stealthtlv","stealth-tlv","stealth-company","stealthcompany","stealth-security","stealthsecurity","stealth-fintech","stealthfintech"]
+          for s in names:
+              for k in ["ashby","greenhouse","lever","workable","comeet"]:
+                  if k == "comeet": continue
+                  try: js = ats.FETCHERS[k](s, s)
+                  except Exception: js = None
+                  if js: print("OK", k, s, len(js), sum(in_israel(j.location) for j in js), [(j.title, j.location) for j in js][:4])
+          seen = set()
+          for q in ["stealth startup", "stealth mode", "Stealth"]:
+              for j in linkedin.search(q, hours=24*7, pages=2):
+                  if "stealth" in j.company.lower() and j.url not in seen:
+                      seen.add(j.url); print("LI", q, "|", j.title, "|", j.company, "|", j.location)
+          PY
