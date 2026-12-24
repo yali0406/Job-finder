@@ -87,7 +87,7 @@ linkedin_queries:
   # startups without a public job board: found through their LinkedIn posts
   - "Corma"
   - "Ramon.Space"
-  - "Edelbyte"
+  - {name: "Edelbyte", ats: ashby, slug: "edelbyte"}
   - "Pluto Security"
   - "Bites"
   - "Dreeze"
@@ -132,6 +132,7 @@ linkedin_queries:
   - "Charm Security"
   - "Atera"  # its Comeet board sits behind a bot block
   - "Spinomenal"  # its careers site blocks automated visits
+  - "ShipIn Systems"  # its careers page loads the roles in the browser
   # companies still in stealth post on LinkedIn as "Stealth Startup" / "Stealth Mode"
   - "stealth startup"
   - "stealth mode"
@@ -868,7 +869,7 @@ companies:
   # raised recently (list from 2026-10): the careers page tells the scanner which job board they use
   - {name: Buildots, careers: "https://buildots.com/careers/"}
   - {name: Onyx Security, careers: "https://www.onyx.security/careers"}
-  - {name: groundcover, careers: "https://www.groundcover.com/careers"}
+  - {name: groundcover, ats: comeet_api, slug: "88.008|88833303BB81998222022202220044403330"}
   - {name: MIND, careers: "https://mind.io/careers"}
   - {name: Faye, careers: "https://www.withfaye.com/careers"}
   - {name: Guardio, careers: "https://guard.io/careers"}
