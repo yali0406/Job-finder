@@ -1,40 +1,4 @@
 {
- "997410e4e83d6cfc": {
-  "title": "SAP Program Manager - US Public Services Market Unit",
-  "company": "SAP Labs Israel",
-  "reason": "5+ years",
-  "at": "2026-11-24T18:17:29+00:00"
- },
- "5e0fbe90b522ebbd": {
-  "title": "Project Manager (m/f/d)",
-  "company": "Siemens Digital Industries Software",
-  "reason": "3+ years",
-  "at": "2026-11-24T18:17:29+00:00"
- },
- "286f8b915887ab43": {
-  "title": "אנליסט/ית ביקורת נתונים החלפה לחל\"ד",
-  "company": "PassportCard",
-  "reason": "duplicate of another listing",
-  "at": "2026-11-24T18:17:29+00:00"
- },
- "e44da223889bd704": {
-  "title": "Product Manager, Care Delivery",
-  "company": "Maven Clinic",
-  "reason": "3+ years",
-  "at": "2026-11-24T19:17:18+00:00"
- },
- "63a3c72efd87c89f": {
-  "title": "DevOps Engineer (Observability)",
-  "company": "Twilio",
-  "reason": "5+ years",
-  "at": "2026-11-24T19:17:18+00:00"
- },
- "7dec15965c8308e4": {
-  "title": "Infrastructure Engineer - AI Security Team",
-  "company": "Lenovo",
-  "reason": "3+ years",
-  "at": "2026-11-24T19:17:18+00:00"
- },
  "a61dd4b193b3da3a": {
   "title": "Program Manager, West Market Unit",
   "company": "SAP Labs Israel",
@@ -12706,5 +12670,29 @@
   "company": "Aworkado",
   "reason": "5+ years",
   "at": "2026-12-24T18:17:18+00:00"
+ },
+ "a3466f65399c76ca": {
+  "title": "Platform & DevOps Engineer",
+  "company": "Pango",
+  "reason": "5+ years",
+  "at": "2026-12-24T19:17:29+00:00"
+ },
+ "f73f3b8dea3690ce": {
+  "title": "Product Manager",
+  "company": "MIND",
+  "reason": "3+ years",
+  "at": "2026-12-24T19:17:29+00:00"
+ },
+ "185b8756b7de46d2": {
+  "title": "Product Manager",
+  "company": "Pecan AI",
+  "reason": "5+ years",
+  "at": "2026-12-24T19:17:29+00:00"
+ },
+ "86e9d3728e861a2b": {
+  "title": "System Internals Developer - macOS Platform Engineer (Cortex XDR)",
+  "company": "Cortex by Palo Alto Networks",
+  "reason": "5+ years",
+  "at": "2026-12-24T19:17:29+00:00"
  }
 }
