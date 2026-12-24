@@ -1,0 +1,29 @@
+name: probe
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import re, requests
+          from scanner.sources import ats
+          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+          for u in ["https://spinomenal.com/careers/","https://www.spinomenal.com/careers","https://spinomenal.com/careers"]:
+              try:
+                  r = requests.get(u, headers=UA, timeout=20); t = r.text
+                  print("PAGE", u, r.status_code, r.url, len(t))
+                  print("HITS", sorted(set(re.findall(r"(?:comeet|greenhouse|ashbyhq|lever\.co|workable|bamboohr|breezy|hibob|smartrecruiters|teamtailor|recruitee|linkedin\.com/jobs)[^\"'\s<>]{0,120}", t)))[:12], re.findall(r'"company-uid":\s*"[^"]+"|"token":\s*"[^"]+"', t)[:2])
+                  print("HREF", [h for h in sorted(set(re.findall(r'href="([^"]+)"', t))) if "career" in h or "job" in h or "position" in h][:40])
+              except Exception as e: print("PAGE", u, e)
+          for k,s in [("comeet","spinomenal"),("greenhouse","spinomenal"),("ashby","spinomenal"),("lever","spinomenal"),("workable","spinomenal"),("bamboohr","spinomenal"),("breezy","spinomenal")]:
+              try: js = ats.FETCHERS[k](s, "Spinomenal")
+              except Exception as e: js = None
+              if js: print("OK", k, s, [(j.title, j.location) for j in js][:10])
+          PY
