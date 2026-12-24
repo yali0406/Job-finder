@@ -4,7 +4,7 @@ permissions: {contents: read}
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -14,18 +14,11 @@ jobs:
           python - <<'PY'
           import re, requests
           from scanner.sources import ats
-          from scanner.common import in_israel
-          for k, s, n in [("greenhouse","aligned","Aligned"),("greenhouse","nift","Nift"),("ashby","matia","Matia"),
-                          ("greenhouse","shipin","ShipIn"),("ashby","shipin","ShipIn"),("lever","shipin","ShipIn"),("greenhouse","shipinsystems","ShipIn"),("comeet","shipin","ShipIn"),
-                          ("ashby","edelbyte","Edelbyte"),("greenhouse","edelbyte","Edelbyte"),("lever","edelbyte","Edelbyte"),
-                          ("ashby","groundcover","groundcover"),("greenhouse","groundcover","groundcover"),("lever","groundcover","groundcover"),("ashby","aligned","Aligned")]:
-              try: js = ats.FETCHERS[k](s, n)
-              except Exception as e: js = None
-              if js is not None: print("OK", k, s, len(js), [(j.title, j.location) for j in js][:8])
+          js = ats.FETCHERS["comeet_api"]("88.008|88833303BB81998222022202220044403330", "groundcover"); print("GC", len(js or []), [(j.title, j.location) for j in js or []][:30])
+          for k in ["careers_page", "careers_links"]:
+              js = ats.FETCHERS[k]("https://www.shipin.ai/careers", "ShipIn"); print("SH", k, None if js is None else [(j.title, j.url) for j in js][:10])
           UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
-          for u in ["https://www.groundcover.com/careers","https://shipin.ai/careers","https://www.shipin.ai/careers","https://edelbyte.ai","https://www.edelbyte.com/careers","https://edelbyte.ai/careers","https://www.aligned.ai/careers","https://www.getaligned.com/careers","https://www.matia.io/careers"]:
-              try:
-                  r = requests.get(u, headers=UA, timeout=20); t = r.text
-                  print("PAGE", u, r.status_code, r.url, sorted(set(re.findall(r"(?:comeet|greenhouse|ashbyhq|lever\.co|workable|bamboohr|breezy|hibob|smartrecruiters)[^\"'\s<>]{0,100}", t)))[:6], re.findall(r'"company-uid":\s*"[^"]+"|"token":\s*"[^"]+"', t)[:2])
-              except Exception as e: print("PAGE", u, type(e).__name__)
+          t = requests.get("https://www.shipin.ai/careers", headers=UA, timeout=20).text
+          print("SHREF", [h for h in sorted(set(re.findall(r'href="([^"]+)"', t))) if re.search("career|job|position|apply|lever|green|ashby|comeet|workable|bamboo", h, re.I)][:30])
+          print("SHTXT", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", "", t)))[:1500])
           PY
