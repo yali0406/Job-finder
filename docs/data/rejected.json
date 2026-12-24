@@ -1,10 +1,4 @@
 {
- "cdca370d741a8c30": {
-  "title": "Product Manager",
-  "company": "Okoora",
-  "reason": "3+ years",
-  "at": "2026-11-24T10:17:17+00:00"
- },
  "c1760a2b49830dd5": {
   "title": "DevOps Engineer",
   "company": "Check Point",
@@ -12508,5 +12502,23 @@
   "company": "Global-e",
   "reason": "duplicate of another listing",
   "at": "2026-12-24T09:17:23+00:00"
+ },
+ "fd76a2fc8ea3e1c6": {
+  "title": "Business Analyst -  Temporary for 3 months",
+  "company": "Papaya Global",
+  "reason": "5+ years",
+  "at": "2026-12-24T10:17:40+00:00"
+ },
+ "407f587f4ff73c3a": {
+  "title": "AWS Partner Operations Specialist",
+  "company": "Ness Technologies | נס טכנולוגיות",
+  "reason": "3+ years",
+  "at": "2026-12-24T10:17:40+00:00"
+ },
+ "32460afbd200eaaf": {
+  "title": "Project Manager",
+  "company": "SQLink Group",
+  "reason": "6+ years",
+  "at": "2026-12-24T10:17:40+00:00"
  }
 }
