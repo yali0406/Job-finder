@@ -1,40 +1,4 @@
 {
- "a05c79c3896d6bad": {
-  "title": "Associate, Payment Integrity",
-  "company": "Oscar Health",
-  "reason": "4+ years",
-  "at": "2026-11-25T11:17:17+00:00"
- },
- "b9ee8866a6ca361e": {
-  "title": "Business Analyst",
-  "company": "ppltx",
-  "reason": "4+ years",
-  "at": "2026-11-25T11:17:17+00:00"
- },
- "7c7dbc021818dd14": {
-  "title": "IT Infrastructure Project Manager",
-  "company": "Ness Technologies | נס טכנולוגיות",
-  "reason": "4+ years",
-  "at": "2026-11-25T11:17:17+00:00"
- },
- "ca722e5e91774dcc": {
-  "title": "Operations manager",
-  "company": "Avnet",
-  "reason": "6+ years",
-  "at": "2026-11-25T11:17:17+00:00"
- },
- "ee2cccc5131aa8fb": {
-  "title": "FP&A Analyst | Project Budget Control",
-  "company": "Plasan",
-  "reason": "3+ years",
-  "at": "2026-11-25T11:17:17+00:00"
- },
- "e978cc4bde7d6b42": {
-  "title": "Global Repair Operations Manager",
-  "company": "Ribbon Communications",
-  "reason": "5+ years",
-  "at": "2026-11-25T11:17:17+00:00"
- },
  "853eceb7e3fa2ade": {
   "title": "Technical Program Manager",
   "company": "Cisco",
@@ -12502,5 +12466,17 @@
   "company": "EY",
   "reason": "duplicate of another listing",
   "at": "2026-12-25T09:17:18+00:00"
+ },
+ "61be3562e7a272ca": {
+  "title": "FPGA Design Engineer",
+  "company": "Regulus",
+  "reason": "startup role, weak fit (6)",
+  "at": "2026-12-25T11:17:17+00:00"
+ },
+ "e80d28ba4a18419d": {
+  "title": "Project Manager / System Analyst (Finance)",
+  "company": "LS Technologies",
+  "reason": "5+ years",
+  "at": "2026-12-25T11:17:17+00:00"
  }
 }
