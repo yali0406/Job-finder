@@ -1,28 +1,4 @@
 {
- "7ed90eb343c1ae52": {
-  "title": "Automation Infrastructure Engineer",
-  "company": "Cyera",
-  "reason": "5+ years",
-  "at": "2026-11-25T15:17:15+00:00"
- },
- "adcfa39401ef3809": {
-  "title": "Growth Product Manager",
-  "company": "monday.com",
-  "reason": "5+ years",
-  "at": "2026-11-25T15:17:15+00:00"
- },
- "849f4b34bb3e315d": {
-  "title": "DevOps and SRE Engineer",
-  "company": "evoke",
-  "reason": "3+ years",
-  "at": "2026-11-25T15:17:15+00:00"
- },
- "837dc03799bb5331": {
-  "title": "DevOps Engineer (GCP)",
-  "company": "Aman Group",
-  "reason": "4+ years",
-  "at": "2026-11-25T15:17:15+00:00"
- },
  "15b4428505da90f1": {
   "title": "Product Marketing Operations",
   "company": "Wonderful",
@@ -12406,5 +12382,23 @@
   "company": "Team8",
   "reason": "4+ years",
   "at": "2026-12-25T14:17:23+00:00"
+ },
+ "c2ef21da75654d0c": {
+  "title": "Project Management Operations",
+  "company": "AllCloud",
+  "reason": "3+ years",
+  "at": "2026-12-25T15:17:22+00:00"
+ },
+ "59a53646c576685b": {
+  "title": "Product Marketing Operations",
+  "company": "Wonderful",
+  "reason": "6+ years",
+  "at": "2026-12-25T15:17:22+00:00"
+ },
+ "9aeef908b0b7fa5d": {
+  "title": "Business Development Representative",
+  "company": "Canonical",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-25T15:17:22+00:00"
  }
 }
