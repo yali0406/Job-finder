@@ -1,16 +1,4 @@
 {
- "3a8b9cee974c02b3": {
-  "title": "Expert Site Reliability Engineer for Cloud Foundry Core Team",
-  "company": "SAP Labs Israel",
-  "reason": "5+ years",
-  "at": "2026-11-27T13:17:21+00:00"
- },
- "5f0cc2e572e404b6": {
-  "title": "מנהל/ת אגף פיתוח עסקי",
-  "company": "רימונים - חברה לפיתוח רמת השרון בע\"מ",
-  "reason": "3+ years",
-  "at": "2026-11-27T13:17:21+00:00"
- },
  "9b90bd9218ef6037": {
   "title": "DevOps Data Infra Engineer",
   "company": "Zafran Security",
@@ -12142,5 +12130,35 @@
   "company": "Global-e",
   "reason": "duplicate of another listing",
   "at": "2026-12-27T12:17:26+00:00"
+ },
+ "1699060a22b5af4d": {
+  "title": "AI Platform Engineer",
+  "company": "Lendbuzz",
+  "reason": "4+ years",
+  "at": "2026-12-27T13:17:23+00:00"
+ },
+ "ea19119806d71977": {
+  "title": "Technical Product Manager, Web Infrastructure",
+  "company": "Nimbleway",
+  "reason": "6+ years",
+  "at": "2026-12-27T13:17:23+00:00"
+ },
+ "5957e181fa32f3ab": {
+  "title": "Product Manager, Central Products",
+  "company": "Meta",
+  "reason": "10+ years",
+  "at": "2026-12-27T13:17:23+00:00"
+ },
+ "5d504f2d7f29fd14": {
+  "title": "Technical Product Manager, Web Infrastructure",
+  "company": "Nimble",
+  "reason": "6+ years",
+  "at": "2026-12-27T13:17:23+00:00"
+ },
+ "a872c267cc8d74a3": {
+  "title": "Technology Delivery PMO",
+  "company": "Logica-IT",
+  "reason": "3+ years",
+  "at": "2026-12-27T13:17:23+00:00"
  }
 }
