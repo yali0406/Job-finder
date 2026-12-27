@@ -216,8 +216,8 @@
  },
  "AKTO SPACE": {
   "first": "2026-12-26",
-  "jobs": 13,
-  "last": "2026-12-26"
+  "jobs": 14,
+  "last": "2026-12-27"
  },
  "ALIOS": {
   "first": "2026-12-06",
@@ -256,8 +256,8 @@
  },
  "ASM": {
   "first": "2026-12-01",
-  "jobs": 82,
-  "last": "2026-12-26"
+  "jobs": 83,
+  "last": "2026-12-27"
  },
  "ASML": {
   "first": "2026-12-03",
@@ -451,8 +451,8 @@
  },
  "Airwallex": {
   "first": "2026-12-02",
-  "jobs": 251,
-  "last": "2026-12-26"
+  "jobs": 252,
+  "last": "2026-12-27"
  },
  "Aitech Systems": {
   "first": "2026-12-02",
@@ -471,8 +471,8 @@
  },
  "Akeyless Security": {
   "first": "2026-12-03",
-  "jobs": 196,
-  "last": "2026-12-26"
+  "jobs": 197,
+  "last": "2026-12-27"
  },
  "Alcon Systems Ltd.": {
   "first": "2026-11-30",
@@ -496,8 +496,8 @@
  },
  "Alice (Formerly ActiveFence)": {
   "first": "2026-11-29",
-  "jobs": 713,
-  "last": "2026-12-26"
+  "jobs": 721,
+  "last": "2026-12-27"
  },
  "Align Technology": {
   "first": "2026-12-01",
@@ -506,8 +506,8 @@
  },
  "Alignerr": {
   "first": "2026-11-30",
-  "jobs": 161,
-  "last": "2026-12-26"
+  "jobs": 162,
+  "last": "2026-12-27"
  },
  "Alison.ai": {
   "first": "2026-12-01",
@@ -526,8 +526,8 @@
  },
  "Allpha Innovation": {
   "first": "2026-11-29",
-  "jobs": 284,
-  "last": "2026-12-26"
+  "jobs": 286,
+  "last": "2026-12-27"
  },
  "Allucent": {
   "first": "2026-12-03",
@@ -616,8 +616,8 @@
  },
  "Aman Group": {
   "first": "2026-12-10",
-  "jobs": 93,
-  "last": "2026-12-26"
+  "jobs": 94,
+  "last": "2026-12-27"
  },
  "Amazon": {
   "first": "2026-12-03",
@@ -791,8 +791,8 @@
  },
  "Applause": {
   "first": "2026-12-04",
-  "jobs": 39,
-  "last": "2026-12-26"
+  "jobs": 40,
+  "last": "2026-12-27"
  },
  "Apple": {
   "first": "2026-11-30",
@@ -806,8 +806,8 @@
  },
  "Applied Materials - Israel": {
   "first": "2026-11-29",
-  "jobs": 1722,
-  "last": "2026-12-26"
+  "jobs": 1753,
+  "last": "2026-12-27"
  },
  "Applift": {
   "first": "2026-12-19",
@@ -816,8 +816,8 @@
  },
  "AppsFlyer": {
   "first": "2026-11-29",
-  "jobs": 550,
-  "last": "2026-12-26"
+  "jobs": 553,
+  "last": "2026-12-27"
  },
  "Appsforce": {
   "first": "2026-12-10",
@@ -1329,6 +1329,11 @@
   "jobs": 321,
   "last": "2026-12-25"
  },
+ "Basis - for Improvement in Industry": {
+  "first": "2026-12-27",
+  "jobs": 1,
+  "last": "2026-12-27"
+ },
  "Bay": {
   "first": "2026-12-09",
   "jobs": 57,
@@ -1381,8 +1386,8 @@
  },
  "Begun": {
   "first": "2026-11-30",
-  "jobs": 283,
-  "last": "2026-12-26"
+  "jobs": 286,
+  "last": "2026-12-27"
  },
  "Bell Statistics": {
   "first": "2026-12-08",
@@ -1461,8 +1466,8 @@
  },
  "BigID": {
   "first": "2026-12-03",
-  "jobs": 230,
-  "last": "2026-12-26"
+  "jobs": 231,
+  "last": "2026-12-27"
  },
  "Bigabid": {
   "first": "2026-12-01",
@@ -1606,8 +1611,8 @@
  },
  "Bond": {
   "first": "2026-12-26",
-  "jobs": 9,
-  "last": "2026-12-26"
+  "jobs": 10,
+  "last": "2026-12-27"
  },
  "Boner Razgour, Law Firm": {
   "first": "2026-12-08",
@@ -2056,8 +2061,8 @@
  },
  "Canonical": {
   "first": "2026-11-30",
-  "jobs": 1323,
-  "last": "2026-12-26"
+  "jobs": 1325,
+  "last": "2026-12-27"
  },
  "Cardo Systems, Ltd": {
   "first": "2026-12-13",
@@ -2096,8 +2101,8 @@
  },
  "CelcomDigi": {
   "first": "2026-12-05",
-  "jobs": 20,
-  "last": "2026-12-26"
+  "jobs": 21,
+  "last": "2026-12-27"
  },
  "Cellcom": {
   "first": "2026-11-29",
@@ -2206,8 +2211,8 @@
  },
  "Cisco": {
   "first": "2026-11-29",
-  "jobs": 1042,
-  "last": "2026-12-26"
+  "jobs": 1043,
+  "last": "2026-12-27"
  },
  "Citadel Cyber Security": {
   "first": "2026-11-29",
@@ -2361,13 +2366,13 @@
  },
  "Clover Security": {
   "first": "2026-12-02",
-  "jobs": 174,
-  "last": "2026-12-26"
+  "jobs": 175,
+  "last": "2026-12-27"
  },
  "Club Med": {
   "first": "2026-11-29",
-  "jobs": 1013,
-  "last": "2026-12-26"
+  "jobs": 1024,
+  "last": "2026-12-27"
  },
  "Cnaan Group": {
   "first": "2026-12-06",
@@ -2446,8 +2451,8 @@
  },
  "Commit": {
   "first": "2026-11-29",
-  "jobs": 660,
-  "last": "2026-12-26"
+  "jobs": 662,
+  "last": "2026-12-27"
  },
  "Commtact Ltd.": {
   "first": "2026-11-29",
@@ -2511,8 +2516,8 @@
  },
  "Confidential": {
   "first": "2026-12-01",
-  "jobs": 284,
-  "last": "2026-12-26"
+  "jobs": 285,
+  "last": "2026-12-27"
  },
  "Confidential Company": {
   "first": "2026-11-29",
@@ -2551,8 +2556,8 @@
  },
  "Connecteam": {
   "first": "2026-11-29",
-  "jobs": 383,
-  "last": "2026-12-26"
+  "jobs": 384,
+  "last": "2026-12-27"
  },
  "Connected Algeria": {
   "first": "2026-12-07",
@@ -2691,8 +2696,8 @@
  },
  "Cross River": {
   "first": "2026-11-30",
-  "jobs": 403,
-  "last": "2026-12-26"
+  "jobs": 409,
+  "last": "2026-12-27"
  },
  "Crossing Hurdles": {
   "first": "2026-12-12",
@@ -2716,8 +2721,8 @@
  },
  "Cust2Mate - A2Z (NASDAQ: AZ)": {
   "first": "2026-12-24",
-  "jobs": 77,
-  "last": "2026-12-26"
+  "jobs": 78,
+  "last": "2026-12-27"
  },
  "Cut Inside": {
   "first": "2026-11-30",
@@ -2781,8 +2786,8 @@
  },
  "CyberproAI": {
   "first": "2026-12-24",
-  "jobs": 23,
-  "last": "2026-12-26"
+  "jobs": 24,
+  "last": "2026-12-27"
  },
  "Cybiz.il": {
   "first": "2026-12-10",
@@ -3071,8 +3076,8 @@
  },
  "DealHub.ai": {
   "first": "2026-11-29",
-  "jobs": 310,
-  "last": "2026-12-26"
+  "jobs": 311,
+  "last": "2026-12-27"
  },
  "Debbie Goldstein HR Consulting": {
   "first": "2026-11-30",
@@ -3106,8 +3111,8 @@
  },
  "Delta Galil Industries": {
   "first": "2026-11-30",
-  "jobs": 221,
-  "last": "2026-12-26"
+  "jobs": 222,
+  "last": "2026-12-27"
  },
  "Dematic": {
   "first": "2026-12-01",
@@ -3151,8 +3156,8 @@
  },
  "Dexcel Pharma": {
   "first": "2026-12-09",
-  "jobs": 194,
-  "last": "2026-12-26"
+  "jobs": 195,
+  "last": "2026-12-27"
  },
  "Dialog": {
   "first": "2026-12-02",
@@ -3291,8 +3296,8 @@
  },
  "Dream": {
   "first": "2026-11-30",
-  "jobs": 651,
-  "last": "2026-12-26"
+  "jobs": 653,
+  "last": "2026-12-27"
  },
  "Driivz": {
   "first": "2026-12-06",
@@ -3456,8 +3461,8 @@
  },
  "EY": {
   "first": "2026-11-29",
-  "jobs": 849,
-  "last": "2026-12-26"
+  "jobs": 852,
+  "last": "2026-12-27"
  },
  "Earnix": {
   "first": "2026-11-29",
@@ -3546,8 +3551,8 @@
  },
  "Edwards Lifesciences": {
   "first": "2026-12-03",
-  "jobs": 101,
-  "last": "2026-12-26"
+  "jobs": 102,
+  "last": "2026-12-27"
  },
  "Edwards Vacuum": {
   "first": "2026-12-15",
@@ -3611,8 +3616,8 @@
  },
  "Elbit Systems Israel": {
   "first": "2026-11-29",
-  "jobs": 3823,
-  "last": "2026-12-26"
+  "jobs": 3824,
+  "last": "2026-12-27"
  },
  "Eldan Cargo": {
   "first": "2026-12-04",
@@ -3871,8 +3876,8 @@
  },
  "Experis Israel": {
   "first": "2026-11-29",
-  "jobs": 1394,
-  "last": "2026-12-26"
+  "jobs": 1395,
+  "last": "2026-12-27"
  },
  "Experity": {
   "first": "2026-12-10",
@@ -4016,13 +4021,13 @@
  },
  "Fetcherr": {
   "first": "2026-11-29",
-  "jobs": 575,
-  "last": "2026-12-26"
+  "jobs": 577,
+  "last": "2026-12-27"
  },
  "Fever": {
   "first": "2026-12-05",
-  "jobs": 41,
-  "last": "2026-12-26"
+  "jobs": 42,
+  "last": "2026-12-27"
  },
  "Fibernet Ltd.": {
   "first": "2026-12-22",
@@ -4106,8 +4111,8 @@
  },
  "First Media US": {
   "first": "2026-12-22",
-  "jobs": 13,
-  "last": "2026-12-26"
+  "jobs": 14,
+  "last": "2026-12-27"
  },
  "Fitness22": {
   "first": "2026-12-01",
@@ -4136,8 +4141,8 @@
  },
  "FlashProxy": {
   "first": "2026-12-24",
-  "jobs": 46,
-  "last": "2026-12-26"
+  "jobs": 47,
+  "last": "2026-12-27"
  },
  "Flashy": {
   "first": "2026-11-30",
@@ -4146,8 +4151,8 @@
  },
  "Flex": {
   "first": "2026-11-29",
-  "jobs": 284,
-  "last": "2026-12-26"
+  "jobs": 285,
+  "last": "2026-12-27"
  },
  "Flexitech": {
   "first": "2026-12-04",
@@ -4206,8 +4211,8 @@
  },
  "Forbes Advisor": {
   "first": "2026-12-03",
-  "jobs": 136,
-  "last": "2026-12-26"
+  "jobs": 137,
+  "last": "2026-12-27"
  },
  "Foreverglass": {
   "first": "2026-12-05",
@@ -4251,8 +4256,8 @@
  },
  "Frame Security": {
   "first": "2026-12-10",
-  "jobs": 82,
-  "last": "2026-12-26"
+  "jobs": 83,
+  "last": "2026-12-27"
  },
  "Freesbe Energy": {
   "first": "2026-11-29",
@@ -4291,8 +4296,8 @@
  },
  "Fundamental": {
   "first": "2026-12-10",
-  "jobs": 81,
-  "last": "2026-12-26"
+  "jobs": 82,
+  "last": "2026-12-27"
  },
  "Funtech HR": {
   "first": "2026-12-06",
@@ -4331,8 +4336,8 @@
  },
  "GE Vernova": {
   "first": "2026-12-05",
-  "jobs": 78,
-  "last": "2026-12-26"
+  "jobs": 80,
+  "last": "2026-12-27"
  },
  "GEELY Israel": {
   "first": "2026-12-08",
@@ -4376,8 +4381,8 @@
  },
  "GSK": {
   "first": "2026-12-03",
-  "jobs": 112,
-  "last": "2026-12-26"
+  "jobs": 113,
+  "last": "2026-12-27"
  },
  "GTH Software": {
   "first": "2026-11-29",
@@ -4591,8 +4596,8 @@
  },
  "Global-e": {
   "first": "2026-11-29",
-  "jobs": 381,
-  "last": "2026-12-26"
+  "jobs": 382,
+  "last": "2026-12-27"
  },
  "GlobalDots": {
   "first": "2026-12-20",
@@ -4641,8 +4646,8 @@
  },
  "Goldjobs מבינים באנשים": {
   "first": "2026-12-01",
-  "jobs": 113,
-  "last": "2026-12-26"
+  "jobs": 114,
+  "last": "2026-12-27"
  },
  "Gong": {
   "first": "2026-12-03",
@@ -4656,8 +4661,8 @@
  },
  "Google": {
   "first": "2026-11-29",
-  "jobs": 1422,
-  "last": "2026-12-26"
+  "jobs": 1425,
+  "last": "2026-12-27"
  },
  "Gotfriends": {
   "first": "2026-12-01",
@@ -4691,8 +4696,8 @@
  },
  "Greenberg Traurig, LLP": {
   "first": "2026-12-05",
-  "jobs": 13,
-  "last": "2026-12-26"
+  "jobs": 14,
+  "last": "2026-12-27"
  },
  "Greif": {
   "first": "2026-12-09",
@@ -5026,8 +5031,8 @@
  },
  "HiBob": {
   "first": "2026-11-29",
-  "jobs": 471,
-  "last": "2026-12-26"
+  "jobs": 472,
+  "last": "2026-12-27"
  },
  "HiO": {
   "first": "2026-12-06",
@@ -5196,8 +5201,8 @@
  },
  "IBI Investment House": {
   "first": "2026-11-30",
-  "jobs": 569,
-  "last": "2026-12-26"
+  "jobs": 570,
+  "last": "2026-12-27"
  },
  "IBM": {
   "first": "2026-12-16",
@@ -5481,8 +5486,8 @@
  },
  "Ingram Micro": {
   "first": "2026-12-04",
-  "jobs": 55,
-  "last": "2026-12-26"
+  "jobs": 56,
+  "last": "2026-12-27"
  },
  "Initia Ltd.": {
   "first": "2026-12-02",
@@ -5556,8 +5561,8 @@
  },
  "Intel": {
   "first": "2026-11-29",
-  "jobs": 541,
-  "last": "2026-12-26"
+  "jobs": 542,
+  "last": "2026-12-27"
  },
  "Intelligo": {
   "first": "2026-11-30",
@@ -5621,8 +5626,8 @@
  },
  "Island": {
   "first": "2026-11-29",
-  "jobs": 81,
-  "last": "2026-12-26"
+  "jobs": 82,
+  "last": "2026-12-27"
  },
  "IsraTransfer": {
   "first": "2026-12-02",
@@ -5691,8 +5696,8 @@
  },
  "JFrog": {
   "first": "2026-11-29",
-  "jobs": 733,
-  "last": "2026-12-26"
+  "jobs": 734,
+  "last": "2026-12-27"
  },
  "JLL": {
   "first": "2026-12-03",
@@ -5756,8 +5761,8 @@
  },
  "Jobgether": {
   "first": "2026-11-30",
-  "jobs": 1092,
-  "last": "2026-12-26"
+  "jobs": 1093,
+  "last": "2026-12-27"
  },
  "Jobist": {
   "first": "2026-12-01",
@@ -5766,8 +5771,8 @@
  },
  "JobsSeek": {
   "first": "2026-11-30",
-  "jobs": 1961,
-  "last": "2026-12-26"
+  "jobs": 1970,
+  "last": "2026-12-27"
  },
  "Johnson & Johnson": {
   "first": "2026-12-09",
@@ -5781,8 +5786,8 @@
  },
  "Johnson & Johnson MedTech": {
   "first": "2026-11-30",
-  "jobs": 305,
-  "last": "2026-12-26"
+  "jobs": 307,
+  "last": "2026-12-27"
  },
  "Johnson Electric": {
   "first": "2026-12-23",
@@ -5966,8 +5971,8 @@
  },
  "Kela Technologies": {
   "first": "2026-11-29",
-  "jobs": 178,
-  "last": "2026-12-26"
+  "jobs": 179,
+  "last": "2026-12-27"
  },
  "Kenan Advantage Group": {
   "first": "2026-12-02",
@@ -6016,8 +6021,8 @@
  },
  "Kimberly-Clark": {
   "first": "2026-11-30",
-  "jobs": 270,
-  "last": "2026-12-26"
+  "jobs": 271,
+  "last": "2026-12-27"
  },
  "Kinettica": {
   "first": "2026-11-30",
@@ -6076,8 +6081,8 @@
  },
  "Kroll Consulting": {
   "first": "2026-12-06",
-  "jobs": 90,
-  "last": "2026-12-26"
+  "jobs": 91,
+  "last": "2026-12-27"
  },
  "Kubeus": {
   "first": "2026-11-30",
@@ -6131,8 +6136,8 @@
  },
  "LESHEM CORP.": {
   "first": "2026-12-26",
-  "jobs": 12,
-  "last": "2026-12-26"
+  "jobs": 13,
+  "last": "2026-12-27"
  },
  "LEVI STRAUSS - לוי שטראוס": {
   "first": "2026-12-24",
@@ -6441,8 +6446,8 @@
  },
  "Logica-IT": {
   "first": "2026-11-29",
-  "jobs": 884,
-  "last": "2026-12-26"
+  "jobs": 885,
+  "last": "2026-12-27"
  },
  "Logicloud": {
   "first": "2026-11-29",
@@ -6461,8 +6466,8 @@
  },
  "Loox": {
   "first": "2026-12-13",
-  "jobs": 55,
-  "last": "2026-12-26"
+  "jobs": 56,
+  "last": "2026-12-27"
  },
  "Lost in Y Generation": {
   "first": "2026-12-19",
@@ -6831,8 +6836,8 @@
  },
  "Mastercard": {
   "first": "2026-12-03",
-  "jobs": 50,
-  "last": "2026-12-26"
+  "jobs": 51,
+  "last": "2026-12-27"
  },
  "MatX": {
   "first": "2026-12-10",
@@ -7036,8 +7041,8 @@
  },
  "Mend.io": {
   "first": "2026-11-29",
-  "jobs": 319,
-  "last": "2026-12-26"
+  "jobs": 321,
+  "last": "2026-12-27"
  },
  "Menlo Security Inc.": {
   "first": "2026-12-07",
@@ -7061,8 +7066,8 @@
  },
  "Merck Healthcare": {
   "first": "2026-12-01",
-  "jobs": 86,
-  "last": "2026-12-26"
+  "jobs": 87,
+  "last": "2026-12-27"
  },
  "Merck Life Science": {
   "first": "2026-12-06",
@@ -7076,8 +7081,8 @@
  },
  "Meta": {
   "first": "2026-12-02",
-  "jobs": 320,
-  "last": "2026-12-26"
+  "jobs": 321,
+  "last": "2026-12-27"
  },
  "MetalBear": {
   "first": "2026-12-22",
@@ -7126,8 +7131,8 @@
  },
  "Microsoft": {
   "first": "2026-11-29",
-  "jobs": 512,
-  "last": "2026-12-26"
+  "jobs": 515,
+  "last": "2026-12-27"
  },
  "Midea Group": {
   "first": "2026-11-30",
@@ -7171,8 +7176,8 @@
  },
  "Mindspace": {
   "first": "2026-12-07",
-  "jobs": 376,
-  "last": "2026-12-26"
+  "jobs": 377,
+  "last": "2026-12-27"
  },
  "Mindspace Poland": {
   "first": "2026-12-08",
@@ -7241,8 +7246,8 @@
  },
  "Mizrahi-Tefahot Bank  בנק מזרחי טפחות": {
   "first": "2026-12-14",
-  "jobs": 77,
-  "last": "2026-12-26"
+  "jobs": 78,
+  "last": "2026-12-27"
  },
  "Mobile Group Ltd.": {
   "first": "2026-12-08",
@@ -7251,8 +7256,8 @@
  },
  "Mobileye": {
   "first": "2026-11-29",
-  "jobs": 3610,
-  "last": "2026-12-26"
+  "jobs": 3611,
+  "last": "2026-12-27"
  },
  "Modellama": {
   "first": "2026-12-07",
@@ -7261,8 +7266,8 @@
  },
  "Molex": {
   "first": "2026-11-30",
-  "jobs": 250,
-  "last": "2026-12-26"
+  "jobs": 251,
+  "last": "2026-12-27"
  },
  "Momentum Tailored Solutions Ltd.": {
   "first": "2026-12-20",
@@ -7276,8 +7281,8 @@
  },
  "Mondarine": {
   "first": "2026-12-11",
-  "jobs": 68,
-  "last": "2026-12-26"
+  "jobs": 69,
+  "last": "2026-12-27"
  },
  "MongoDB": {
   "first": "2026-11-29",
@@ -7351,8 +7356,8 @@
  },
  "Motorola Solutions": {
   "first": "2026-11-29",
-  "jobs": 418,
-  "last": "2026-12-26"
+  "jobs": 419,
+  "last": "2026-12-27"
  },
  "Moveo Group": {
   "first": "2026-11-30",
@@ -7361,8 +7366,8 @@
  },
  "Moveo Source": {
   "first": "2026-11-29",
-  "jobs": 1081,
-  "last": "2026-12-26"
+  "jobs": 1082,
+  "last": "2026-12-27"
  },
  "Moyo Costa Rica": {
   "first": "2026-12-07",
@@ -7401,8 +7406,8 @@
  },
  "MyHeritage": {
   "first": "2026-12-03",
-  "jobs": 282,
-  "last": "2026-12-26"
+  "jobs": 283,
+  "last": "2026-12-27"
  },
  "Mybiotics Pharma LTD": {
   "first": "2026-11-29",
@@ -7476,8 +7481,8 @@
  },
  "NVIDIA": {
   "first": "2026-11-29",
-  "jobs": 7632,
-  "last": "2026-12-26"
+  "jobs": 7655,
+  "last": "2026-12-27"
  },
  "NXP Semiconductors": {
   "first": "2026-12-09",
@@ -7586,8 +7591,8 @@
  },
  "Nayax": {
   "first": "2026-12-07",
-  "jobs": 78,
-  "last": "2026-12-26"
+  "jobs": 79,
+  "last": "2026-12-27"
  },
  "Nayot": {
   "first": "2026-12-11",
@@ -7631,8 +7636,8 @@
  },
  "Ness Technologies | נס טכנולוגיות": {
   "first": "2026-11-30",
-  "jobs": 263,
-  "last": "2026-12-26"
+  "jobs": 265,
+  "last": "2026-12-27"
  },
  "Nestlé": {
   "first": "2026-12-02",
@@ -7746,8 +7751,8 @@
  },
  "Nextpower": {
   "first": "2026-12-04",
-  "jobs": 68,
-  "last": "2026-12-26"
+  "jobs": 70,
+  "last": "2026-12-27"
  },
  "Nextravel": {
   "first": "2026-12-10",
@@ -7761,8 +7766,8 @@
  },
  "NiCE": {
   "first": "2026-11-29",
-  "jobs": 394,
-  "last": "2026-12-26"
+  "jobs": 395,
+  "last": "2026-12-27"
  },
  "Nick Academy": {
   "first": "2026-12-07",
@@ -7926,8 +7931,8 @@
  },
  "Nuvei": {
   "first": "2026-12-02",
-  "jobs": 330,
-  "last": "2026-12-26"
+  "jobs": 331,
+  "last": "2026-12-27"
  },
  "Nuvoton Technology Israel Ltd": {
   "first": "2026-12-06",
@@ -7976,8 +7981,8 @@
  },
  "ONE datAI": {
   "first": "2026-11-29",
-  "jobs": 301,
-  "last": "2026-12-25"
+  "jobs": 303,
+  "last": "2026-12-27"
  },
  "ONG IPCD MALI": {
   "first": "2026-12-06",
@@ -8366,8 +8371,8 @@
  },
  "PIXEL SIGHT": {
   "first": "2026-12-13",
-  "jobs": 77,
-  "last": "2026-12-26"
+  "jobs": 78,
+  "last": "2026-12-27"
  },
  "PMI Malta Chapter": {
   "first": "2026-12-04",
@@ -8451,8 +8456,8 @@
  },
  "Palo Alto Networks": {
   "first": "2026-11-29",
-  "jobs": 3727,
-  "last": "2026-12-26"
+  "jobs": 3736,
+  "last": "2026-12-27"
  },
  "Pama Finance - פמה מימון": {
   "first": "2026-12-01",
@@ -8491,8 +8496,8 @@
  },
  "Parallel Wireless": {
   "first": "2026-11-30",
-  "jobs": 527,
-  "last": "2026-12-26"
+  "jobs": 530,
+  "last": "2026-12-27"
  },
  "Parametrix": {
   "first": "2026-12-17",
@@ -8551,8 +8556,8 @@
  },
  "Payoneer": {
   "first": "2026-11-29",
-  "jobs": 541,
-  "last": "2026-12-26"
+  "jobs": 542,
+  "last": "2026-12-27"
  },
  "Payouts.com": {
   "first": "2026-12-06",
@@ -8631,8 +8636,8 @@
  },
  "Pendo.io": {
   "first": "2026-12-04",
-  "jobs": 103,
-  "last": "2026-12-26"
+  "jobs": 104,
+  "last": "2026-12-27"
  },
  "Pentera": {
   "first": "2026-11-30",
@@ -8646,8 +8651,8 @@
  },
  "PepsiCo": {
   "first": "2026-11-29",
-  "jobs": 800,
-  "last": "2026-12-26"
+  "jobs": 803,
+  "last": "2026-12-27"
  },
  "Perion": {
   "first": "2026-12-08",
@@ -8666,8 +8671,8 @@
  },
  "Persona.ly": {
   "first": "2026-12-02",
-  "jobs": 132,
-  "last": "2026-12-26"
+  "jobs": 133,
+  "last": "2026-12-27"
  },
  "Personetics": {
   "first": "2026-11-30",
@@ -8696,13 +8701,13 @@
  },
  "Philip Morris International": {
   "first": "2026-12-03",
-  "jobs": 45,
-  "last": "2026-12-26"
+  "jobs": 46,
+  "last": "2026-12-27"
  },
  "Philips": {
   "first": "2026-11-30",
-  "jobs": 126,
-  "last": "2026-12-26"
+  "jobs": 127,
+  "last": "2026-12-27"
  },
  "Phoenix Financial": {
   "first": "2026-11-29",
@@ -8876,8 +8881,8 @@
  },
  "Port.io": {
   "first": "2026-12-02",
-  "jobs": 65,
-  "last": "2026-12-26"
+  "jobs": 66,
+  "last": "2026-12-27"
  },
  "Portuguese Investors Club": {
   "first": "2026-11-29",
@@ -8921,8 +8926,8 @@
  },
  "Priority Software": {
   "first": "2026-11-29",
-  "jobs": 1507,
-  "last": "2026-12-26"
+  "jobs": 1510,
+  "last": "2026-12-27"
  },
  "Prisma Photonics": {
   "first": "2026-12-17",
@@ -9166,8 +9171,8 @@
  },
  "Questar Auto Technologies": {
   "first": "2026-12-07",
-  "jobs": 63,
-  "last": "2026-12-26"
+  "jobs": 64,
+  "last": "2026-12-27"
  },
  "Questrade Financial Group": {
   "first": "2026-12-06",
@@ -9311,8 +9316,8 @@
  },
  "Rafael Advanced Defense Systems": {
   "first": "2026-11-29",
-  "jobs": 1192,
-  "last": "2026-12-26"
+  "jobs": 1193,
+  "last": "2026-12-27"
  },
  "Rafo-B": {
   "first": "2026-12-21",
@@ -9436,8 +9441,8 @@
  },
  "Reckitt": {
   "first": "2026-12-09",
-  "jobs": 47,
-  "last": "2026-12-26"
+  "jobs": 48,
+  "last": "2026-12-27"
  },
  "Reclaim Security": {
   "first": "2026-12-06",
@@ -9781,8 +9786,8 @@
  },
  "SIG SAUER, Inc.": {
   "first": "2026-12-04",
-  "jobs": 106,
-  "last": "2026-12-26"
+  "jobs": 109,
+  "last": "2026-12-27"
  },
  "SIT - Innovative Business Solutions": {
   "first": "2026-12-12",
@@ -9916,8 +9921,8 @@
  },
  "Salesforce": {
   "first": "2026-11-30",
-  "jobs": 358,
-  "last": "2026-12-26"
+  "jobs": 359,
+  "last": "2026-12-27"
  },
  "Salt Security": {
   "first": "2026-12-06",
@@ -9926,8 +9931,8 @@
  },
  "Saltworks Technologies: Industrial Water + Lithium": {
   "first": "2026-12-23",
-  "jobs": 58,
-  "last": "2026-12-26"
+  "jobs": 59,
+  "last": "2026-12-27"
  },
  "Samsung Israel": {
   "first": "2026-12-01",
@@ -9966,8 +9971,8 @@
  },
  "ScaleOps": {
   "first": "2026-12-01",
-  "jobs": 1053,
-  "last": "2026-12-26"
+  "jobs": 1054,
+  "last": "2026-12-27"
  },
  "ScanMaster Systems (IRT)": {
   "first": "2026-12-03",
@@ -9991,8 +9996,8 @@
  },
  "SciPlay": {
   "first": "2026-11-29",
-  "jobs": 280,
-  "last": "2026-12-26"
+  "jobs": 281,
+  "last": "2026-12-27"
  },
  "Scooper": {
   "first": "2026-12-21",
@@ -10051,8 +10056,8 @@
  },
  "Sela": {
   "first": "2026-11-30",
-  "jobs": 241,
-  "last": "2026-12-26"
+  "jobs": 242,
+  "last": "2026-12-27"
  },
  "Sela Binui -סלע בינוי": {
   "first": "2026-12-10",
@@ -10066,8 +10071,8 @@
  },
  "Semperis": {
   "first": "2026-12-01",
-  "jobs": 195,
-  "last": "2026-12-26"
+  "jobs": 197,
+  "last": "2026-12-27"
  },
  "SensePass": {
   "first": "2026-12-16",
@@ -10086,8 +10091,8 @@
  },
  "SentinelOne": {
   "first": "2026-11-29",
-  "jobs": 343,
-  "last": "2026-12-26"
+  "jobs": 345,
+  "last": "2026-12-27"
  },
  "Sentra": {
   "first": "2026-12-07",
@@ -10096,8 +10101,8 @@
  },
  "Sentrycs | Counter-Drone Solutions Adapting at the Speed of Threats": {
   "first": "2026-12-07",
-  "jobs": 115,
-  "last": "2026-12-25"
+  "jobs": 116,
+  "last": "2026-12-27"
  },
  "Seo Rush": {
   "first": "2026-12-01",
@@ -10111,8 +10116,8 @@
  },
  "ServiceNow": {
   "first": "2026-11-29",
-  "jobs": 655,
-  "last": "2026-12-26"
+  "jobs": 656,
+  "last": "2026-12-27"
  },
  "Servotronix Motion Control": {
   "first": "2026-11-29",
@@ -10214,6 +10219,11 @@
   "jobs": 127,
   "last": "2026-12-22"
  },
+ "Shir Jobs": {
+  "first": "2026-12-27",
+  "jobs": 1,
+  "last": "2026-12-27"
+ },
  "ShorSec Cyber Security": {
   "first": "2026-11-30",
   "jobs": 18,
@@ -10296,8 +10306,8 @@
  },
  "Similarweb": {
   "first": "2026-12-02",
-  "jobs": 538,
-  "last": "2026-12-26"
+  "jobs": 539,
+  "last": "2026-12-27"
  },
  "Simplex 3D": {
   "first": "2026-12-10",
@@ -10736,8 +10746,8 @@
  },
  "Sygnia": {
   "first": "2026-12-02",
-  "jobs": 128,
-  "last": "2026-12-26"
+  "jobs": 129,
+  "last": "2026-12-27"
  },
  "Synapse IONM": {
   "first": "2026-12-03",
@@ -10816,8 +10826,8 @@
  },
  "TAL Recruitment, Search & Consulting": {
   "first": "2026-12-06",
-  "jobs": 39,
-  "last": "2026-12-26"
+  "jobs": 40,
+  "last": "2026-12-27"
  },
  "TALI GOSHEN - TALENT & GROWTH": {
   "first": "2026-12-15",
@@ -10836,8 +10846,8 @@
  },
  "TAPI": {
   "first": "2026-12-02",
-  "jobs": 65,
-  "last": "2026-12-26"
+  "jobs": 66,
+  "last": "2026-12-27"
  },
  "TAR Ideal Concepts Ltd.": {
   "first": "2026-11-30",
@@ -10881,8 +10891,8 @@
  },
  "TELUS Digital": {
   "first": "2026-12-05",
-  "jobs": 16,
-  "last": "2026-12-26"
+  "jobs": 17,
+  "last": "2026-12-27"
  },
  "TERMINAL X": {
   "first": "2026-12-03",
@@ -11181,8 +11191,8 @@
  },
  "Teradyne": {
   "first": "2026-12-02",
-  "jobs": 108,
-  "last": "2026-12-26"
+  "jobs": 109,
+  "last": "2026-12-27"
  },
  "TerraSafe Ltd": {
   "first": "2026-12-22",
@@ -11226,8 +11236,8 @@
  },
  "The Center for Educational Technology (CET)": {
   "first": "2026-12-01",
-  "jobs": 62,
-  "last": "2026-12-26"
+  "jobs": 63,
+  "last": "2026-12-27"
  },
  "The Estée Lauder Companies Inc.": {
   "first": "2026-12-12",
@@ -11476,8 +11486,8 @@
  },
  "Transmit Security": {
   "first": "2026-11-29",
-  "jobs": 196,
-  "last": "2026-12-26"
+  "jobs": 197,
+  "last": "2026-12-27"
  },
  "Transocean": {
   "first": "2026-12-07",
@@ -11896,8 +11906,8 @@
  },
  "Varonis": {
   "first": "2026-12-02",
-  "jobs": 173,
-  "last": "2026-12-26"
+  "jobs": 174,
+  "last": "2026-12-27"
  },
  "Vatto": {
   "first": "2026-12-10",
@@ -12001,13 +12011,13 @@
  },
  "Vishay Intertechnology, Inc.": {
   "first": "2026-11-29",
-  "jobs": 221,
-  "last": "2026-12-26"
+  "jobs": 222,
+  "last": "2026-12-27"
  },
  "Vishay Precision Group, Inc. (VPG)": {
   "first": "2026-12-01",
-  "jobs": 268,
-  "last": "2026-12-26"
+  "jobs": 270,
+  "last": "2026-12-27"
  },
  "Vista Aircraft Maintenance": {
   "first": "2026-12-09",
@@ -12021,8 +12031,8 @@
  },
  "Viz.ai": {
   "first": "2026-12-04",
-  "jobs": 166,
-  "last": "2026-12-26"
+  "jobs": 167,
+  "last": "2026-12-27"
  },
  "Volcani Institute": {
   "first": "2026-12-02",
@@ -12086,8 +12096,8 @@
  },
  "WIN SOURCE": {
   "first": "2026-12-25",
-  "jobs": 65,
-  "last": "2026-12-26"
+  "jobs": 66,
+  "last": "2026-12-27"
  },
  "WNC Education": {
   "first": "2026-12-15",
@@ -12101,8 +12111,8 @@
  },
  "WalkMe": {
   "first": "2026-12-04",
-  "jobs": 331,
-  "last": "2026-12-26"
+  "jobs": 332,
+  "last": "2026-12-27"
  },
  "Walmart Global Tech": {
   "first": "2026-12-22",
@@ -12296,8 +12306,8 @@
  },
  "Wolt": {
   "first": "2026-11-29",
-  "jobs": 908,
-  "last": "2026-12-26"
+  "jobs": 909,
+  "last": "2026-12-27"
  },
  "Workday": {
   "first": "2026-12-03",
@@ -12396,8 +12406,8 @@
  },
  "Yael Korentec Technologies": {
   "first": "2026-11-29",
-  "jobs": 3507,
-  "last": "2026-12-26"
+  "jobs": 3512,
+  "last": "2026-12-27"
  },
  "Yanolja Go Global": {
   "first": "2026-12-03",
@@ -12451,8 +12461,8 @@
  },
  "Younited - Givat Haviva International School": {
   "first": "2026-12-26",
-  "jobs": 14,
-  "last": "2026-12-26"
+  "jobs": 15,
+  "last": "2026-12-27"
  },
  "Youropa Realestate": {
   "first": "2026-12-21",
@@ -12676,8 +12686,8 @@
  },
  "adidas": {
   "first": "2026-11-29",
-  "jobs": 233,
-  "last": "2026-12-26"
+  "jobs": 234,
+  "last": "2026-12-27"
  },
  "ai-mates": {
   "first": "2026-12-08",
@@ -12721,8 +12731,8 @@
  },
  "comblack": {
   "first": "2026-11-30",
-  "jobs": 4336,
-  "last": "2026-12-26"
+  "jobs": 4338,
+  "last": "2026-12-27"
  },
  "contreal.io": {
   "first": "2026-12-04",
@@ -12826,8 +12836,8 @@
  },
  "hms - Strategic Financial IT": {
   "first": "2026-11-29",
-  "jobs": 70,
-  "last": "2026-12-26"
+  "jobs": 71,
+  "last": "2026-12-27"
  },
  "https://good-job.co.il/": {
   "first": "2026-12-03",
@@ -12886,8 +12896,8 @@
  },
  "job goals": {
   "first": "2026-12-02",
-  "jobs": 46,
-  "last": "2026-12-26"
+  "jobs": 47,
+  "last": "2026-12-27"
  },
  "jobforallhr": {
   "first": "2026-11-29",
@@ -12936,8 +12946,8 @@
  },
  "monday.com": {
   "first": "2026-11-30",
-  "jobs": 841,
-  "last": "2026-12-26"
+  "jobs": 843,
+  "last": "2026-12-27"
  },
  "money-maker": {
   "first": "2026-12-20",
@@ -13316,13 +13326,13 @@
  },
  "מפעל מוביל בקרית גת": {
   "first": "2026-12-26",
-  "jobs": 4,
-  "last": "2026-12-26"
+  "jobs": 5,
+  "last": "2026-12-27"
  },
  "מרטנס | Mertens – מקבוצת מלם תים": {
   "first": "2026-12-01",
-  "jobs": 1610,
-  "last": "2026-12-26"
+  "jobs": 1612,
+  "last": "2026-12-27"
  },
  "מרפאה נוירולוגית בתל אביב": {
   "first": "2026-12-14",
