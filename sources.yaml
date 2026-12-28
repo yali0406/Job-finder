@@ -88,6 +88,7 @@ linkedin_queries:
   - "Corma"
   - "Ramon.Space"
   - "Edelbyte"
+  - "Apptimus"
   - "Pluto Security"
   - "Bites"
   - "Dreeze"
@@ -174,6 +175,7 @@ companies:
   - {name: "Check Point", ats: smartrecruiters, slug: "CheckPointSoftwareTechnologies2"}
   - {name: "CyberArk", ats: workday, slug: "paloaltonetworks|wd5|panwexternalcareers"}
   - NICE
+  - Apptimus
   - Amdocs
   - Microsoft Israel
   - Google Israel

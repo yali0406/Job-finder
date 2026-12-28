@@ -1,0 +1,11 @@
+name: probe
+on: {push: {paths: [".github/workflows/probe.yml"]}}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
+          for u in https://www.apptimus.com https://www.apptimus.com/careers https://apptimus.com/careers; do echo "== $u"; curl -sL -A "$UA" -m 20 "$u" | grep -oiE 'href="[^"]*(career|job|comeet|greenhouse|lever|ashby|workable|bamboo)[^"]*"' | sort -u | head; done
+          echo "== linkedin"
+          curl -sL -A "$UA" -m 20 "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Apptimus&location=Israel&start=0" | grep -oE '(base-search-card__title|base-search-card__subtitle|job-search-card__location)">[^<]*<[^>]*>[^<]*|href="https://il.linkedin.com/jobs/view/[^"?]*' | sed 's/<[^>]*>//g' | tr -s ' \n' ' ' ; echo
