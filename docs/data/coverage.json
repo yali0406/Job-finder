@@ -10,8 +10,8 @@
  "1Password": {
   "board": "ashby:1password",
   "status": "ok",
-  "jobs": 61,
-  "israel": 6
+  "jobs": 62,
+  "israel": 7
  },
  "365Scores": {
   "board": null,
@@ -292,7 +292,7 @@
  "Aleph": {
   "board": "lever:aleph",
   "status": "ok",
-  "jobs": 105,
+  "jobs": 107,
   "israel": 0
  },
  "AlgoSec": {
@@ -614,7 +614,7 @@
  "Arcadia": {
   "board": "lever:arcadia",
   "status": "ok",
-  "jobs": 12,
+  "jobs": 11,
   "israel": 0
  },
  "Aristocrat Interactive": {
@@ -844,7 +844,7 @@
  "Axonius": {
   "board": "greenhouse:axonius",
   "status": "ok",
-  "jobs": 19,
+  "jobs": 18,
   "israel": 8
  },
  "Ayalon Insurance": {
@@ -1451,7 +1451,9 @@
  },
  "Cengage Group": {
   "board": "workday:cengage|wd5|CengageEMEACareers",
-  "status": "dead",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0,
   "linkedin": {
    "at": "2026-12-28T13:45:38+00:00",
    "found": 0
@@ -1459,7 +1461,9 @@
  },
  "Cengage Group (US)": {
   "board": "workday:cengage|wd5|CengageNorthAmericaCareers",
-  "status": "dead",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0,
   "linkedin": {
    "at": "2026-12-28T13:45:38+00:00",
    "found": 0
@@ -1724,7 +1728,7 @@
  "Coinbase": {
   "board": "greenhouse:coinbase",
   "status": "ok",
-  "jobs": 214,
+  "jobs": 213,
   "israel": 1
  },
  "Coinflow": {
@@ -1908,7 +1912,7 @@
  "Crusoe": {
   "board": "ashby:Crusoe",
   "status": "ok",
-  "jobs": 243,
+  "jobs": 241,
   "israel": 3
  },
  "Customer.io": {
@@ -1972,7 +1976,7 @@
  "Cyera": {
   "board": "comeet:cyera/17.008",
   "status": "ok",
-  "jobs": 239,
+  "jobs": 240,
   "israel": 27
  },
  "Cylus": {
@@ -2235,9 +2239,7 @@
  },
  "Digital Turbine": {
   "board": "workday:digitalturbine|wd501|Digital_Turbine_External_Careers",
-  "status": "ok",
-  "jobs": 3,
-  "israel": 3
+  "status": "dead"
  },
  "DigitalOcean": {
   "board": "greenhouse:digitalocean98",
@@ -2395,9 +2397,7 @@
  },
  "Dynamic Yield": {
   "board": "workday:mastercard|wd1|CorporateCareers",
-  "status": "ok",
-  "jobs": 2,
-  "israel": 1,
+  "status": "dead",
   "linkedin": {
    "at": "2026-12-28T14:49:23+00:00",
    "found": 0
@@ -2450,8 +2450,8 @@
  "Echo": {
   "board": "ashby:echo.ai",
   "status": "ok",
-  "jobs": 19,
-  "israel": 11
+  "jobs": 17,
+  "israel": 9
  },
  "Eco": {
   "board": null,
@@ -2470,7 +2470,7 @@
  "Eightsleep": {
   "board": "ashby:eightsleep",
   "status": "ok",
-  "jobs": 33,
+  "jobs": 34,
   "israel": 0
  },
  "Eitan Medical": {
@@ -2612,7 +2612,7 @@
  "Engine": {
   "board": "greenhouse:engine",
   "status": "ok",
-  "jobs": 80,
+  "jobs": 78,
   "israel": 0
  },
  "Enso": {
@@ -3140,7 +3140,7 @@
  "Getwingapp": {
   "board": "lever:getwingapp",
   "status": "ok",
-  "jobs": 432,
+  "jobs": 433,
   "israel": 1
  },
  "Gilat": {
@@ -3317,7 +3317,9 @@
  },
  "HPE Israel": {
   "board": "workday:hpe|wd5|Jobsathpe",
-  "status": "dead"
+  "status": "ok",
+  "jobs": 10,
+  "israel": 8
  },
  "HUMAN": {
   "board": "ashby:HUMAN",
@@ -3438,7 +3440,7 @@
  "Horizon3.ai": {
   "board": "ashby:horizon3ai",
   "status": "ok",
-  "jobs": 180,
+  "jobs": 179,
   "israel": 0
  },
  "Hotjar": {
@@ -3661,7 +3663,9 @@
  },
  "Intel Israel": {
   "board": "workday:intel|wd1|External",
-  "status": "dead"
+  "status": "ok",
+  "jobs": 22,
+  "israel": 19
  },
  "Interview Engineering": {
   "board": "greenhouse:interviewengineering",
@@ -3762,7 +3766,7 @@
  "Jamf": {
   "board": "greenhouse:jamf",
   "status": "ok",
-  "jobs": 21,
+  "jobs": 22,
   "israel": 1
  },
  "Jazz": {
@@ -4719,7 +4723,9 @@
  },
  "Motorola Solutions Israel": {
   "board": "workday:motorolasolutions|wd5|Careers",
-  "status": "dead",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 10,
   "linkedin": {
    "at": "2026-12-28T16:49:57+00:00",
    "found": 1
@@ -4762,7 +4768,7 @@
  "NICE": {
   "board": "greenhouse:nice",
   "status": "ok",
-  "jobs": 159,
+  "jobs": 157,
   "israel": 17
  },
  "Nabucasa": {
@@ -4846,7 +4852,7 @@
  "Nebius": {
   "board": "greenhouse:nebius",
   "status": "ok",
-  "jobs": 314,
+  "jobs": 315,
   "israel": 30
  },
  "Neo Security": {
@@ -5108,7 +5114,7 @@
  "OPSWAT": {
   "board": "greenhouse:opswat",
   "status": "ok",
-  "jobs": 102,
+  "jobs": 103,
   "israel": 3
  },
  "Oasis Security": {
@@ -5150,7 +5156,7 @@
  "Okta": {
   "board": "greenhouse:okta",
   "status": "ok",
-  "jobs": 312,
+  "jobs": 311,
   "israel": 2
  },
  "Oktopost": {
@@ -5274,7 +5280,7 @@
  "Orca Security": {
   "board": "greenhouse:orcasecurity",
   "status": "ok",
-  "jobs": 14,
+  "jobs": 13,
   "israel": 2
  },
  "Orca-AI": {
@@ -5335,11 +5341,19 @@
  },
  "P2P.Org": {
   "board": "ashby:p2p.org",
-  "status": "dead"
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "PCB Technologies": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Pagaya": {
   "board": "greenhouse:pagaya",
@@ -5355,11 +5369,19 @@
  },
  "Palo Alto Networks (incl. CyberArk)": {
   "board": "workday:paloaltonetworks|wd5|panwexternalcareers",
-  "status": "dead"
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 10
+  }
  },
  "Pangea": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Pango": {
   "board": "comeet:pango/59.002",
@@ -5399,7 +5421,11 @@
  },
  "ParaZero": {
   "board": "careers_page:https://parazero.com/careers/",
-  "status": "dead"
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Paragon": {
   "board": "comeet:paragon/76.006",
@@ -5415,15 +5441,27 @@
  },
  "Pariplay": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Partner": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Partner Communications": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Partnerize": {
   "board": "greenhouse:partnerize",
@@ -5451,23 +5489,43 @@
  },
  "PayBox": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "PayPal Israel": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "PayPlus": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Payem": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Paygilant": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Payoneer": {
   "board": "greenhouse:payoneer",
@@ -5477,11 +5535,19 @@
  },
  "Paysafe Israel": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Payton": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Pazu": {
   "board": "comeet:pazu/67.001",
@@ -5491,7 +5557,11 @@
  },
  "Pazu Games": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Pebl": {
   "board": "ashby:pebl",
@@ -5501,16 +5571,24 @@
  },
  "Pecan": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 2
+  }
  },
  "Pecan AI": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Pendo": {
   "board": "greenhouse:pendo",
   "status": "ok",
-  "jobs": 21,
+  "jobs": 20,
   "israel": 2
  },
  "Pennylane": {
@@ -5533,7 +5611,11 @@
  },
  "Percepto": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Percona": {
   "board": "ashby:percona",
@@ -5543,7 +5625,11 @@
  },
  "Perion": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Perion Network": {
   "board": "greenhouse:perionnetworkltd",
@@ -5553,15 +5639,27 @@
  },
  "Permit.io": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Perrigo Israel": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Persona.ly": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 1
+  }
  },
  "Personetics": {
   "board": "comeet_api:83.00A|38A11B2A9E018C60153C714A9E38A",
@@ -5583,11 +5681,19 @@
  },
  "Phoenix Insurance": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Pillar Security": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Ping Identity": {
   "board": "greenhouse:pingidentity",
@@ -5597,7 +5703,11 @@
  },
  "Pipe Israel": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Pixel sight": {
   "board": "comeet:pixelsight/7B.00E",
@@ -5625,7 +5735,11 @@
  },
  "Planck": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "PlanetScale": {
   "board": "greenhouse:planetscale",
@@ -5635,7 +5749,11 @@
  },
  "Plarium": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Plasma": {
   "board": "ashby:plasma",
@@ -5657,15 +5775,27 @@
  },
  "Playbuzz": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Playstudios": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Playstudios Israel": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Playtech": {
   "board": "smartrecruiters:playtech",
@@ -5681,23 +5811,43 @@
  },
  "Playtika": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Playwire": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Pliops": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Plus500": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 2
+  }
  },
  "Pluxee Israel": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "PointFive": {
   "board": "ashby:pointfive",
@@ -5707,7 +5857,11 @@
  },
  "Pointer": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Polygon Labs": {
   "board": "ashby:polygon-labs",
@@ -5717,7 +5871,11 @@
  },
  "Polyrizon": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Poolside": {
   "board": "ashby:poolside",
@@ -5757,7 +5915,11 @@
  },
  "Priortech": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Process Street": {
   "board": "greenhouse:processstreet",
@@ -5767,19 +5929,35 @@
  },
  "Product Madness": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Product Madness Israel": {
   "board": "workday:aristocrat|wd3|AristocratExternalCareersSite",
-  "status": "dead"
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Prompt Security": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Prospera": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Proton": {
   "board": "greenhouse:proton",
@@ -5789,7 +5967,11 @@
  },
  "Psagot": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Pulsenmore": {
   "board": "comeet_api:68.00B|86B328232824358194110D61941435810D60",
@@ -5799,11 +5981,19 @@
  },
  "PwC Israel": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 1
+  }
  },
  "Pynt": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Qedma": {
   "board": "comeet_api:7A.006|A76493A344E14EC029D853B01F621F62A76",
@@ -5849,7 +6039,11 @@
  },
  "Quest Software": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Questrade ": {
   "board": "greenhouse:questrade",
@@ -5883,11 +6077,19 @@
  },
  "REE": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "REE Automotive": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Radformation": {
   "board": "lever:radformation",
@@ -5897,15 +6099,27 @@
  },
  "Radiant Security": {
   "board": "greenhouse:radiantsecurity",
-  "status": "dead"
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Radware": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Rafael": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 3
+  }
  },
  "Rail Vision": {
   "board": "comeet_api:84.000|4801680168016802880D800D800480",
@@ -5915,15 +6129,27 @@
  },
  "Rami Levy": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Rapac": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Rapid7 Israel": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Rapyd": {
   "board": "comeet:rapyd/73.00E",
@@ -5945,7 +6171,11 @@
  },
  "Rec Room": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Reco": {
   "board": "comeet:reco/3A.00D",
@@ -5955,12 +6185,16 @@
  },
  "Red Hat Israel": {
   "board": "workday:redhat|wd5|jobs",
-  "status": "dead"
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Reddit": {
   "board": "greenhouse:reddit",
   "status": "ok",
-  "jobs": 171,
+  "jobs": 169,
   "israel": 0
  },
  "Redis": {
@@ -5984,7 +6218,7 @@
  "Reflectiz": {
   "board": "comeet_api:CA.008|AC84B7840B035E82058AC8564035E856402058",
   "status": "ok",
-  "jobs": 7,
+  "jobs": 8,
   "israel": 2
  },
  "Regulus": {
@@ -6007,7 +6241,11 @@
  },
  "Remepy": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Remote.com": {
   "board": "greenhouse:remote",
@@ -6059,7 +6297,11 @@
  },
  "Rewire": {
   "board": null,
-  "status": "no board"
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Rho Israel": {
   "board": "ashby:rho",
@@ -6087,7 +6329,11 @@
  },
  "Riverside": {
   "board": "comeet:riverside-fm/66.009",
-  "status": "dead"
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T17:46:48+00:00",
+   "found": 0
+  }
  },
  "Rivhit": {
   "board": null,
@@ -6202,7 +6448,7 @@
  "Sanity": {
   "board": "ashby:sanity",
   "status": "ok",
-  "jobs": 35,
+  "jobs": 34,
   "israel": 0
  },
  "Sapiens": {
@@ -6218,7 +6464,7 @@
  "Sardine Israel": {
   "board": "ashby:sardine",
   "status": "ok",
-  "jobs": 36,
+  "jobs": 34,
   "israel": 0
  },
  "SatixFy": {
@@ -6386,7 +6632,7 @@
  "Shield": {
   "board": "ashby:shield",
   "status": "ok",
-  "jobs": 726,
+  "jobs": 731,
   "israel": 1
  },
  "ShieldFC": {
@@ -6418,7 +6664,7 @@
  "Sideinc": {
   "board": "workable:sideinc",
   "status": "ok",
-  "jobs": 386,
+  "jobs": 385,
   "israel": 11
  },
  "Siebert Financial": {
@@ -6508,7 +6754,7 @@
  "Snowflake": {
   "board": "ashby:snowflake",
   "status": "ok",
-  "jobs": 393,
+  "jobs": 392,
   "israel": 3
  },
  "Snyk": {
@@ -8116,13 +8362,13 @@
  "Zscaler": {
   "board": "greenhouse:zscaler",
   "status": "ok",
-  "jobs": 312,
+  "jobs": 311,
   "israel": 1
  },
  "Zscaler Israel": {
   "board": "greenhouse:zscaler",
   "status": "ok",
-  "jobs": 312,
+  "jobs": 311,
   "israel": 1
  },
  "Zyg": {
@@ -8212,7 +8458,7 @@
  "n8n": {
   "board": "ashby:n8n",
   "status": "ok",
-  "jobs": 77,
+  "jobs": 78,
   "israel": 0
  },
  "oak": {
