@@ -14,6 +14,8 @@ ROLE_PATTERNS = {
     "Operations": r"payments?\b|settlement|reconciliation|chargeback|acquiring|merchant (ops|operations|support|onboarding)|operations|\bops\b|bizops|biz ops|revops|revenue ops|sales ops|תפעול|אופרציה",
     "Business Development": r"business development|\bbdr\b|account development|lead generation|inside sales|partnerships? (associate|coordinator|specialist|representative)|פיתוח עסקי",
     "Production Support / Integration": r"production (support|engineer|operations|ops)|application support|app support|technical operations|tech ops|integration (engineer|specialist)|implementation engineer|solutions? engineer|incident (manager|engineer)",
+    "Implementation": r"implementation (specialist|consultant|manager|engineer|lead)|\bimplementer\b|onboarding specialist|מטמיע|מטמיעה|מטמיעות|הטמעה|הטמעת",
+    "QA (junior)": r"\bqa\b|quality assurance|software tester|manual tester|test engineer|בודק[/ת.]*\s*תוכנה|בדיקות תוכנה",
     "Product Manager": r"product manager|product owner|\bapm\b|associate product|מנהל[ת]? מוצר",
 }
 EXCLUDE = re.compile(
@@ -92,7 +94,10 @@ financial, risk, fraud, payments, operations, etc.; the domain alone is never a 
 (payments ops analyst/specialist, settlements, reconciliation, chargebacks, merchant onboarding) is an especially
 strong match for this candidate's background. Equally strong (the best use of his Nuvei production and payments
 experience): Production Support / Application Support engineer, Technical Operations, Integration / Implementation engineer (APIs, webhooks, SQL, monitoring, RCA).
-Junior SRE/DevOps is the next step up and also a target. NOC/OCC monitoring analyst, Affiliate Manager and technical
+Junior SRE/DevOps is the next step up and also a target. Also targets: implementation / rollout roles (מטמיע/ה, implementation specialist: introducing
+systems or AI tools to users, training, adoption, field work), a good fit for his Information Systems degree and
+user-facing background; and junior QA / manual software tester roles (API testing with Postman, SQL, SAP), which
+fit as an entry path. Score these like other targets. NOC/OCC monitoring analyst, Affiliate Manager and technical
 support (support engineer / tier 1-3 tech support / helpdesk) roles are NOT wanted: score those 0-20.
 - 80-100: role type is a target, seniority is junior/entry or "1-2 years", most required skills match.
 - 60-79: good role type, some gaps or asks for ~2-3 years.
