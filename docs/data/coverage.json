@@ -1,0 +1,7202 @@
+{
+ "10bis": {
+  "board": null,
+  "status": "no board"
+ },
+ "1Password": {
+  "board": "ashby:1password",
+  "status": "ok",
+  "jobs": 61,
+  "israel": 6
+ },
+ "365Scores": {
+  "board": null,
+  "status": "no board"
+ },
+ "44 ventures": {
+  "board": "comeet:44ventures/18.001",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "4M Analytics": {
+  "board": "ashby:4M",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 2
+ },
+ "7AI": {
+  "board": "ashby:sevenai",
+  "status": "ok",
+  "jobs": 45,
+  "israel": 0
+ },
+ "888": {
+  "board": null,
+  "status": "no board"
+ },
+ "8fig": {
+  "board": "comeet:8fig/08.004",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "9 Million": {
+  "board": null,
+  "status": "no board"
+ },
+ "A Security": {
+  "board": "comeet:a_security/EA.007",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 2
+ },
+ "AI21 Labs": {
+  "board": "comeet:ai21/E6.001",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 2
+ },
+ "AITAN": {
+  "board": null,
+  "status": "no board"
+ },
+ "AKA Food": {
+  "board": "comeet:aka_food/79.00D",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "ASM": {
+  "board": "greenhouse:asm",
+  "status": "ok",
+  "jobs": 548,
+  "israel": 3
+ },
+ "Abnormal Security": {
+  "board": "greenhouse:abnormalsecurity",
+  "status": "dead"
+ },
+ "Above Security": {
+  "board": "comeet:abovesecurity/FA.00D",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Abra Information Technologies": {
+  "board": null,
+  "status": "no board"
+ },
+ "Abra R&D": {
+  "board": "comeet:abra_rnd/15.007",
+  "status": "ok",
+  "jobs": 39,
+  "israel": 39
+ },
+ "Accenture Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Act Security": {
+  "board": "ashby:act-security",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 5
+ },
+ "Actelis": {
+  "board": null,
+  "status": "no board"
+ },
+ "Activefence": {
+  "board": null,
+  "status": "no board"
+ },
+ "Adaptive6": {
+  "board": "comeet:adaptive6/AA.000",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 1
+ },
+ "Aeronautics": {
+  "board": null,
+  "status": "no board"
+ },
+ "Affirm": {
+  "board": "greenhouse:affirm",
+  "status": "ok",
+  "jobs": 199,
+  "israel": 0
+ },
+ "Agora": {
+  "board": "comeet:agora/08.007",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 4
+ },
+ "Aidoc": {
+  "board": "greenhouse:aidocmedical",
+  "status": "ok",
+  "jobs": 42,
+  "israel": 31
+ },
+ "Aikidosecurity": {
+  "board": "recruitee:aikidosecurity",
+  "status": "ok",
+  "jobs": 82,
+  "israel": 2
+ },
+ "Aim Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "Aios": {
+  "board": "ashby:aios",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 1
+ },
+ "Airbyte": {
+  "board": "ashby:airbyte",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 0
+ },
+ "Airis Labs": {
+  "board": null,
+  "status": "no board"
+ },
+ "Airslate": {
+  "board": "lever:airslate",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 3
+ },
+ "Airwallex": {
+  "board": "ashby:airwallex",
+  "status": "ok",
+  "jobs": 522,
+  "israel": 5
+ },
+ "Aitech": {
+  "board": "comeet:aitechsystems/88.004",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 2
+ },
+ "Aitech Systems": {
+  "board": "comeet_api:88.004|88433183B9C110844204CA43318033180",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 2
+ },
+ "Ajax": {
+  "board": "lever:ajax",
+  "status": "ok",
+  "jobs": 173,
+  "israel": 0
+ },
+ "Akamai": {
+  "board": null,
+  "status": "no board"
+ },
+ "Akamai Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Akeyless": {
+  "board": "comeet:akeyless/27.006",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 6
+ },
+ "Akuity": {
+  "board": "greenhouse:akuity",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 0
+ },
+ "Alan": {
+  "board": "ashby:alan",
+  "status": "ok",
+  "jobs": 118,
+  "israel": 0
+ },
+ "Alarum": {
+  "board": null,
+  "status": "no board"
+ },
+ "Aleph": {
+  "board": "lever:aleph",
+  "status": "ok",
+  "jobs": 107,
+  "israel": 0
+ },
+ "AlgoSec": {
+  "board": "comeet:algosec/71.006",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 1
+ },
+ "Algolia": {
+  "board": "greenhouse:algolia",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 0
+ },
+ "Alice": {
+  "board": "comeet:alice/D5.005",
+  "status": "ok",
+  "jobs": 32,
+  "israel": 14
+ },
+ "Aligned": {
+  "board": "greenhouse:aligned",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 3
+ },
+ "Alison.ai": {
+  "board": "comeet_api:A9.00D|9AD43BB9AD571526B40571501D073061",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "AllCloud": {
+  "board": "comeet_api:71.008|1785E0758A482F01785E01782F05E0",
+  "status": "ok",
+  "jobs": 30,
+  "israel": 15
+ },
+ "Allied Universal Electronic Monitoring": {
+  "board": "comeet:allied-universal-em/C2.00D",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Allot": {
+  "board": null,
+  "status": "no board"
+ },
+ "Alloy Israel": {
+  "board": "greenhouse:alloy",
+  "status": "ok",
+  "jobs": 28,
+  "israel": 0
+ },
+ "Alma Lasers": {
+  "board": "comeet:almalasers/67.006",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 6
+ },
+ "Alpaca": {
+  "board": "greenhouse:alpaca",
+  "status": "ok",
+  "jobs": 72,
+  "israel": 0
+ },
+ "Alpha Design Ai Inc": {
+  "board": "ashby:alpha-design-ai-inc",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 1
+ },
+ "Alta": {
+  "board": "greenhouse:alta",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 6
+ },
+ "Altshuler Shaham": {
+  "board": null,
+  "status": "no board"
+ },
+ "Aman Group": {
+  "board": "careers_page:https://www.aman-global.com/careers/bi-big-data-dba/",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 8
+ },
+ "Amazon Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Amdocs": {
+  "board": null,
+  "status": "no board"
+ },
+ "Amplemarket": {
+  "board": "greenhouse:amplemarket",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 0
+ },
+ "Anagram": {
+  "board": "ashby:Anagram",
+  "status": "dead"
+ },
+ "Analyst IMS": {
+  "board": null,
+  "status": "no board"
+ },
+ "Anchor": {
+  "board": "comeet:anchorfintech/87.00D",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 4
+ },
+ "Andromeda": {
+  "board": "ashby:andromeda",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 0
+ },
+ "Anecdotes": {
+  "board": null,
+  "status": "no board"
+ },
+ "Angel One": {
+  "board": null,
+  "status": "no board"
+ },
+ "Anodot": {
+  "board": null,
+  "status": "no board"
+ },
+ "Answerthis": {
+  "board": "ashby:answerthis",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 0
+ },
+ "Anyclip": {
+  "board": null,
+  "status": "no board"
+ },
+ "Anyword": {
+  "board": "comeet:anyword/30.00B",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Anzu": {
+  "board": null,
+  "status": "no board"
+ },
+ "Apiiro": {
+  "board": "greenhouse:apiiro",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "Aporia": {
+  "board": null,
+  "status": "no board"
+ },
+ "AppLovin Israel": {
+  "board": "greenhouse:applovin",
+  "status": "ok",
+  "jobs": 34,
+  "israel": 0
+ },
+ "Appcharge": {
+  "board": null,
+  "status": "no board"
+ },
+ "Appcues": {
+  "board": "ashby:Appcues",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Appdome": {
+  "board": "comeet_api:E6.005|6E5295EDCA304314AF03043295E1B942279",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 3
+ },
+ "Apple Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Applied Materials Israel": {
+  "board": "workday:amat|wd1|External",
+  "status": "dead"
+ },
+ "AppsFlyer": {
+  "board": "greenhouse:appsflyer",
+  "status": "ok",
+  "jobs": 39,
+  "israel": 17
+ },
+ "Appstock": {
+  "board": "comeet:appstock/DA.003",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "April": {
+  "board": "ashby:april",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 1
+ },
+ "Aqua Security": {
+  "board": "comeet_api:91.001|191644966966644E194B3191644644",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 3
+ },
+ "Aquant": {
+  "board": "ashby:Aquant",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 1
+ },
+ "Arago": {
+  "board": "ashby:arago",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 9
+ },
+ "Arbe": {
+  "board": null,
+  "status": "no board"
+ },
+ "Arbe Robotics": {
+  "board": "comeet_api:C6.001|6C12886D821B0414432886144328862F472F47",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 7
+ },
+ "Arbitrip": {
+  "board": "comeet_api:BA.007|AB74B01404A202520254B01156E606F156E55B8",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 2
+ },
+ "Arcadia": {
+  "board": "lever:arcadia",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 0
+ },
+ "Aristocrat Interactive": {
+  "board": null,
+  "status": "no board"
+ },
+ "Arkency": {
+  "board": null,
+  "status": "no board"
+ },
+ "Arkia": {
+  "board": null,
+  "status": "no board"
+ },
+ "Armis": {
+  "board": "smartrecruiters:armis",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Arnica": {
+  "board": null,
+  "status": "no board"
+ },
+ "Arpeely": {
+  "board": "comeet:arpeely/57.001",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 13
+ },
+ "Artlist": {
+  "board": "comeet:artlist/85.003",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 8
+ },
+ "Aryon Security": {
+  "board": "careers_links:https://www.aryon.security/careers|/positions",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "Aryt Industries": {
+  "board": null,
+  "status": "no board"
+ },
+ "Ashby": {
+  "board": "ashby:ashby",
+  "status": "ok",
+  "jobs": 57,
+  "israel": 0
+ },
+ "Ashley Digital": {
+  "board": "greenhouse:ashleydigital",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 5
+ },
+ "Asio Technologies": {
+  "board": "comeet:asiotechnologies/7B.002",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 13
+ },
+ "Ask-AI": {
+  "board": "comeet:askai/1A.00C",
+  "status": "dead"
+ },
+ "Astera Labs": {
+  "board": "greenhouse:asteralabs",
+  "status": "ok",
+  "jobs": 180,
+  "israel": 45
+ },
+ "Astrix": {
+  "board": null,
+  "status": "no board"
+ },
+ "At-Bay": {
+  "board": "greenhouse:atbayjobs",
+  "status": "ok",
+  "jobs": 23,
+  "israel": 0
+ },
+ "Atera": {
+  "board": null,
+  "status": "no board"
+ },
+ "Atidot": {
+  "board": null,
+  "status": "no board"
+ },
+ "Atlassian": {
+  "board": "atlassian:atlassian",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Atticus": {
+  "board": "ashby:atticus",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 0
+ },
+ "Attil": {
+  "board": "comeet:joinattil/38.00A",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 5
+ },
+ "AudioCodes": {
+  "board": null,
+  "status": "no board"
+ },
+ "Augury": {
+  "board": "greenhouse:augury",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 1
+ },
+ "AutoDS": {
+  "board": "greenhouse:autods",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 1
+ },
+ "Autobrains": {
+  "board": "comeet:autobrains/57.004",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 1
+ },
+ "Autofleet": {
+  "board": "workable:autofleet",
+  "status": "dead"
+ },
+ "Automat-it": {
+  "board": "comeet:automatit/26.003",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 3
+ },
+ "Automattic": {
+  "board": "greenhouse:automatticcareers",
+  "status": "dead"
+ },
+ "Autotalks": {
+  "board": null,
+  "status": "no board"
+ },
+ "Ava Labs": {
+  "board": "ashby:ava-labs",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 0
+ },
+ "Aviagames": {
+  "board": null,
+  "status": "no board"
+ },
+ "Awesome Motive": {
+  "board": "workable:awesomemotive",
+  "status": "dead"
+ },
+ "Axon": {
+  "board": "greenhouse:axon",
+  "status": "ok",
+  "jobs": 447,
+  "israel": 3
+ },
+ "Axonius": {
+  "board": "greenhouse:axonius",
+  "status": "ok",
+  "jobs": 19,
+  "israel": 8
+ },
+ "Ayalon Insurance": {
+  "board": null,
+  "status": "no board"
+ },
+ "Azrieli Group": {
+  "board": "bamboohr:azrielifoundation",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "B12": {
+  "board": "greenhouse:b12",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 0
+ },
+ "BIRD Aerosystems": {
+  "board": "comeet:birdaero/97.006",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 12
+ },
+ "BIScience": {
+  "board": "comeet_api:0A.00B|A0B464D1E213237141603C42282CA0B5058",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "BOA Ideas": {
+  "board": "comeet:boaideas/EA.009",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Bagira": {
+  "board": "comeet:bagirasystems/47.006",
+  "status": "ok",
+  "jobs": 37,
+  "israel": 20
+ },
+ "BairesDev": {
+  "board": null,
+  "status": "no board"
+ },
+ "Balance": {
+  "board": "comeet_api:67.008|7682C70163833D81DA042A833D876842A8ED0",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 1
+ },
+ "Bank Hapoalim": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bank Jerusalem": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bank Leumi": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bank Yahav": {
+  "board": null,
+  "status": "no board"
+ },
+ "Base44": {
+  "board": "smartrecruiters:Wix2",
+  "status": "ok",
+  "jobs": 41,
+  "israel": 41
+ },
+ "Bay": {
+  "board": "ashby:bay",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 3
+ },
+ "Beach Bum": {
+  "board": "ashby:beach-bum",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "BeamUP": {
+  "board": "greenhouse:beamup",
+  "status": "dead"
+ },
+ "Beamr": {
+  "board": null,
+  "status": "no board"
+ },
+ "Beekeeper": {
+  "board": null,
+  "status": "no board"
+ },
+ "Beewise": {
+  "board": "comeet:beewise/0B.001",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 2
+ },
+ "Behalf": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bending Spoons Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bengigi": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bestow": {
+  "board": "ashby:bestow",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 0
+ },
+ "Bettersource": {
+  "board": "breezy:bettersource",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Bezeq": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bezeq International": {
+  "board": null,
+  "status": "no board"
+ },
+ "BigID": {
+  "board": "greenhouse:bigid",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 3
+ },
+ "Bigabid": {
+  "board": null,
+  "status": "no board"
+ },
+ "BioCatch": {
+  "board": "comeet:biocatch/03.00E",
+  "status": "ok",
+  "jobs": 26,
+  "israel": 13
+ },
+ "Biolojic Design, Ltd.": {
+  "board": "comeet:biolojicdesign/7B.006",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "Bits of Gold": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bituach Yashir": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bitwarden": {
+  "board": "greenhouse:bitwarden",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 0
+ },
+ "Bizi": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bizzabo": {
+  "board": "comeet:bizzabo/A5.000",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Black Duck Software, Inc.": {
+  "board": "greenhouse:blackduck",
+  "status": "ok",
+  "jobs": 48,
+  "israel": 1
+ },
+ "Blaise": {
+  "board": "ashby:blaise",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 2
+ },
+ "Blender": {
+  "board": null,
+  "status": "no board"
+ },
+ "Blenderbox": {
+  "board": "breezy:blenderbox",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 0
+ },
+ "Blink": {
+  "board": "comeet:blinkops/C7.004",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 3
+ },
+ "BlinkOps": {
+  "board": null,
+  "status": "no board"
+ },
+ "Block (Cash App)": {
+  "board": "greenhouse:block",
+  "status": "ok",
+  "jobs": 174,
+  "israel": 0
+ },
+ "Blockaid": {
+  "board": "comeet:blockaid/69.00B",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 2
+ },
+ "BlueGreen Water Technologies": {
+  "board": "comeet:bgtechs/E6.00D",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Bluevine": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bluewhite": {
+  "board": "comeet:bluewhite/D5.00D",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Bold": {
+  "board": "greenhouse:bold",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Bond Sports": {
+  "board": "comeet:bondsports/F7.009",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 2
+ },
+ "BondIT": {
+  "board": null,
+  "status": "no board"
+ },
+ "Booking.com Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Bounce AI": {
+  "board": "comeet:finbounce/E9.00C",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 2
+ },
+ "Braeburn": {
+  "board": "greenhouse:braeburn",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 0
+ },
+ "BrainPOP": {
+  "board": "greenhouse:brainpop",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 0
+ },
+ "Brainsway": {
+  "board": null,
+  "status": "no board"
+ },
+ "BrandShield": {
+  "board": null,
+  "status": "no board"
+ },
+ "Brava Security": {
+  "board": "careers_page:https://brava.security/careers",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Brave Software": {
+  "board": "greenhouse:brave",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 0
+ },
+ "Brex": {
+  "board": "greenhouse:brex",
+  "status": "ok",
+  "jobs": 283,
+  "israel": 0
+ },
+ "Bridgewise": {
+  "board": "comeet:bridgewise/F9.009",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 9
+ },
+ "Bright Data": {
+  "board": "comeet:brightdata/88.007",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 1
+ },
+ "Bringg": {
+  "board": "greenhouse:bringg",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Browsi": {
+  "board": "comeet_api:F3.00B|3FB13E7FEC13E70BF1BF13FB13E7BF1",
+  "status": "dead"
+ },
+ "BtoBet": {
+  "board": null,
+  "status": "no board"
+ },
+ "Buffer": {
+  "board": "ashby:buffer",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Buildots": {
+  "board": null,
+  "status": "no board"
+ },
+ "Buyme": {
+  "board": "comeet:buyme/B2.008",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Bynet": {
+  "board": null,
+  "status": "no board"
+ },
+ "CEVA": {
+  "board": "comeet:ceva/76.005",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 14
+ },
+ "CHEQ": {
+  "board": "comeet:cheq/65.005",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 2
+ },
+ "CTERA": {
+  "board": "comeet:ctera/A0.003",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Cadence Israel": {
+  "board": "workday:cadence|wd1|External_Careers",
+  "status": "dead"
+ },
+ "Cal": {
+  "board": null,
+  "status": "no board"
+ },
+ "Camtek": {
+  "board": null,
+  "status": "no board"
+ },
+ "Camunda": {
+  "board": "ashby:camunda",
+  "status": "ok",
+  "jobs": 46,
+  "israel": 2
+ },
+ "Candex": {
+  "board": "ashby:candex",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 3
+ },
+ "Candivore": {
+  "board": null,
+  "status": "no board"
+ },
+ "Canonical": {
+  "board": "greenhouse:canonical",
+  "status": "ok",
+  "jobs": 319,
+  "israel": 0
+ },
+ "Canopy": {
+  "board": "greenhouse:canopycare",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Capitolis": {
+  "board": "greenhouse:capitolis",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Cardcom": {
+  "board": null,
+  "status": "no board"
+ },
+ "Carrot Fertility": {
+  "board": "greenhouse:carrotfertility",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 0
+ },
+ "Cast AI": {
+  "board": "greenhouse:castaigroupinc",
+  "status": "ok",
+  "jobs": 30,
+  "israel": 0
+ },
+ "Castro": {
+  "board": null,
+  "status": "no board"
+ },
+ "Cato Networks": {
+  "board": "greenhouse:catonetworks",
+  "status": "ok",
+  "jobs": 104,
+  "israel": 43
+ },
+ "Cellcom": {
+  "board": null,
+  "status": "no board"
+ },
+ "Cellebrite": {
+  "board": null,
+  "status": "no board"
+ },
+ "Celonis": {
+  "board": "greenhouse:celonis",
+  "status": "ok",
+  "jobs": 254,
+  "israel": 0
+ },
+ "Cengage Group": {
+  "board": "workday:cengage|wd5|CengageEMEACareers",
+  "status": "dead"
+ },
+ "Cengage Group (US)": {
+  "board": "workday:cengage|wd5|CengageNorthAmericaCareers",
+  "status": "dead"
+ },
+ "Ceragon": {
+  "board": "comeet:ceragon/D3.003",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 9
+ },
+ "Chainalysis": {
+  "board": "ashby:chainalysis-careers",
+  "status": "ok",
+  "jobs": 52,
+  "israel": 10
+ },
+ "Chainguard": {
+  "board": "greenhouse:chainguard",
+  "status": "ok",
+  "jobs": 84,
+  "israel": 0
+ },
+ "Chainlink Labs": {
+  "board": null,
+  "status": "no board"
+ },
+ "Chalk": {
+  "board": "ashby:chalk",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 1
+ },
+ "Chamelio": {
+  "board": "ashby:chamelio",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 5
+ },
+ "ChargeAfter": {
+  "board": "comeet:chargeafter/C5.004",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 0
+ },
+ "Chargeflow": {
+  "board": null,
+  "status": "no board"
+ },
+ "Check Point": {
+  "board": "smartrecruiters:CheckPointSoftwareTechnologies2",
+  "status": "ok",
+  "jobs": 39,
+  "israel": 39
+ },
+ "Check-Cap": {
+  "board": null,
+  "status": "no board"
+ },
+ "Checkly": {
+  "board": "ashby:checkly",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Checkmarx": {
+  "board": "comeet:checkmarx/C0.008",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 1
+ },
+ "Circle": {
+  "board": "ashby:circle",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 0
+ },
+ "CircleCI": {
+  "board": "greenhouse:circleci",
+  "status": "ok",
+  "jobs": 17,
+  "israel": 0
+ },
+ "Cisco Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Citadel Cyber Security": {
+  "board": "greenhouse:citadelcybersecurity",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 6
+ },
+ "Citi Israel": {
+  "board": "workday:citi|wd5|2",
+  "status": "dead"
+ },
+ "Clal Insurance": {
+  "board": null,
+  "status": "no board"
+ },
+ "Clarity": {
+  "board": null,
+  "status": "no board"
+ },
+ "Claroty": {
+  "board": "comeet:Claroty/F2.004",
+  "status": "ok",
+  "jobs": 42,
+  "israel": 13
+ },
+ "Classiq": {
+  "board": null,
+  "status": "no board"
+ },
+ "Clear Street": {
+  "board": "greenhouse:clearstreet",
+  "status": "ok",
+  "jobs": 28,
+  "israel": 0
+ },
+ "ClickHouse": {
+  "board": "ashby:clickhouse",
+  "status": "ok",
+  "jobs": 229,
+  "israel": 8
+ },
+ "Clinch": {
+  "board": "comeet:clinch/42.007",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 3
+ },
+ "Clipboard": {
+  "board": "ashby:clipboard",
+  "status": "ok",
+  "jobs": 31,
+  "israel": 0
+ },
+ "Close": {
+  "board": "ashby:close",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "CloudZone": {
+  "board": null,
+  "status": "no board"
+ },
+ "Cloudbeds": {
+  "board": "greenhouse:cloudbeds",
+  "status": "ok",
+  "jobs": 59,
+  "israel": 0
+ },
+ "Cloudbees": {
+  "board": "ashby:cloudbees",
+  "status": "ok",
+  "jobs": 25,
+  "israel": 1
+ },
+ "Cloudflare": {
+  "board": "greenhouse:cloudflare",
+  "status": "ok",
+  "jobs": 540,
+  "israel": 0
+ },
+ "Cloudinary": {
+  "board": "lever:cloudinary",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 7
+ },
+ "Cloudride": {
+  "board": "careers_page:https://www.cloudride.co.il/careers/",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Clover Security": {
+  "board": "comeet:clover_security/7A.00A",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 6
+ },
+ "Coca-Cola Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "CodeMonkey": {
+  "board": "careers_page:https://www.codemonkey.com/jobs/",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 6
+ },
+ "CodeValue": {
+  "board": "comeet:codevalue/81.009",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 12
+ },
+ "Cognata": {
+  "board": null,
+  "status": "no board"
+ },
+ "Cognition": {
+  "board": "ashby:cognition",
+  "status": "ok",
+  "jobs": 188,
+  "israel": 1
+ },
+ "Cognyte": {
+  "board": "comeet:cognyte/F2.009",
+  "status": "ok",
+  "jobs": 29,
+  "israel": 8
+ },
+ "Coinbase": {
+  "board": "greenhouse:coinbase",
+  "status": "ok",
+  "jobs": 214,
+  "israel": 1
+ },
+ "Coinflow": {
+  "board": "ashby:Coinflow",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 0
+ },
+ "Coinmama": {
+  "board": null,
+  "status": "no board"
+ },
+ "Colmex": {
+  "board": "comeet:cglms/69.003",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Colu": {
+  "board": null,
+  "status": "no board"
+ },
+ "Comm-IT": {
+  "board": "comeet:comm-it/76.008",
+  "status": "ok",
+  "jobs": 127,
+  "israel": 47
+ },
+ "Commbox": {
+  "board": "comeet:commbox/0A.001",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 2
+ },
+ "Commit": {
+  "board": null,
+  "status": "no board"
+ },
+ "Como": {
+  "board": "ashby:como",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 4
+ },
+ "Configu": {
+  "board": null,
+  "status": "no board"
+ },
+ "Conifers.ai": {
+  "board": "greenhouse:conifersaicareers",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 3
+ },
+ "Connecteam": {
+  "board": "greenhouse:connecteam",
+  "status": "ok",
+  "jobs": 82,
+  "israel": 16
+ },
+ "Consensys": {
+  "board": "greenhouse:consensys",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 0
+ },
+ "Constructor": {
+  "board": "ashby:constructor",
+  "status": "ok",
+  "jobs": 35,
+  "israel": 0
+ },
+ "Contentstack": {
+  "board": "greenhouse:contentstack",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 0
+ },
+ "Contra": {
+  "board": "ashby:contra",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 0
+ },
+ "Controlup": {
+  "board": "lever:controlup",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 2
+ },
+ "Coralogix": {
+  "board": "comeet_site:https://coralogix.com/careers/",
+  "status": "ok",
+  "jobs": 34,
+  "israel": 4
+ },
+ "Core-VA Solutions": {
+  "board": "workable:core-va-solutions",
+  "status": "dead"
+ },
+ "Coro": {
+  "board": "comeet_api:08.00A|80A303C28320181E2028485A485A4050181E",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Coverwallet": {
+  "board": null,
+  "status": "no board"
+ },
+ "CrazyLabs": {
+  "board": "comeet:crazylabs/32.00E",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 1
+ },
+ "Credi": {
+  "board": null,
+  "status": "no board"
+ },
+ "Credo": {
+  "board": "ashby:credo",
+  "status": "ok",
+  "jobs": 25,
+  "israel": 10
+ },
+ "Cribl (CardinalOps)": {
+  "board": "ashby:cribl",
+  "status": "dead"
+ },
+ "CropX": {
+  "board": "workable:cropx",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 0
+ },
+ "Cross River": {
+  "board": "comeet:crossriver/C7.00F",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 16
+ },
+ "CrowdStrike Israel": {
+  "board": "workday:crowdstrike|wd5|crowdstrikecareers",
+  "status": "dead"
+ },
+ "Crusoe": {
+  "board": "ashby:Crusoe",
+  "status": "ok",
+  "jobs": 243,
+  "israel": 3
+ },
+ "Customer.io": {
+  "board": "greenhouse:customerio",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 0
+ },
+ "Cyabra": {
+  "board": null,
+  "status": "no board"
+ },
+ "Cyata": {
+  "board": null,
+  "status": "no board"
+ },
+ "Cyber.Fund": {
+  "board": "ashby:cyber.Fund",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "CyberArk": {
+  "board": "workday:paloaltonetworks|wd5|panwexternalcareers",
+  "status": "dead"
+ },
+ "Cybereason": {
+  "board": null,
+  "status": "no board"
+ },
+ "Cycle": {
+  "board": "careers_page:https://cycle-ai.com/",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Cycode": {
+  "board": null,
+  "status": "no board"
+ },
+ "Cyera": {
+  "board": "comeet:cyera/17.008",
+  "status": "ok",
+  "jobs": 240,
+  "israel": 28
+ },
+ "Cylus": {
+  "board": "greenhouse:cyluscybersecurity",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 4
+ },
+ "Cymulate": {
+  "board": "greenhouse:cymulate",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 1
+ },
+ "Cynet": {
+  "board": "comeet:cynet/33.00D",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 2
+ },
+ "Cyolo": {
+  "board": "comeet:cyolo/F5.005",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 2
+ },
+ "CytoReason": {
+  "board": "comeet:cytoreason/16.002",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "D Ploy": {
+  "board": "workable:d-ploy",
+  "status": "dead"
+ },
+ "D-Fend Solutions": {
+  "board": "lever:d-fendsolutions",
+  "status": "ok",
+  "jobs": 37,
+  "israel": 27
+ },
+ "D-ID": {
+  "board": "workable:d-id",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "DRW ": {
+  "board": "greenhouse:drweng",
+  "status": "ok",
+  "jobs": 138,
+  "israel": 4
+ },
+ "DSP Group": {
+  "board": null,
+  "status": "no board"
+ },
+ "DUVE": {
+  "board": "comeet:duve/58.00D",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 1
+ },
+ "Daisy": {
+  "board": "comeet:daisy/67.002",
+  "status": "ok",
+  "jobs": 17,
+  "israel": 2
+ },
+ "Danel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Dario Health": {
+  "board": null,
+  "status": "no board"
+ },
+ "Dash0": {
+  "board": "ashby:dash0",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 0
+ },
+ "Databento": {
+  "board": "greenhouse:databento",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 0
+ },
+ "Databricks": {
+  "board": "greenhouse:databricks",
+  "status": "ok",
+  "jobs": 716,
+  "israel": 4
+ },
+ "Datadog": {
+  "board": "greenhouse:datadog",
+  "status": "ok",
+  "jobs": 374,
+  "israel": 2
+ },
+ "Datadog Israel": {
+  "board": "greenhouse:datadog",
+  "status": "ok",
+  "jobs": 374,
+  "israel": 2
+ },
+ "Datafy": {
+  "board": "comeet:datafy/4A.007",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 5
+ },
+ "Datarails": {
+  "board": "greenhouse:datarails",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 2
+ },
+ "Datos Health": {
+  "board": null,
+  "status": "no board"
+ },
+ "Daylight": {
+  "board": "greenhouse:daylight",
+  "status": "dead"
+ },
+ "Daylight Security": {
+  "board": "greenhouse:daylightsecurity",
+  "status": "ok",
+  "jobs": 33,
+  "israel": 10
+ },
+ "DealHub": {
+  "board": "comeet:dealhub/86.005",
+  "status": "ok",
+  "jobs": 27,
+  "israel": 18
+ },
+ "Decart": {
+  "board": null,
+  "status": "no board"
+ },
+ "Deel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Deel Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Deepchecks": {
+  "board": null,
+  "status": "no board"
+ },
+ "Deepgram": {
+  "board": "ashby:Deepgram",
+  "status": "ok",
+  "jobs": 36,
+  "israel": 0
+ },
+ "Defuse Labs": {
+  "board": "greenhouse:defuselabs",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Dell Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Deloitte Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Delta Galil": {
+  "board": null,
+  "status": "no board"
+ },
+ "Deltek": {
+  "board": null,
+  "status": "no board"
+ },
+ "Descope": {
+  "board": "greenhouse:descope",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 1
+ },
+ "Develeap": {
+  "board": null,
+  "status": "no board"
+ },
+ "Diagnostic Robotics": {
+  "board": null,
+  "status": "no board"
+ },
+ "Digital Turbine": {
+  "board": "workday:digitalturbine|wd501|Digital_Turbine_External_Careers",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "DigitalOcean": {
+  "board": "greenhouse:digitalocean98",
+  "status": "ok",
+  "jobs": 122,
+  "israel": 0
+ },
+ "Direct Insurance": {
+  "board": null,
+  "status": "no board"
+ },
+ "Directeam": {
+  "board": "comeet:directeam/29.008",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Discount Bank": {
+  "board": null,
+  "status": "no board"
+ },
+ "Diversion": {
+  "board": null,
+  "status": "no board"
+ },
+ "Docker": {
+  "board": "ashby:docker",
+  "status": "ok",
+  "jobs": 28,
+  "israel": 0
+ },
+ "DocuSign": {
+  "board": "jibe:https://careers.docusign.com",
+  "status": "dead"
+ },
+ "DoiT": {
+  "board": "greenhouse:doitintl",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 1
+ },
+ "Doist": {
+  "board": null,
+  "status": "no board"
+ },
+ "DoorLoop": {
+  "board": "ashby:doorloop",
+  "status": "ok",
+  "jobs": 17,
+  "israel": 7
+ },
+ "Dot Compliance": {
+  "board": "comeet:dotcompliance/89.00D",
+  "status": "ok",
+  "jobs": 19,
+  "israel": 3
+ },
+ "Draftt": {
+  "board": "comeet:draftt/3A.00F",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Dream": {
+  "board": "comeet:dreamgroup/99.002",
+  "status": "ok",
+  "jobs": 32,
+  "israel": 32
+ },
+ "Dreamplay": {
+  "board": null,
+  "status": "no board"
+ },
+ "Driivz": {
+  "board": "comeet_api:C4.00B|4CB17F71CC2E6102B23218D02B23996",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "DriveNets": {
+  "board": "comeet:drivenets/72.006",
+  "status": "ok",
+  "jobs": 52,
+  "israel": 40
+ },
+ "DriveWealth": {
+  "board": "greenhouse:drivewealth",
+  "status": "dead"
+ },
+ "Dropbox": {
+  "board": "greenhouse:dropbox",
+  "status": "ok",
+  "jobs": 82,
+  "israel": 0
+ },
+ "Dropit": {
+  "board": "breezy:dropit",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "DuckDuckGo": {
+  "board": "ashby:duck-duck-go",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 1
+ },
+ "Duda": {
+  "board": "greenhouse:duda",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Duel": {
+  "board": null,
+  "status": "no board"
+ },
+ "DustPhotonics": {
+  "board": "comeet:dustphotonics/05.00B",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 1
+ },
+ "Dynamic Yield": {
+  "board": "workday:mastercard|wd1|CorporateCareers",
+  "status": "dead"
+ },
+ "EDB": {
+  "board": "greenhouse:edb",
+  "status": "ok",
+  "jobs": 50,
+  "israel": 0
+ },
+ "ERGO NEXT Insurance": {
+  "board": "greenhouse:nextinsurance66",
+  "status": "ok",
+  "jobs": 34,
+  "israel": 8
+ },
+ "EY Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Earnix": {
+  "board": "careers_page:https://earnix.com/our-story/careers/",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 22
+ },
+ "EasySend": {
+  "board": "comeet:easysend/D5.009",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Easybrain": {
+  "board": "lever:easybrain",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 0
+ },
+ "Ebury Israel": {
+  "board": "greenhouse:ebury",
+  "status": "ok",
+  "jobs": 185,
+  "israel": 2
+ },
+ "Echo": {
+  "board": "ashby:echo.ai",
+  "status": "ok",
+  "jobs": 19,
+  "israel": 10
+ },
+ "Eco": {
+  "board": null,
+  "status": "no board"
+ },
+ "Edelbyte": {
+  "board": "ashby:edelbyte",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Eightsleep": {
+  "board": "ashby:eightsleep",
+  "status": "ok",
+  "jobs": 33,
+  "israel": 0
+ },
+ "Eitan Medical": {
+  "board": "comeet:eitanmedical/C6.00F",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 9
+ },
+ "Elad Systems": {
+  "board": null,
+  "status": "no board"
+ },
+ "Elal": {
+  "board": null,
+  "status": "no board"
+ },
+ "Elastic": {
+  "board": "greenhouse:elastic",
+  "status": "ok",
+  "jobs": 315,
+  "israel": 3
+ },
+ "Elbit Systems": {
+  "board": null,
+  "status": "no board"
+ },
+ "Electra": {
+  "board": null,
+  "status": "no board"
+ },
+ "Electreon": {
+  "board": "greenhouse:electreon",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Element Biosciences": {
+  "board": "greenhouse:elementbiosciences",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 0
+ },
+ "Elementor": {
+  "board": "comeet_api:A3.00F|3AF126BB0D161A3AF161A00B0D126B",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Eleos": {
+  "board": "ashby:eleos",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Eleos Health": {
+  "board": "greenhouse:eleoshealth",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 6
+ },
+ "ElevenLabs": {
+  "board": "ashby:elevenlabs",
+  "status": "ok",
+  "jobs": 63,
+  "israel": 0
+ },
+ "Elron": {
+  "board": null,
+  "status": "no board"
+ },
+ "Elsight": {
+  "board": "comeet:elsight/B9.006",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 4
+ },
+ "Elspec": {
+  "board": "careers_page:https://www.elspec-ltd.com/careers/",
+  "status": "dead"
+ },
+ "Elta": {
+  "board": null,
+  "status": "no board"
+ },
+ "Empathy": {
+  "board": "ashby:empathy",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 6
+ },
+ "Emplifi FR": {
+  "board": "greenhouse:emplififr",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Encore AI": {
+  "board": null,
+  "status": "no board"
+ },
+ "Enercon Technologies Group": {
+  "board": "comeet:enercon/A4.00D",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 9
+ },
+ "Engine": {
+  "board": "greenhouse:engine",
+  "status": "ok",
+  "jobs": 80,
+  "israel": 0
+ },
+ "Enso": {
+  "board": "careers_links:https://www.enso.bot/careers",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 7
+ },
+ "Entermotion": {
+  "board": "breezy:entermotion",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Entersekt": {
+  "board": "greenhouse:entersekt",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 0
+ },
+ "Enveritas": {
+  "board": "greenhouse:enveritas",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 0
+ },
+ "Eon": {
+  "board": "greenhouse:eonio",
+  "status": "ok",
+  "jobs": 28,
+  "israel": 2
+ },
+ "EverC": {
+  "board": "comeet:g2risksolutions/C9.003",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 2
+ },
+ "Everai": {
+  "board": "ashby:everai",
+  "status": "ok",
+  "jobs": 56,
+  "israel": 0
+ },
+ "Evergreenfinance": {
+  "board": "bamboohr:evergreenfinance",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Eviation": {
+  "board": null,
+  "status": "no board"
+ },
+ "Evoke": {
+  "board": null,
+  "status": "no board"
+ },
+ "Evoke (888)": {
+  "board": null,
+  "status": "no board"
+ },
+ "Ex.co": {
+  "board": "comeet_api:F0.005|F53D41EA5BE5BE89D1EA2DF7A8F5",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 1
+ },
+ "Excellence": {
+  "board": null,
+  "status": "no board"
+ },
+ "Exodigo": {
+  "board": "comeet:exodigo/89.005",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 7
+ },
+ "Explorium": {
+  "board": "comeet:explorium/B4.00E",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "EyeClick": {
+  "board": null,
+  "status": "no board"
+ },
+ "FTX Games": {
+  "board": null,
+  "status": "no board"
+ },
+ "Facetune": {
+  "board": "greenhouse:facetune",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Factify": {
+  "board": "comeet:factify/A9.00F",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Faire": {
+  "board": "greenhouse:faire",
+  "status": "ok",
+  "jobs": 69,
+  "israel": 0
+ },
+ "Fal Ai": {
+  "board": "ashby:fal-ai",
+  "status": "ok",
+  "jobs": 55,
+  "israel": 0
+ },
+ "Fawkes": {
+  "board": "breezy:fawkes",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Faye": {
+  "board": null,
+  "status": "no board"
+ },
+ "Fetcherr": {
+  "board": "comeet:fetcherr/68.006",
+  "status": "ok",
+  "jobs": 42,
+  "israel": 18
+ },
+ "Fever": {
+  "board": "greenhouse:feverup",
+  "status": "ok",
+  "jobs": 569,
+  "israel": 2
+ },
+ "Fieldguide": {
+  "board": "ashby:fieldguide",
+  "status": "ok",
+  "jobs": 30,
+  "israel": 0
+ },
+ "Figma": {
+  "board": "greenhouse:figma",
+  "status": "ok",
+  "jobs": 152,
+  "israel": 4
+ },
+ "Final": {
+  "board": "comeet:final/C0.009",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 6
+ },
+ "Finaro": {
+  "board": null,
+  "status": "no board"
+ },
+ "Finonex": {
+  "board": null,
+  "status": "no board"
+ },
+ "Finout": {
+  "board": "ashby:finout",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 2
+ },
+ "Fintica": {
+  "board": null,
+  "status": "no board"
+ },
+ "Finubit": {
+  "board": "comeet:finubit/A9.002",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 5
+ },
+ "Fireblocks": {
+  "board": "greenhouse:fireblocks",
+  "status": "ok",
+  "jobs": 36,
+  "israel": 5
+ },
+ "Firefly": {
+  "board": null,
+  "status": "no board"
+ },
+ "First Connect Insurance": {
+  "board": "greenhouse:firstconnectinsurance",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 2
+ },
+ "First International Bank": {
+  "board": null,
+  "status": "no board"
+ },
+ "FirstPrinciples": {
+  "board": "greenhouse:firstprinciples",
+  "status": "dead"
+ },
+ "Fiverr": {
+  "board": "comeet:fiverr/60.002",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 7
+ },
+ "Fivetran (Census)": {
+  "board": "greenhouse:fivetran",
+  "status": "ok",
+  "jobs": 170,
+  "israel": 0
+ },
+ "Fleetio": {
+  "board": "greenhouse:fleetio",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 0
+ },
+ "Flex": {
+  "board": "greenhouse:flex",
+  "status": "ok",
+  "jobs": 47,
+  "israel": 0
+ },
+ "Flex (flex.one)": {
+  "board": null,
+  "status": "no board"
+ },
+ "Flexi": {
+  "board": null,
+  "status": "no board"
+ },
+ "Flexor": {
+  "board": "comeet:flexor/F9.006",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Flo-Optics": {
+  "board": "comeet:flo_optics/EA.00E",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 4
+ },
+ "Fluent Trade Technologies": {
+  "board": "comeet:fluenttech/E5.00E",
+  "status": "ok",
+  "jobs": 26,
+  "israel": 6
+ },
+ "Flutterflow": {
+  "board": "ashby:FlutterFlow",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Flytrex": {
+  "board": "comeet:flytrex/77.003",
+  "status": "ok",
+  "jobs": 78,
+  "israel": 3
+ },
+ "ForSight Robotics": {
+  "board": "comeet:forsightrobotics/E9.008",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 4
+ },
+ "Foresight": {
+  "board": "ashby:foresight",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Foresight Autonomous": {
+  "board": null,
+  "status": "no board"
+ },
+ "Foretellix": {
+  "board": null,
+  "status": "no board"
+ },
+ "Formula Systems": {
+  "board": null,
+  "status": "no board"
+ },
+ "Forter": {
+  "board": "greenhouse:forter",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 4
+ },
+ "Fox Group": {
+  "board": null,
+  "status": "no board"
+ },
+ "Frame Security": {
+  "board": "comeet:framesecurity/FA.002",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 4
+ },
+ "Freeeup": {
+  "board": "breezy:freeeup",
+  "status": "ok",
+  "jobs": 36,
+  "israel": 0
+ },
+ "FrontStory": {
+  "board": "comeet:frontstory/04.008",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 4
+ },
+ "Frontegg": {
+  "board": null,
+  "status": "no board"
+ },
+ "Fuel Games": {
+  "board": null,
+  "status": "no board"
+ },
+ "Fullpath": {
+  "board": "comeet:fullpath/54.002",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 11
+ },
+ "Fundamental": {
+  "board": "ashby:Fundamental",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 6
+ },
+ "Fundbox": {
+  "board": null,
+  "status": "no board"
+ },
+ "Funded.club": {
+  "board": "greenhouse:fundedclub",
+  "status": "dead"
+ },
+ "Fundguard": {
+  "board": null,
+  "status": "no board"
+ },
+ "Funtomic": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gainy": {
+  "board": null,
+  "status": "no board"
+ },
+ "GameBoost": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gan Sports": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gankster": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gauzy": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gavra Games": {
+  "board": null,
+  "status": "no board"
+ },
+ "Geckos Games": {
+  "board": "linkedin_links:https://www.geckos-games.com/",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 1
+ },
+ "GeoEdge": {
+  "board": "comeet:geoedge.com/82.00A",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 4
+ },
+ "Gett": {
+  "board": null,
+  "status": "no board"
+ },
+ "Getwingapp": {
+  "board": "lever:getwingapp",
+  "status": "ok",
+  "jobs": 432,
+  "israel": 1
+ },
+ "Gilat": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gilat Satcom": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gini-Apps": {
+  "board": null,
+  "status": "no board"
+ },
+ "GitBook": {
+  "board": "ashby:gitbook",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "GitLab": {
+  "board": "greenhouse:gitlab",
+  "status": "ok",
+  "jobs": 245,
+  "israel": 7
+ },
+ "Glassbox": {
+  "board": "greenhouse:glassboxltd",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 2
+ },
+ "Glassesusa": {
+  "board": "bamboohr:glassesusa",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 3
+ },
+ "Glassix": {
+  "board": "recruitee:glassix",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Gliding Deer": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gloat": {
+  "board": "comeet_api:E5.000|5E02340002F0017800234011A01780",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "Global-e": {
+  "board": "comeet:global-e/62.002",
+  "status": "ok",
+  "jobs": 34,
+  "israel": 10
+ },
+ "Glow Security": {
+  "board": "ashby:glow",
+  "status": "ok",
+  "jobs": 27,
+  "israel": 7
+ },
+ "Goinstacare": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gong": {
+  "board": "greenhouse:gongio",
+  "status": "ok",
+  "jobs": 63,
+  "israel": 6
+ },
+ "Google Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Gradient": {
+  "board": "ashby:gradient",
+  "status": "dead"
+ },
+ "Grafana Labs": {
+  "board": "greenhouse:grafanalabs",
+  "status": "ok",
+  "jobs": 97,
+  "israel": 0
+ },
+ "Grain": {
+  "board": "comeet:grain/4A.000",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Grip Security": {
+  "board": "comeet:grip/A8.001",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Grove Ventures (portfolio)": {
+  "board": "comeet:groveventures/5A.002",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 5
+ },
+ "Grow Payments": {
+  "board": null,
+  "status": "no board"
+ },
+ "GrowthSpace": {
+  "board": "comeet:growthspace/D7.00A",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Guardio": {
+  "board": "comeet:guardio/57.000",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 14
+ },
+ "Guardz": {
+  "board": "greenhouse:guardz",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 2
+ },
+ "Guesty": {
+  "board": "comeet:guesty/10.000",
+  "status": "ok",
+  "jobs": 46,
+  "israel": 13
+ },
+ "Guidde": {
+  "board": "greenhouse:guidde",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 2
+ },
+ "Guideline": {
+  "board": "comeet:guideline/89.009",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 7
+ },
+ "HOT": {
+  "board": null,
+  "status": "no board"
+ },
+ "HP Israel": {
+  "board": "greenhouse:hp",
+  "status": "ok",
+  "jobs": 26,
+  "israel": 0
+ },
+ "HPE Israel": {
+  "board": "workday:hpe|wd5|Jobsathpe",
+  "status": "dead"
+ },
+ "HUMAN": {
+  "board": "ashby:HUMAN",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 1
+ },
+ "Hai Robotics Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Hailo": {
+  "board": null,
+  "status": "no board"
+ },
+ "Halter": {
+  "board": "ashby:halter",
+  "status": "ok",
+  "jobs": 224,
+  "israel": 0
+ },
+ "Harel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Harel Insurance": {
+  "board": null,
+  "status": "no board"
+ },
+ "Harmony": {
+  "board": "ashby:harmony",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 3
+ },
+ "Hashavshevet": {
+  "board": null,
+  "status": "no board"
+ },
+ "Hashicorp": {
+  "board": null,
+  "status": "no board"
+ },
+ "Healthy.io": {
+  "board": "comeet:healthy/B4.004",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Helfy": {
+  "board": "comeet:helfy/3A.008",
+  "status": "ok",
+  "jobs": 23,
+  "israel": 17
+ },
+ "Hello Heart": {
+  "board": "greenhouse:helloheart",
+  "status": "ok",
+  "jobs": 35,
+  "israel": 4
+ },
+ "Help Scout": {
+  "board": "ashby:helpscout",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 0
+ },
+ "Hemispheric": {
+  "board": "greenhouse:hemispheric",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 10
+ },
+ "Hibob": {
+  "board": null,
+  "status": "no board"
+ },
+ "Higgsfieldai": {
+  "board": "ashby:higgsfieldai",
+  "status": "ok",
+  "jobs": 95,
+  "israel": 1
+ },
+ "Hilan": {
+  "board": null,
+  "status": "no board"
+ },
+ "Hims & Hers": {
+  "board": null,
+  "status": "no board"
+ },
+ "Hippo": {
+  "board": "greenhouse:hippo70",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 0
+ },
+ "Hiro": {
+  "board": null,
+  "status": "no board"
+ },
+ "Homie": {
+  "board": null,
+  "status": "no board"
+ },
+ "HoneyBook": {
+  "board": "ashby:honeybook",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 9
+ },
+ "Honeycomb Insurance": {
+  "board": "greenhouse:honeycombinsurance",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 2
+ },
+ "Horizon3.ai": {
+  "board": "ashby:horizon3ai",
+  "status": "ok",
+  "jobs": 179,
+  "israel": 0
+ },
+ "Hotjar": {
+  "board": null,
+  "status": "no board"
+ },
+ "Hour Loop": {
+  "board": null,
+  "status": "no board"
+ },
+ "Hour One": {
+  "board": null,
+  "status": "no board"
+ },
+ "Houzz": {
+  "board": "lever:houzz",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 4
+ },
+ "Hub Cyber Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "Humanz": {
+  "board": "workable:humanz",
+  "status": "dead"
+ },
+ "Hunters": {
+  "board": null,
+  "status": "no board"
+ },
+ "Huskeys": {
+  "board": "ashby:huskeys",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 5
+ },
+ "Huuuge Games": {
+  "board": null,
+  "status": "no board"
+ },
+ "Huuuge Israel": {
+  "board": "recruitee:huuuge",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Hyp": {
+  "board": null,
+  "status": "no board"
+ },
+ "HyperGuest Ltd.": {
+  "board": "comeet:hyperguest/09.00B",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 3
+ },
+ "Hypercore": {
+  "board": "ashby:hypercore",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Hypernative": {
+  "board": "comeet:hypernative/8A.00E",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 1
+ },
+ "Hyro": {
+  "board": "comeet:hyro/B9.00A",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 1
+ },
+ "IBI": {
+  "board": null,
+  "status": "no board"
+ },
+ "IBM Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "INCRMNTAL": {
+  "board": "ashby:incrmntal",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "IONIX": {
+  "board": "comeet:ionix/08.003",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 6
+ },
+ "IVIX": {
+  "board": "comeet:ivix/09.002",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 3
+ },
+ "Ibex Medical": {
+  "board": "recruitee:ib1",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 1
+ },
+ "Idt": {
+  "board": "lever:idt",
+  "status": "ok",
+  "jobs": 126,
+  "israel": 1
+ },
+ "Ilyon": {
+  "board": "comeet:ilyon/42.00A",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Imagen": {
+  "board": "comeet:imagen-ai/78.00F",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Imagene AI": {
+  "board": "comeet:imagene-ai/D7.000",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 3
+ },
+ "Imagine Games": {
+  "board": null,
+  "status": "no board"
+ },
+ "Imagry": {
+  "board": "comeet:imagry/B7.00F",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 3
+ },
+ "Immunai": {
+  "board": "comeet:immunai/37.009",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 5
+ },
+ "Imperva (Thales Israel)": {
+  "board": "workday:thales|wd3|Careers",
+  "status": "dead"
+ },
+ "InMode": {
+  "board": null,
+  "status": "no board"
+ },
+ "Incredibuild": {
+  "board": "comeet:incredibuild/66.00F",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "Infinidat": {
+  "board": "comeet:infinidat/D6.003",
+  "status": "ok",
+  "jobs": 32,
+  "israel": 14
+ },
+ "InfluxData": {
+  "board": "ashby:influxdata",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 0
+ },
+ "Ingenio": {
+  "board": "greenhouse:ingenio",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 2
+ },
+ "Inmanage": {
+  "board": "comeet:inmanage/B7.006",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 6
+ },
+ "Innovid": {
+  "board": null,
+  "status": "no board"
+ },
+ "Innoviz": {
+  "board": "comeet_api:52.004|25495012A0104C012A0104C6FCBA40",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 3
+ },
+ "Insightec": {
+  "board": "comeet_api:4A.004|A4447DC2910A44148829105C6452201ECC3354",
+  "status": "ok",
+  "jobs": 30,
+  "israel": 8
+ },
+ "Inspira Technologies": {
+  "board": null,
+  "status": "no board"
+ },
+ "Instacart": {
+  "board": "greenhouse:instacart",
+  "status": "ok",
+  "jobs": 67,
+  "israel": 0
+ },
+ "Integrity Labs": {
+  "board": "comeet:integritylabs/43.009",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 7
+ },
+ "Intel Israel": {
+  "board": "workday:intel|wd1|External",
+  "status": "dead"
+ },
+ "Interview Engineering": {
+  "board": "greenhouse:interviewengineering",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 1
+ },
+ "Intrado": {
+  "board": null,
+  "status": "no board"
+ },
+ "Intuit Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Investing": {
+  "board": "comeet:investing/42.002",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 3
+ },
+ "IronScales": {
+  "board": "comeet:ironscales/1A.007",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 4
+ },
+ "Ironblocks": {
+  "board": null,
+  "status": "no board"
+ },
+ "Irregular": {
+  "board": "ashby:Irregular",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 7
+ },
+ "Island": {
+  "board": "greenhouse:island",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 1
+ },
+ "Isracard": {
+  "board": null,
+  "status": "no board"
+ },
+ "Israel Aerospace Industries": {
+  "board": null,
+  "status": "no board"
+ },
+ "Israel Tech Guard": {
+  "board": "comeet:israeltechguard/29.009",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Israir": {
+  "board": null,
+  "status": "no board"
+ },
+ "Issta": {
+  "board": null,
+  "status": "no board"
+ },
+ "Istra LLC": {
+  "board": "comeet:istra/59.009",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "Ituran": {
+  "board": null,
+  "status": "no board"
+ },
+ "JFrog": {
+  "board": "greenhouse:jfrog",
+  "status": "ok",
+  "jobs": 88,
+  "israel": 21
+ },
+ "JP Morgan Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "JVP (portfolio)": {
+  "board": "comeet:jvp/35.00E",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 4
+ },
+ "Jackpot.com": {
+  "board": "greenhouse:jackpot",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Jamf": {
+  "board": "greenhouse:jamf",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 1
+ },
+ "Jazz": {
+  "board": "comeet:jazz/6A.009",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 5
+ },
+ "Jeffs Brands": {
+  "board": null,
+  "status": "no board"
+ },
+ "Jelly Button": {
+  "board": null,
+  "status": "no board"
+ },
+ "Jenius Bank": {
+  "board": null,
+  "status": "no board"
+ },
+ "Jennifer Airobotics": {
+  "board": "comeet:airobotics/AA.005",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 20
+ },
+ "JetBrains": {
+  "board": "greenhouse:jetbrains",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Jibble Group": {
+  "board": "breezy:jibble-group",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 0
+ },
+ "Jifiti": {
+  "board": "comeet:jifiti/47.005",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Jiga": {
+  "board": "ashby:jiga",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 1
+ },
+ "Jit": {
+  "board": null,
+  "status": "no board"
+ },
+ "Jito": {
+  "board": "lever:jito",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Jobgether": {
+  "board": "lever:jobgether",
+  "status": "ok",
+  "jobs": 2360,
+  "israel": 11
+ },
+ "John Bryce": {
+  "board": null,
+  "status": "no board"
+ },
+ "Justt": {
+  "board": "comeet_api:36.001|6312526631018C41EF518C431883188C62",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 0
+ },
+ "K Health": {
+  "board": "greenhouse:khealthcareers",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 2
+ },
+ "K2 Space": {
+  "board": "greenhouse:k2spacecorporation",
+  "status": "ok",
+  "jobs": 250,
+  "israel": 0
+ },
+ "K2view": {
+  "board": "comeet:k2view/D5.000",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 1
+ },
+ "KLA Israel": {
+  "board": "workday:kla|wd1|Search",
+  "status": "dead"
+ },
+ "KPMG Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kaltura": {
+  "board": "comeet:kaltura/E2.00D",
+  "status": "ok",
+  "jobs": 25,
+  "israel": 12
+ },
+ "Kamada": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kando": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kashing": {
+  "board": null,
+  "status": "no board"
+ },
+ "KayHut": {
+  "board": "comeet_api:F0.00B|FB3EC1F66DD6DD01F62F12F1FB",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 2
+ },
+ "Keewano": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kela": {
+  "board": "comeet:kelatechnologies/2A.007",
+  "status": "ok",
+  "jobs": 62,
+  "israel": 30
+ },
+ "Kela Technologies": {
+  "board": "comeet:kelasys/2A.007",
+  "status": "ok",
+  "jobs": 62,
+  "israel": 30
+ },
+ "Kemecon": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kidoz": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kinetix": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kirobo": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kissterra": {
+  "board": "comeet_api:75.00A|57A1B622BD057A15E8AF4314A26561B622656",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Kit": {
+  "board": "ashby:kit",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Kodem": {
+  "board": "bamboohr:kodem",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 4
+ },
+ "Komodor": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kooply": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kraken": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kubient": {
+  "board": null,
+  "status": "no board"
+ },
+ "Kubiya": {
+  "board": null,
+  "status": "no board"
+ },
+ "LP Careers Page": {
+  "board": "greenhouse:launchpotato",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "LSEG Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "LSports": {
+  "board": "comeet:lsports/26.002",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 3
+ },
+ "LTX.io": {
+  "board": "greenhouse:ltx",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 3
+ },
+ "Ladder": {
+  "board": "ashby:ladder",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Lasso Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "Ledge": {
+  "board": "ashby:ledge",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 2
+ },
+ "Legit Security": {
+  "board": "comeet:legitsecurity.com/37.004",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Lema AI": {
+  "board": "comeet:lemalabs/EA.001",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "Lemonade": {
+  "board": "ashby:lemonade",
+  "status": "ok",
+  "jobs": 57,
+  "israel": 0
+ },
+ "Lendbuzz": {
+  "board": "lever:lendbuzz",
+  "status": "ok",
+  "jobs": 52,
+  "israel": 4
+ },
+ "LeoLabs, Inc.": {
+  "board": "greenhouse:leolabsinc",
+  "status": "ok",
+  "jobs": 42,
+  "israel": 0
+ },
+ "Li.Fi": {
+  "board": "ashby:li.fi",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Light & Wonder Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Lightico": {
+  "board": null,
+  "status": "no board"
+ },
+ "Lightricks": {
+  "board": "greenhouse:lightricks",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Lightrun": {
+  "board": "greenhouse:lightrun",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Lili": {
+  "board": "comeet:lili/A6.009",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Lilt Production": {
+  "board": "ashby:lilt-production",
+  "status": "ok",
+  "jobs": 447,
+  "israel": 7
+ },
+ "Linear": {
+  "board": "ashby:linear",
+  "status": "ok",
+  "jobs": 30,
+  "israel": 0
+ },
+ "Linx Security": {
+  "board": "comeet:linxsecurity/99.00C",
+  "status": "ok",
+  "jobs": 17,
+  "israel": 7
+ },
+ "Liquidity Group": {
+  "board": null,
+  "status": "no board"
+ },
+ "LiveU": {
+  "board": "comeet:liveu/90.00C",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 2
+ },
+ "LogicGate": {
+  "board": "greenhouse:logicgate",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Logz.io": {
+  "board": "lever:logz",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 2
+ },
+ "Loopring": {
+  "board": "breezy:loopring",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Loora": {
+  "board": "ashby:loora",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Lovable Israel": {
+  "board": "greenhouse:lovable",
+  "status": "ok",
+  "jobs": 60,
+  "israel": 0
+ },
+ "Lucid Capital": {
+  "board": "careers_page:https://www.lucidcap.net/about/",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Lucky Labs": {
+  "board": null,
+  "status": "no board"
+ },
+ "Lumana": {
+  "board": "ashby:lumana",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 1
+ },
+ "Lumenis": {
+  "board": "comeet:lumenis/A1.00C",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 14
+ },
+ "Lumus": {
+  "board": "comeet:lumus/62.00F",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Lusha": {
+  "board": "comeet_api:73.00B|37B11676F61F53DEC6F606F61BD8185D",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 11
+ },
+ "Lyft": {
+  "board": "greenhouse:lyft",
+  "status": "ok",
+  "jobs": 152,
+  "israel": 0
+ },
+ "MAX Security Solutions": {
+  "board": "comeet:max_security/2B.004",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 5
+ },
+ "MDClone": {
+  "board": "comeet:mdclone/66.004",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 1
+ },
+ "MIND": {
+  "board": "comeet:mindsecurity/4A.00D",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 8
+ },
+ "MONTICELLOAM, LLC": {
+  "board": "greenhouse:monticelloam",
+  "status": "dead"
+ },
+ "MTS Mer Telemanagement": {
+  "board": null,
+  "status": "no board"
+ },
+ "Madlan": {
+  "board": null,
+  "status": "no board"
+ },
+ "Magal": {
+  "board": null,
+  "status": "no board"
+ },
+ "Magal Solutions": {
+  "board": "comeet:magalsolutions/7A.005",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 8
+ },
+ "Magenta Medical": {
+  "board": "comeet:magentamed/F9.003",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 8
+ },
+ "Magic Software": {
+  "board": "comeet_api:19.00F|91F36BA52172D9B0247C247C5217247C2D9B",
+  "status": "ok",
+  "jobs": 46,
+  "israel": 0
+ },
+ "Magical": {
+  "board": "workable:timeos",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "MailerLite": {
+  "board": "recruitee:mailerlite",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 0
+ },
+ "Majestic Labs": {
+  "board": "comeet:majesticlabs/AA.004",
+  "status": "ok",
+  "jobs": 27,
+  "israel": 9
+ },
+ "Malam Team": {
+  "board": null,
+  "status": "no board"
+ },
+ "Mami": {
+  "board": "comeet:mami/BA.008",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 6
+ },
+ "Mangolanguage": {
+  "board": "lever:mangolanguage",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Maris-Tech": {
+  "board": null,
+  "status": "no board"
+ },
+ "Marqeta": {
+  "board": null,
+  "status": "no board"
+ },
+ "Marvell Israel": {
+  "board": "workday:marvell|wd1|MarvellCareers",
+  "status": "dead"
+ },
+ "Massive": {
+  "board": null,
+  "status": "no board"
+ },
+ "Mastercard Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Mate Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "Matia": {
+  "board": "ashby:matia",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 4
+ },
+ "Matific": {
+  "board": "workable:matific",
+  "status": "dead"
+ },
+ "Matrix": {
+  "board": null,
+  "status": "no board"
+ },
+ "Matrix IT": {
+  "board": null,
+  "status": "no board"
+ },
+ "Matx": {
+  "board": "ashby:matx",
+  "status": "ok",
+  "jobs": 54,
+  "israel": 3
+ },
+ "Maven Clinic": {
+  "board": "greenhouse:mavenclinic",
+  "status": "ok",
+  "jobs": 33,
+  "israel": 0
+ },
+ "Max": {
+  "board": null,
+  "status": "no board"
+ },
+ "Maytronics": {
+  "board": "comeet:maytronics/E3.008",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 14
+ },
+ "Mayven": {
+  "board": "comeet:mayven/0B.002",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 5
+ },
+ "MazeBolt": {
+  "board": "comeet_api:A7.00C|7AC2E081EB0F581EB07AC35B435B47AC35B4",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 6
+ },
+ "McCANN": {
+  "board": "comeet:mccann/33.00C",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 11
+ },
+ "McGraw Hill": {
+  "board": "jibe:https://careers.mheducation.com",
+  "status": "dead"
+ },
+ "Medal.tv": {
+  "board": null,
+  "status": "no board"
+ },
+ "Medison Pharma": {
+  "board": "comeet:medison/67.00A",
+  "status": "ok",
+  "jobs": 59,
+  "israel": 21
+ },
+ "Meitav": {
+  "board": null,
+  "status": "no board"
+ },
+ "Melio": {
+  "board": "greenhouse:melio",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Mend": {
+  "board": "ashby:mend-io",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 5
+ },
+ "Menlosecurity": {
+  "board": "ashby:menlosecurity",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 4
+ },
+ "Menora": {
+  "board": null,
+  "status": "no board"
+ },
+ "Menora Mivtachim": {
+  "board": null,
+  "status": "no board"
+ },
+ "Mentee Robotics": {
+  "board": "comeet:mentee_robotics/6A.002",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 14
+ },
+ "Meridial": {
+  "board": "greenhouse:agency",
+  "status": "ok",
+  "jobs": 817,
+  "israel": 1
+ },
+ "Mesh Payments": {
+  "board": "greenhouse:mesh",
+  "status": "ok",
+  "jobs": 27,
+  "israel": 0
+ },
+ "Meshulam": {
+  "board": null,
+  "status": "no board"
+ },
+ "Meta Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Metabase": {
+  "board": "lever:metabase",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 0
+ },
+ "MetalBear": {
+  "board": "comeet:metalbear-co/8A.002",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 1
+ },
+ "Metropolis": {
+  "board": "greenhouse:metropolis",
+  "status": "ok",
+  "jobs": 99,
+  "israel": 1
+ },
+ "Microsoft Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Migdal": {
+  "board": null,
+  "status": "no board"
+ },
+ "Migdal Insurance": {
+  "board": null,
+  "status": "no board"
+ },
+ "Miggo": {
+  "board": "bamboohr:miggo",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 11
+ },
+ "Mimica": {
+  "board": "ashby:mimica",
+  "status": "ok",
+  "jobs": 26,
+  "israel": 0
+ },
+ "MinIO": {
+  "board": "greenhouse:minio",
+  "status": "ok",
+  "jobs": 41,
+  "israel": 0
+ },
+ "Mine": {
+  "board": "comeet:saymine/39.003",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 1
+ },
+ "Minerva Project": {
+  "board": "breezy:minerva-project",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Minimus": {
+  "board": "comeet:minimus/19.00B",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Minute Media": {
+  "board": "comeet:minute/45.00A",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 3
+ },
+ "Mirato": {
+  "board": "greenhouse:sayari",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 1
+ },
+ "MissionWired": {
+  "board": "lever:MissionWired",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 0
+ },
+ "Mistplay": {
+  "board": "lever:mistplay",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 1
+ },
+ "Mitiga": {
+  "board": "comeet:mitiga/26.00B",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 2
+ },
+ "Mitratech": {
+  "board": "greenhouse:mitratech",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 0
+ },
+ "Mixtiles": {
+  "board": "greenhouse:mixtiles",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 9
+ },
+ "Mize": {
+  "board": "comeet:mize/88.000",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 7
+ },
+ "Mizrahi Tefahot": {
+  "board": null,
+  "status": "no board"
+ },
+ "Mobileye": {
+  "board": "lever_eu:mobileye",
+  "status": "ok",
+  "jobs": 35,
+  "israel": 35
+ },
+ "Mobilicom": {
+  "board": "careers_page:https://mobilicom.com/careers/feed/",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Modellama": {
+  "board": "comeet_api:26.00E|62E251462E0128A379E2514C5CC5C2B42",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Mojiworks": {
+  "board": null,
+  "status": "no board"
+ },
+ "MongoDB Israel": {
+  "board": "greenhouse:mongodb",
+  "status": "ok",
+  "jobs": 440,
+  "israel": 6
+ },
+ "Moon Active": {
+  "board": "ashby:moonactive",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Moonshot": {
+  "board": "comeet:moonshot/87.005",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Moovit": {
+  "board": "comeet_api:63.007|36711036CE11031E9F146A1B38367A356CE",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "More Investment": {
+  "board": null,
+  "status": "no board"
+ },
+ "Morning": {
+  "board": null,
+  "status": "no board"
+ },
+ "Morphisec": {
+  "board": "comeet:morphisec/65.00C",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 2
+ },
+ "Mosaic AI": {
+  "board": "comeet:mosaicai/1A.00C",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 3
+ },
+ "Motorola Solutions Israel": {
+  "board": "workday:motorolasolutions|wd5|Careers",
+  "status": "dead"
+ },
+ "Moveo": {
+  "board": null,
+  "status": "no board"
+ },
+ "Moxie": {
+  "board": "ashby:Moxie",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 0
+ },
+ "Mozilla": {
+  "board": "greenhouse:mozilla",
+  "status": "ok",
+  "jobs": 129,
+  "israel": 0
+ },
+ "My Size": {
+  "board": null,
+  "status": "no board"
+ },
+ "MyHeritage": {
+  "board": "greenhouse:myheritage",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 6
+ },
+ "NICE": {
+  "board": "greenhouse:nice",
+  "status": "ok",
+  "jobs": 158,
+  "israel": 16
+ },
+ "Nabucasa": {
+  "board": "ashby:nabucasa",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Nagomi Security": {
+  "board": "comeet:nagomisecurity/89.00B",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 4
+ },
+ "Nanit": {
+  "board": "greenhouse:nanit",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 1
+ },
+ "Nano-X": {
+  "board": null,
+  "status": "no board"
+ },
+ "Nanox": {
+  "board": null,
+  "status": "no board"
+ },
+ "Nas Company": {
+  "board": "greenhouse:nascompany",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 4
+ },
+ "Native": {
+  "board": "comeet:native/5A.00A",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 3
+ },
+ "Nava PBC": {
+  "board": "greenhouse:navapbc",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 0
+ },
+ "Navan": {
+  "board": "greenhouse:tripactions",
+  "status": "ok",
+  "jobs": 232,
+  "israel": 11
+ },
+ "Navan Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Navina": {
+  "board": "comeet:navina/E6.00C",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 8
+ },
+ "Nayax": {
+  "board": "comeet:nayax/13.009",
+  "status": "ok",
+  "jobs": 43,
+  "israel": 9
+ },
+ "Nebius": {
+  "board": "greenhouse:nebius",
+  "status": "ok",
+  "jobs": 316,
+  "israel": 30
+ },
+ "Neo Security": {
+  "board": "greenhouse:neosecurityinc",
+  "status": "dead"
+ },
+ "Neo4j": {
+  "board": "greenhouse:neo4j",
+  "status": "ok",
+  "jobs": 54,
+  "israel": 0
+ },
+ "NeoGames": {
+  "board": null,
+  "status": "no board"
+ },
+ "Ness Technologies": {
+  "board": "smartrecruiters:nesstechnologies",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "NetApp Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "NetDocuments": {
+  "board": "greenhouse:netdocuments",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 0
+ },
+ "Netafim": {
+  "board": "comeet:netafim/B7.002",
+  "status": "dead"
+ },
+ "Nethermind": {
+  "board": "ashby:nethermind",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Netlify": {
+  "board": "greenhouse:netlify",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "NeuReality": {
+  "board": "comeet_api:89.002|982428E9820428E390C55924C101C861C86",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Newcore": {
+  "board": "comeet:newcore/4B.00D",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Nexar": {
+  "board": null,
+  "status": "no board"
+ },
+ "Nexite": {
+  "board": "comeet_api:37.000|7302B201590159023F040B01CC0730040B0",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Next Insurance": {
+  "board": null,
+  "status": "no board"
+ },
+ "Next Insurance Sandbox MRE Group Internal": {
+  "board": "greenhouse:nextinsurancemresandbox",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 1
+ },
+ "Next Silicon": {
+  "board": "comeet:nextsilicon/18.007",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 10
+ },
+ "NextSilicon": {
+  "board": null,
+  "status": "no board"
+ },
+ "Nextvision": {
+  "board": null,
+  "status": "no board"
+ },
+ "Nexxen": {
+  "board": "ashby:nexxen",
+  "status": "ok",
+  "jobs": 29,
+  "israel": 8
+ },
+ "Nibiru": {
+  "board": "lever:nibiru",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 0
+ },
+ "Niceplay Games": {
+  "board": "breezy:niceplay-games",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Nielseniq": {
+  "board": "smartrecruiters:NielsenIQ",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Nift": {
+  "board": "greenhouse:nift",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 2
+ },
+ "Nimbleway": {
+  "board": "comeet:nimbleway/09.00F",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 4
+ },
+ "NoTraffic": {
+  "board": "comeet_api:1A.00F|A1F46D91E5D46D9329B287C0287CA1FA1F",
+  "status": "ok",
+  "jobs": 26,
+  "israel": 12
+ },
+ "Noma Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "Notabene": {
+  "board": "ashby:notabene",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Notch": {
+  "board": "comeet:notch/CA.003",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 2
+ },
+ "Nova": {
+  "board": "comeet:nova/A5.007",
+  "status": "ok",
+  "jobs": 102,
+  "israel": 41
+ },
+ "Novee Security": {
+  "board": "comeet_api:AA.008|AA84A983FF0002AA01FF8155035483FF0",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 3
+ },
+ "Novidea": {
+  "board": "ashby:novidea",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Novocure": {
+  "board": null,
+  "status": "no board"
+ },
+ "Nucleus": {
+  "board": "greenhouse:nucleus",
+  "status": "ok",
+  "jobs": 28,
+  "israel": 0
+ },
+ "Numrah": {
+  "board": "breezy:numrah",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Nuvei": {
+  "board": "workable:nuvei",
+  "status": "ok",
+  "jobs": 53,
+  "israel": 10
+ },
+ "Nuvoton Technology Israel Ltd": {
+  "board": "comeet_api:51.00F|15F57C6DB15FAF8C5757CAF841D6DB",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 10
+ },
+ "Nvidia Israel": {
+  "board": "workday:nvidia|wd5|NVIDIAExternalCareerSite",
+  "status": "dead"
+ },
+ "Nym Health": {
+  "board": "comeet:nymhealth/46.005",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 3
+ },
+ "OKX": {
+  "board": "greenhouse:okx",
+  "status": "ok",
+  "jobs": 425,
+  "israel": 0
+ },
+ "OPSWAT": {
+  "board": "greenhouse:opswat",
+  "status": "ok",
+  "jobs": 102,
+  "israel": 3
+ },
+ "Oasis Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "Obligo": {
+  "board": "greenhouse:obligo",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Oddball": {
+  "board": "greenhouse:oddball",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 0
+ },
+ "Oddity Tech": {
+  "board": null,
+  "status": "no board"
+ },
+ "Odysight.ai": {
+  "board": null,
+  "status": "no board"
+ },
+ "Okta": {
+  "board": "greenhouse:okta",
+  "status": "ok",
+  "jobs": 312,
+  "israel": 2
+ },
+ "Oktopost": {
+  "board": "lever:oktopost",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 1
+ },
+ "Oligo Security": {
+  "board": "comeet:oligosecurity/5A.00B",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 6
+ },
+ "Omnea": {
+  "board": "ashby:Omnea",
+  "status": "ok",
+  "jobs": 75,
+  "israel": 2
+ },
+ "Ondas": {
+  "board": null,
+  "status": "no board"
+ },
+ "One Technologies": {
+  "board": null,
+  "status": "no board"
+ },
+ "One Zero": {
+  "board": null,
+  "status": "no board"
+ },
+ "One Zero Bank": {
+  "board": "comeet:onezerobank/36.00A",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 17
+ },
+ "Ontarget": {
+  "board": "recruitee:ontarget",
+  "status": "ok",
+  "jobs": 23,
+  "israel": 7
+ },
+ "Onyx Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "OpenWeb": {
+  "board": null,
+  "status": "no board"
+ },
+ "OpenZeppelin": {
+  "board": "greenhouse:openzeppelin",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 0
+ },
+ "Opsfleet": {
+  "board": null,
+  "status": "no board"
+ },
+ "Optibus": {
+  "board": "comeet:optibus/D1.00C",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 2
+ },
+ "Optimal+": {
+  "board": "greenhouse:optimal",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "Optimove": {
+  "board": "greenhouse:optimove",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 1
+ },
+ "Ora": {
+  "board": "ashby:ora",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 9
+ },
+ "Oracle Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Orbit Communication Systems": {
+  "board": "comeet:orbit_communication_systems/2B.008",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 11
+ },
+ "Orca Security": {
+  "board": "greenhouse:orcasecurity",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 2
+ },
+ "Orca-AI": {
+  "board": "comeet:orca-ai/86.003",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 3
+ },
+ "Orderly": {
+  "board": "greenhouse:orderly",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 0
+ },
+ "Oriient": {
+  "board": "comeet:oriient/EA.005",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 14
+ },
+ "Oscilar": {
+  "board": "ashby:oscilar",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 0
+ },
+ "OurCrowd": {
+  "board": "comeet:ourcrowd/D3.00A",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 2
+ },
+ "Ourritual": {
+  "board": "ashby:OurRitual",
+  "status": "ok",
+  "jobs": 25,
+  "israel": 3
+ },
+ "Outbrain": {
+  "board": null,
+  "status": "no board"
+ },
+ "Overwolf": {
+  "board": null,
+  "status": "no board"
+ },
+ "Ox Security": {
+  "board": "comeet_api:F8.006|8F635C447B035C42CCE2CCE23D83EBA35C48F6",
+  "status": "ok",
+  "jobs": 23,
+  "israel": 2
+ },
+ "Oyster": {
+  "board": "ashby:oyster",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 0
+ },
+ "P2P.Org": {
+  "board": "ashby:p2p.org",
+  "status": "dead"
+ },
+ "PCB Technologies": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pagaya": {
+  "board": "greenhouse:pagaya",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 0
+ },
+ "Pagaya Israel": {
+  "board": "greenhouse:pagayais",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 8
+ },
+ "Palo Alto Networks (incl. CyberArk)": {
+  "board": "workday:paloaltonetworks|wd5|panwexternalcareers",
+  "status": "dead"
+ },
+ "Pangea": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pango": {
+  "board": "comeet:pango/59.002",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 7
+ },
+ "Panopto": {
+  "board": "lever:panopto",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 0
+ },
+ "Panorays": {
+  "board": "comeet:panorays/97.00D",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 1
+ },
+ "Pantheon": {
+  "board": "greenhouse:pantheon",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 0
+ },
+ "Papaya Gaming": {
+  "board": "comeet:papayagaming/46.00B",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 8
+ },
+ "Papaya Global": {
+  "board": "comeet:papayaglobal/16.005",
+  "status": "ok",
+  "jobs": 35,
+  "israel": 4
+ },
+ "ParaZero": {
+  "board": "careers_page:https://parazero.com/careers/",
+  "status": "dead"
+ },
+ "Paragon": {
+  "board": "comeet:paragon/76.006",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 13
+ },
+ "Parallelwireless": {
+  "board": "lever:parallelwireless",
+  "status": "ok",
+  "jobs": 56,
+  "israel": 19
+ },
+ "Pariplay": {
+  "board": null,
+  "status": "no board"
+ },
+ "Partner": {
+  "board": null,
+  "status": "no board"
+ },
+ "Partner Communications": {
+  "board": null,
+  "status": "no board"
+ },
+ "Partnerize": {
+  "board": "greenhouse:partnerize",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 1
+ },
+ "Passportcard": {
+  "board": "comeet:passportcard/92.00A",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 9
+ },
+ "Patreon": {
+  "board": "ashby:patreon",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 0
+ },
+ "Paxos": {
+  "board": "ashby:paxos",
+  "status": "ok",
+  "jobs": 23,
+  "israel": 0
+ },
+ "PayBox": {
+  "board": null,
+  "status": "no board"
+ },
+ "PayPal Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "PayPlus": {
+  "board": null,
+  "status": "no board"
+ },
+ "Payem": {
+  "board": null,
+  "status": "no board"
+ },
+ "Paygilant": {
+  "board": null,
+  "status": "no board"
+ },
+ "Payoneer": {
+  "board": "greenhouse:payoneer",
+  "status": "ok",
+  "jobs": 106,
+  "israel": 24
+ },
+ "Paysafe Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Payton": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pazu": {
+  "board": "comeet:pazu/67.001",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Pazu Games": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pebl": {
+  "board": "ashby:pebl",
+  "status": "ok",
+  "jobs": 31,
+  "israel": 0
+ },
+ "Pecan": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pecan AI": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pendo": {
+  "board": "greenhouse:pendo",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 2
+ },
+ "Pennylane": {
+  "board": "ashby:pennylane",
+  "status": "ok",
+  "jobs": 199,
+  "israel": 0
+ },
+ "Pentera": {
+  "board": "comeet:pentera/C5.00D",
+  "status": "ok",
+  "jobs": 36,
+  "israel": 17
+ },
+ "Pepper": {
+  "board": "greenhouse:pepper",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Percepto": {
+  "board": null,
+  "status": "no board"
+ },
+ "Percona": {
+  "board": "ashby:percona",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 0
+ },
+ "Perion": {
+  "board": null,
+  "status": "no board"
+ },
+ "Perion Network": {
+  "board": "greenhouse:perionnetworkltd",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 2
+ },
+ "Permit.io": {
+  "board": null,
+  "status": "no board"
+ },
+ "Perrigo Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Persona.ly": {
+  "board": null,
+  "status": "no board"
+ },
+ "Personetics": {
+  "board": "comeet_api:83.00A|38A11B2A9E018C60153C714A9E38A",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 5
+ },
+ "Phantom": {
+  "board": "ashby:phantom",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 0
+ },
+ "PhaseV": {
+  "board": "greenhouse:phasev",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 0
+ },
+ "Phoenix Insurance": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pillar Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "Ping Identity": {
+  "board": "greenhouse:pingidentity",
+  "status": "ok",
+  "jobs": 62,
+  "israel": 2
+ },
+ "Pipe Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pixel sight": {
+  "board": "comeet:pixelsight/7B.00E",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 11
+ },
+ "Pixellot": {
+  "board": "comeet_api:BA.00B|ABB4B1D4062203155D855D8203155D815762031",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 2
+ },
+ "Placer.ai": {
+  "board": "greenhouse:placerlabs",
+  "status": "ok",
+  "jobs": 17,
+  "israel": 5
+ },
+ "PlainID": {
+  "board": "comeet:plainid/C4.00C",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 5
+ },
+ "Planck": {
+  "board": null,
+  "status": "no board"
+ },
+ "PlanetScale": {
+  "board": "greenhouse:planetscale",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Plarium": {
+  "board": null,
+  "status": "no board"
+ },
+ "Plasma": {
+  "board": "ashby:plasma",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Plata Card": {
+  "board": "greenhouse:platacard",
+  "status": "ok",
+  "jobs": 139,
+  "israel": 0
+ },
+ "PlayPerfect": {
+  "board": "comeet:play_perfect/69.001",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 13
+ },
+ "Playbuzz": {
+  "board": null,
+  "status": "no board"
+ },
+ "Playstudios": {
+  "board": null,
+  "status": "no board"
+ },
+ "Playstudios Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Playtech": {
+  "board": "smartrecruiters:playtech",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Playtech Israel": {
+  "board": "smartrecruiters:playtech",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Playtika": {
+  "board": null,
+  "status": "no board"
+ },
+ "Playwire": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pliops": {
+  "board": null,
+  "status": "no board"
+ },
+ "Plus500": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pluxee Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "PointFive": {
+  "board": "ashby:pointfive",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 5
+ },
+ "Pointer": {
+  "board": null,
+  "status": "no board"
+ },
+ "Polygon Labs": {
+  "board": "ashby:polygon-labs",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 0
+ },
+ "Polyrizon": {
+  "board": null,
+  "status": "no board"
+ },
+ "Poolside": {
+  "board": "ashby:poolside",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Port": {
+  "board": "comeet:port/59.004",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 4
+ },
+ "PostHog": {
+  "board": "ashby:posthog",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Prelude": {
+  "board": "ashby:originhq",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 1
+ },
+ "PrettyDamnQuick": {
+  "board": "comeet:prettydamnquick/0A.00E",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Priority Software": {
+  "board": "careers_page:https://www.priority-software.com/careers/",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 7
+ },
+ "Priortech": {
+  "board": null,
+  "status": "no board"
+ },
+ "Process Street": {
+  "board": "greenhouse:processstreet",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 0
+ },
+ "Product Madness": {
+  "board": null,
+  "status": "no board"
+ },
+ "Product Madness Israel": {
+  "board": "workday:aristocrat|wd3|AristocratExternalCareersSite",
+  "status": "dead"
+ },
+ "Prompt Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "Prospera": {
+  "board": null,
+  "status": "no board"
+ },
+ "Proton": {
+  "board": "greenhouse:proton",
+  "status": "ok",
+  "jobs": 43,
+  "israel": 0
+ },
+ "Psagot": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pulsenmore": {
+  "board": "comeet_api:68.00B|86B328232824358194110D61941435810D60",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "PwC Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Pynt": {
+  "board": null,
+  "status": "no board"
+ },
+ "Qedma": {
+  "board": "comeet_api:7A.006|A76493A344E14EC029D853B01F621F62A76",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 4
+ },
+ "Qodo": {
+  "board": "comeet_site:https://www.qodo.ai/careers/",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 4
+ },
+ "QuantHealth": {
+  "board": "greenhouse:quanthealth",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Quantum Machines": {
+  "board": "comeet:quantummachines/D6.000",
+  "status": "ok",
+  "jobs": 97,
+  "israel": 26
+ },
+ "Quantum-Art": {
+  "board": "comeet:quantum_art/1B.005",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 22
+ },
+ "Qube Research & Technologies": {
+  "board": "greenhouse:quberesearchandtechnologies",
+  "status": "ok",
+  "jobs": 204,
+  "israel": 0
+ },
+ "Qubex": {
+  "board": "comeet:zesty/06.000",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 2
+ },
+ "Quest Software": {
+  "board": null,
+  "status": "no board"
+ },
+ "Questrade ": {
+  "board": "greenhouse:questrade",
+  "status": "ok",
+  "jobs": 76,
+  "israel": 2
+ },
+ "Quicklizard": {
+  "board": "comeet_api:C9.004|9C4445C13881D4C1D4C445C57E43A98445C1388",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 3
+ },
+ "R2": {
+  "board": "bamboohr:r2",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 0
+ },
+ "RADCOM": {
+  "board": "comeet_api:1A.003|A1346851E393C7203C72284C284C14263C72",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "REAL": {
+  "board": "workable:real-dev-inc",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 10
+ },
+ "REE": {
+  "board": null,
+  "status": "no board"
+ },
+ "REE Automotive": {
+  "board": null,
+  "status": "no board"
+ },
+ "Radformation": {
+  "board": "lever:radformation",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 0
+ },
+ "Radiant Security": {
+  "board": "greenhouse:radiantsecurity",
+  "status": "dead"
+ },
+ "Radware": {
+  "board": null,
+  "status": "no board"
+ },
+ "Rafael": {
+  "board": null,
+  "status": "no board"
+ },
+ "Rail Vision": {
+  "board": "comeet_api:84.000|4801680168016802880D800D800480",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Rami Levy": {
+  "board": null,
+  "status": "no board"
+ },
+ "Rapac": {
+  "board": null,
+  "status": "no board"
+ },
+ "Rapid7 Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Rapyd": {
+  "board": "comeet:rapyd/73.00E",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 7
+ },
+ "Rasa": {
+  "board": "ashby:rasa",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Razor Labs": {
+  "board": "comeet:razorlabs/A5.002",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 3
+ },
+ "Rec Room": {
+  "board": null,
+  "status": "no board"
+ },
+ "Reco": {
+  "board": "comeet:reco/3A.00D",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Red Hat Israel": {
+  "board": "workday:redhat|wd5|jobs",
+  "status": "dead"
+ },
+ "Reddit": {
+  "board": "greenhouse:reddit",
+  "status": "ok",
+  "jobs": 170,
+  "israel": 0
+ },
+ "Redis": {
+  "board": "ashby:redis",
+  "status": "ok",
+  "jobs": 25,
+  "israel": 1
+ },
+ "Reeco": {
+  "board": "comeet:reeco/0A.00D",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Referral Board": {
+  "board": "greenhouse:referralsuseonly",
+  "status": "ok",
+  "jobs": 45,
+  "israel": 2
+ },
+ "Reflectiz": {
+  "board": "comeet_api:CA.008|AC84B7840B035E82058AC8564035E856402058",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 2
+ },
+ "Regulus": {
+  "board": "comeet:regulus/9A.00D",
+  "status": "ok",
+  "jobs": 23,
+  "israel": 23
+ },
+ "Reindeer Ai": {
+  "board": "ashby:reindeer-ai",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 6
+ },
+ "Remedio": {
+  "board": "comeet:remedio/CA.000",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 3
+ },
+ "Remepy": {
+  "board": null,
+  "status": "no board"
+ },
+ "Remote.com": {
+  "board": "greenhouse:remote",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Renaissance Learning": {
+  "board": "greenhouse:renaissancelearning-nam",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Render": {
+  "board": "ashby:render",
+  "status": "ok",
+  "jobs": 48,
+  "israel": 0
+ },
+ "Renesaselectronics": {
+  "board": "smartrecruiters:RenesasElectronics",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Researchhub": {
+  "board": "breezy:researchhub",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 0
+ },
+ "RetailNext": {
+  "board": "greenhouse:retailnext",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "Retym, Inc": {
+  "board": "comeet_api:C6.003|6C32892D861B0C1B0C28926C336183CDB3618",
+  "status": "ok",
+  "jobs": 31,
+  "israel": 12
+ },
+ "RevenueCat": {
+  "board": "ashby:revenuecat",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 0
+ },
+ "Rewire": {
+  "board": null,
+  "status": "no board"
+ },
+ "Rho Israel": {
+  "board": "ashby:rho",
+  "status": "ok",
+  "jobs": 43,
+  "israel": 0
+ },
+ "Rightway": {
+  "board": "greenhouse:rightway",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 0
+ },
+ "Rise Codes": {
+  "board": "comeet:risecodes/A9.000",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 5
+ },
+ "Riskified": {
+  "board": "greenhouse:riskified",
+  "status": "ok",
+  "jobs": 47,
+  "israel": 21
+ },
+ "Riverside": {
+  "board": "comeet:riverside-fm/66.009",
+  "status": "dead"
+ },
+ "Rivhit": {
+  "board": null,
+  "status": "no board"
+ },
+ "Rooms": {
+  "board": "comeet:rooms/0A.002",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Rounds": {
+  "board": "comeet:rounds/59.005",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 5
+ },
+ "Rubrik": {
+  "board": "greenhouse:rubrik",
+  "status": "ok",
+  "jobs": 233,
+  "israel": 2
+ },
+ "Rubrik Job Board": {
+  "board": "greenhouse:rubrik",
+  "status": "ok",
+  "jobs": 233,
+  "israel": 2
+ },
+ "Run:ai": {
+  "board": null,
+  "status": "no board"
+ },
+ "Runpod": {
+  "board": "ashby:runpod",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 0
+ },
+ "Runway": {
+  "board": "ashby:runway-ml",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 0
+ },
+ "Rws": {
+  "board": "lever:rws",
+  "status": "ok",
+  "jobs": 137,
+  "israel": 2
+ },
+ "Rylo": {
+  "board": "comeet:rylo/D8.007",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 5
+ },
+ "S&P Global Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "SAM Seamless Network": {
+  "board": "comeet:securingsam/D4.000",
+  "status": "dead"
+ },
+ "SAP Labs Israel": {
+  "board": "careers_page:https://jobs.sap.com/en/?locale=en_US",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 6
+ },
+ "SSV Labs": {
+  "board": "greenhouse:bloxstaking",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "SafeBreach": {
+  "board": "greenhouse:safebreach",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 8
+ },
+ "SafetyWing": {
+  "board": null,
+  "status": "no board"
+ },
+ "Salesforce Israel": {
+  "board": "workday:salesforce|wd12|External_Career_Site",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 8
+ },
+ "Salt Security": {
+  "board": "greenhouse:saltsecurity",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 3
+ },
+ "Samsara": {
+  "board": "greenhouse:samsara",
+  "status": "ok",
+  "jobs": 321,
+  "israel": 0
+ },
+ "Samsung Israel R&D": {
+  "board": "comeet:samsung/D4.005",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 9
+ },
+ "Sanity": {
+  "board": "ashby:sanity",
+  "status": "ok",
+  "jobs": 35,
+  "israel": 0
+ },
+ "Sapiens": {
+  "board": null,
+  "status": "no board"
+ },
+ "Sapitbusinesssysteme": {
+  "board": "smartrecruiters:SAPITBusinessSysteme",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 7
+ },
+ "Sardine Israel": {
+  "board": "ashby:sardine",
+  "status": "ok",
+  "jobs": 36,
+  "israel": 0
+ },
+ "SatixFy": {
+  "board": null,
+  "status": "no board"
+ },
+ "Sauce": {
+  "board": "lever:Sauce",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 0
+ },
+ "SaverOne": {
+  "board": null,
+  "status": "no board"
+ },
+ "Sayari": {
+  "board": "greenhouse:sayari",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 1
+ },
+ "ScaleOps": {
+  "board": "greenhouse:scaleops",
+  "status": "ok",
+  "jobs": 66,
+  "israel": 40
+ },
+ "Scarpel Telecom": {
+  "board": "breezy:scarpel-telecom",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "SciPlay": {
+  "board": "workday:lnw|wd5|SciPlayExternalCareersSite",
+  "status": "dead"
+ },
+ "Scopely": {
+  "board": "greenhouse:scopely",
+  "status": "ok",
+  "jobs": 159,
+  "israel": 3
+ },
+ "Screenz": {
+  "board": null,
+  "status": "no board"
+ },
+ "ScyllaDB": {
+  "board": "comeet:scylladb/E4.006",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 3
+ },
+ "Scytale": {
+  "board": "comeet_api:2A.009|A29471F1E7B5B7128A432CDA2928A45B711452",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 2
+ },
+ "Searchapi": {
+  "board": "ashby:SearchApi",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 16
+ },
+ "Secfix": {
+  "board": "ashby:secfix",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 0
+ },
+ "Second Front": {
+  "board": "ashby:Second-Front-Systems",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 0
+ },
+ "Sedric.ai": {
+  "board": "comeet:sedric/0A.00F",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 2
+ },
+ "Seebo": {
+  "board": null,
+  "status": "no board"
+ },
+ "Seeking Alpha": {
+  "board": "comeet:seekingalpha/46.006",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 1
+ },
+ "Seemplicity": {
+  "board": "comeet_api:67.00D|76D2C8E164733FB33FB1DB442D5042D5EDA",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 1
+ },
+ "Sela": {
+  "board": "ashby:sela",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 0
+ },
+ "Semperis": {
+  "board": "ashby:semperis",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 6
+ },
+ "Senai": {
+  "board": "comeet:senai/CA.004",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 2
+ },
+ "Sensi": {
+  "board": "comeet:sensi/E7.00F",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Sensi.AI": {
+  "board": "comeet:sensi/E7.00F",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Senstar": {
+  "board": null,
+  "status": "no board"
+ },
+ "SentinelOne": {
+  "board": "greenhouse:sentinellabs",
+  "status": "ok",
+  "jobs": 160,
+  "israel": 16
+ },
+ "Sentra": {
+  "board": "ashby:sentra",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 0
+ },
+ "ServiceNow Israel": {
+  "board": "smartrecruiters:servicenow",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Sett": {
+  "board": null,
+  "status": "no board"
+ },
+ "Settle": {
+  "board": null,
+  "status": "no board"
+ },
+ "ShapeShift Gaming": {
+  "board": null,
+  "status": "no board"
+ },
+ "Shield": {
+  "board": "ashby:shield",
+  "status": "ok",
+  "jobs": 727,
+  "israel": 1
+ },
+ "ShieldFC": {
+  "board": "comeet:shieldfc/A5.00E",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 2
+ },
+ "Shift4 Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Shikun & Binui": {
+  "board": null,
+  "status": "no board"
+ },
+ "Shopify": {
+  "board": null,
+  "status": "no board"
+ },
+ "Shufersal": {
+  "board": null,
+  "status": "no board"
+ },
+ "Shva": {
+  "board": null,
+  "status": "no board"
+ },
+ "Sideinc": {
+  "board": "workable:sideinc",
+  "status": "dead"
+ },
+ "Siebert Financial": {
+  "board": null,
+  "status": "no board"
+ },
+ "Sight Diagnostics": {
+  "board": null,
+  "status": "no board"
+ },
+ "Signifyd": {
+  "board": "greenhouse:signifyd95",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 0
+ },
+ "Silicom": {
+  "board": null,
+  "status": "no board"
+ },
+ "Silverfort": {
+  "board": "comeet:silverfort/54.007",
+  "status": "ok",
+  "jobs": 26,
+  "israel": 9
+ },
+ "Similarweb": {
+  "board": "greenhouse:similarweb",
+  "status": "ok",
+  "jobs": 40,
+  "israel": 16
+ },
+ "Simply": {
+  "board": "ashby:simply",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 10
+ },
+ "Singular": {
+  "board": "ashby:singular",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 1
+ },
+ "Sisense": {
+  "board": "ashby:sisense",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 1
+ },
+ "Skai": {
+  "board": "comeet:kenshoo/22.00A",
+  "status": "ok",
+  "jobs": 33,
+  "israel": 3
+ },
+ "Skana Robotics": {
+  "board": "comeet:skanarobotics/5B.007",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Skelar": {
+  "board": "ashby:skelar",
+  "status": "dead"
+ },
+ "Sloyd": {
+  "board": null,
+  "status": "no board"
+ },
+ "Smart Shooter": {
+  "board": null,
+  "status": "no board"
+ },
+ "Smiths Group": {
+  "board": "smartrecruiters:SmithsGroup2",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Snappy": {
+  "board": "ashby:Snappy",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 1
+ },
+ "Snowflake": {
+  "board": "ashby:snowflake",
+  "status": "ok",
+  "jobs": 396,
+  "israel": 3
+ },
+ "Snyk": {
+  "board": "ashby:snyk",
+  "status": "ok",
+  "jobs": 38,
+  "israel": 0
+ },
+ "Soho House & Co.": {
+  "board": "greenhouse:sohohouseco",
+  "status": "ok",
+  "jobs": 219,
+  "israel": 3
+ },
+ "Sola Security": {
+  "board": null,
+  "status": "no board"
+ },
+ "SolarEdge": {
+  "board": "comeet:solaredge/71.00A",
+  "status": "ok",
+  "jobs": 105,
+  "israel": 33
+ },
+ "Solidus Labs": {
+  "board": "comeet:soliduslabs/E6.007",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 2
+ },
+ "Solitics": {
+  "board": "bamboohr:solitics",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Sorcero": {
+  "board": null,
+  "status": "no board"
+ },
+ "Sourcegraph": {
+  "board": "greenhouse:sourcegraph91",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 0
+ },
+ "Spacecom": {
+  "board": null,
+  "status": "no board"
+ },
+ "Spacelift": {
+  "board": null,
+  "status": "no board"
+ },
+ "Spacial": {
+  "board": "ashby:spacial",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 1
+ },
+ "Speedata": {
+  "board": null,
+  "status": "no board"
+ },
+ "Spellbook": {
+  "board": "ashby:spellbook.com",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 0
+ },
+ "Spendesk Israel": {
+  "board": null,
+  "status": "no board"
+ },
+ "Spines": {
+  "board": "comeet:spines/2B.001",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 9
+ },
+ "Spinframe": {
+  "board": null,
+  "status": "no board"
+ },
+ "Spinoco": {
+  "board": null,
+  "status": "no board"
+ },
+ "Spinomenal": {
+  "board": null,
+  "status": "no board"
+ },
+ "Sportify": {
+  "board": null,
+  "status": "no board"
+ },
+ "Sporty Group": {
+  "board": "greenhouse:sportygroup",
+  "status": "ok",
+  "jobs": 37,
+  "israel": 0
+ },
+ "Spot by NetApp": {
+  "board": null,
+  "status": "no board"
+ },
+ "Spring": {
+  "board": null,
+  "status": "no board"
+ },
+ "Sproutt": {
+  "board": null,
+  "status": "no board"
+ },
+ "Stampli": {
+  "board": "comeet:stampli/F6.007",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 1
+ },
+ "Stardust": {
+  "board": null,
+  "status": "no board"
+ },
+ "StarkWare": {
+  "board": null,
+  "status": "no board"
+ },
+ "Steakholder Foods": {
+  "board": null,
+  "status": "no board"
+ },
+ "Stealth DTC digital health (Ra'anana)": {
+  "board": "ashby:stealth2026",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 7
+ },
+ "Stigg": {
+  "board": "ashby:stigg",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "StoreDot": {
+  "board": null,
+  "status": "no board"
+ },
+ "Strauss": {
+  "board": null,
+  "status": "no board"
+ },
+ "Strauss Group": {
+  "board": null,
+  "status": "no board"
+ },
+ "Stream Security": {
+  "board": "comeet:streamsecurity/39.008",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Sunbit": {
+  "board": "comeet:sunbit/37.001",
+  "status": "ok",
+  "jobs": 25,
+  "israel": 3
+ },
+ "Supabase": {
+  "board": "ashby:supabase",
+  "status": "ok",
+  "jobs": 77,
+  "israel": 0
+ },
+ "Super-Pharm": {
+  "board": null,
+  "status": "no board"
+ },
+ "SuperPlay": {
+  "board": "comeet:superplay/28.003",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 10
+ },
+ "Supercom": {
+  "board": "comeet:supercom/46.00A",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Supersonic": {
+  "board": null,
+  "status": "no board"
+ },
+ "Superwise": {
+  "board": null,
+  "status": "no board"
+ },
+ "Surecomp": {
+  "board": "comeet:surecomp/24.00E",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 1
+ },
+ "Surf AI": {
+  "board": "greenhouse:surfai",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Surgimate": {
+  "board": "ashby:surgimate",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Sweep": {
+  "board": "ashby:sweep",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Sweet Security": {
+  "board": "greenhouse:sweetsecurity",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 3
+ },
+ "Sygnia": {
+  "board": null,
+  "status": "no board"
+ },
+ "Symetra": {
+  "board": null,
+  "status": "no board"
+ },
+ "Synthesia": {
+  "board": "ashby:synthesia",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 0
+ },
+ "SysAid Technologies": {
+  "board": "comeet:sysaid/43.00A",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 1
+ },
+ "TAT Technologies": {
+  "board": "workable:tat-technologies-ltd",
+  "status": "dead"
+ },
+ "TabTale": {
+  "board": "comeet_api:32.00E|23E8F811F0B360FB20142E8F8142E",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 1
+ },
+ "Tabit": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Tabnine": {
+  "board": "comeet:tabnine/39.006",
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Taboola": {
+  "board": "greenhouse:taboola",
+  "status": "ok",
+  "jobs": 28,
+  "israel": 5
+ },
+ "Tadiran Group": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Tailor Brands": {
+  "board": "comeet_api:94.009|49916FD16FD24C89320DCB296116FD2961",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "TailorMed": {
+  "board": "comeet:tailormed/E5.009",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 3
+ },
+ "Tailscale": {
+  "board": "greenhouse:tailscale",
+  "status": "ok",
+  "jobs": 102,
+  "israel": 0
+ },
+ "Taldor": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Tango": {
+  "board": "comeet:tango/B7.007",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 1
+ },
+ "Taranis": {
+  "board": "careers_page:https://www.taranis.com/careers/",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Taro": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Tavily": {
+  "board": "greenhouse:tavily",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 6
+ },
+ "Teads": {
+  "board": "greenhouse:teads1",
+  "status": "ok",
+  "jobs": 44,
+  "israel": 1
+ },
+ "Team8 (stealth startups)": {
+  "board": "comeet:team8/61.003",
+  "status": "ok",
+  "jobs": 48,
+  "israel": 37
+ },
+ "Tel Aviv Stock Exchange": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Telnyx": {
+  "board": "greenhouse:telnyx54",
+  "status": "ok",
+  "jobs": 54,
+  "israel": 1
+ },
+ "Temporal Technologies": {
+  "board": "ashby:temporal",
+  "status": "ok",
+  "jobs": 98,
+  "israel": 0
+ },
+ "Tenable": {
+  "board": "greenhouse:tenableinc",
+  "status": "ok",
+  "jobs": 52,
+  "israel": 3
+ },
+ "Tenengroup Ltd.": {
+  "board": "comeet_api:93.00C|39C120CAD4AD4120C120C120C00207C",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 4
+ },
+ "Tenex": {
+  "board": "ashby:tenex",
+  "status": "ok",
+  "jobs": 45,
+  "israel": 0
+ },
+ "Tenzai": {
+  "board": "careers_page:https://www.tenzai.com/careers",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 12
+ },
+ "Terasky": {
+  "board": "careers_page:https://www.terasky.com/careers/",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 11
+ },
+ "Terminal X": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Teva": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Thatch": {
+  "board": "greenhouse:thatch",
+  "status": "ok",
+  "jobs": 28,
+  "israel": 0
+ },
+ "The Economist Group": {
+  "board": "greenhouse:theeconomistgroup",
+  "status": "ok",
+  "jobs": 42,
+  "israel": 1
+ },
+ "The Freightos Group": {
+  "board": "comeet:freightos/F0.000",
+  "status": "ok",
+  "jobs": 29,
+  "israel": 1
+ },
+ "Theator": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "ThetaRay": {
+  "board": "comeet:thetaray/72.00F",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 0
+ },
+ "Tikal": {
+  "board": "comeet:tikalk/68.00C",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 5
+ },
+ "Tiltan": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Tilting Point Israel": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "TinyTap": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Tipalti": {
+  "board": "greenhouse:tipaltisolutions",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 5
+ },
+ "Tipranks": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Tnuva": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Toggl": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Toka": {
+  "board": "comeet:toka/46.00D",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 5
+ },
+ "Token Security": {
+  "board": "greenhouse:tokensecurity",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 2
+ },
+ "Tomax Think Academy": {
+  "board": "workable:tomax",
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Tomorrow.io": {
+  "board": "greenhouse:tomorrow",
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 1
+  }
+ },
+ "Tonkean": {
+  "board": "lever:tonkean",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "TopGum": {
+  "board": "comeet:topgummiceuticals/E9.00A",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 2
+ },
+ "Toptal": {
+  "board": "lever:toptal",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 0
+ },
+ "Torq": {
+  "board": "greenhouse:torq",
+  "status": "ok",
+  "jobs": 39,
+  "israel": 3
+ },
+ "Tower Semiconductor": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "TraceLink, Inc": {
+  "board": "greenhouse:tracelinkinc",
+  "status": "ok",
+  "jobs": 22,
+  "israel": 0
+ },
+ "Track160": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Trail of Bits": {
+  "board": "workable:trailofbits",
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Transmit Security": {
+  "board": "greenhouse:transmitsecurity",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 4
+ },
+ "Tranzila": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Travelier": {
+  "board": "comeet:travelier/64.006",
+  "status": "ok",
+  "jobs": 16,
+  "israel": 1
+ },
+ "Trax": {
+  "board": "comeet_api:22.007|22789C113844E227AC301138AC3227",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Treasury Prime Israel": {
+  "board": "greenhouse:treasuryprime",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "TriEye": {
+  "board": "comeet:trieye/A6.00E",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "Tribal Credit": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Trigo": {
+  "board": "careers_page:https://www.trigoretail.com/career/#join-us",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Triple Whale": {
+  "board": "greenhouse:triplewhale",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 2
+ },
+ "Tripledot Studios": {
+  "board": "greenhouse:tripledotstudios",
+  "status": "ok",
+  "jobs": 95,
+  "israel": 1
+ },
+ "Trivago": {
+  "board": "comeet:holisto/76.001",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 2
+ },
+ "Trullion": {
+  "board": "comeet:trullion/07.000",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 1
+ },
+ "Trust Wallet": {
+  "board": "ashby:trust-wallet",
+  "status": "ok",
+  "jobs": 8,
+  "israel": 0
+ },
+ "Trustmi": {
+  "board": "workable:trustmi",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Truvid": {
+  "board": "comeet:truvid/4A.00E",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 3
+ },
+ "Tufin": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Turing": {
+  "board": "greenhouse:turing",
+  "status": "ok",
+  "jobs": 31,
+  "israel": 0
+ },
+ "Twilio": {
+  "board": "greenhouse:twilio",
+  "status": "ok",
+  "jobs": 111,
+  "israel": 0
+ },
+ "Tymely": {
+  "board": "comeet_api:28.009|82930F628CD28CD8291052082941484971",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Typeform": {
+  "board": "greenhouse:typeform",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Tyto Care": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Tytocare": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "U.P.PRO": {
+  "board": "comeet:uppro/18.003",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 5
+ },
+ "UVeye": {
+  "board": "comeet:uveye/92.00F",
+  "status": "ok",
+  "jobs": 27,
+  "israel": 4
+ },
+ "Ubeya": {
+  "board": "comeet:ubeya/6B.002",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 3
+ },
+ "Unconventional, Inc.": {
+  "board": "greenhouse:unconventionalinc",
+  "status": "ok",
+  "jobs": 32,
+  "israel": 9
+ },
+ "Unframe": {
+  "board": "greenhouse:unframe",
+  "status": "ok",
+  "jobs": 30,
+  "israel": 5
+ },
+ "Unicorn Gaming": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Unit": {
+  "board": "ashby:unit",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Unitronics": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Unity": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Unity (ironSource / Supersonic)": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Unlimited Robotics": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Uplers": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Upstart": {
+  "board": "greenhouse:upstart",
+  "status": "ok",
+  "jobs": 55,
+  "israel": 0
+ },
+ "Upstream": {
+  "board": "comeet:upstream/E4.003",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 4
+ },
+ "Upsun": {
+  "board": "greenhouse:platformsh",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Upwind": {
+  "board": "comeet:upwind/49.004",
+  "status": "ok",
+  "jobs": 95,
+  "israel": 24
+ },
+ "Upwork": {
+  "board": "greenhouse:upwork",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 0
+ },
+ "UserGems": {
+  "board": "greenhouse:usergems",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 0
+ },
+ "Utila": {
+  "board": "comeet:utila/D9.00F",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 5
+ },
+ "VAST Data": {
+  "board": "comeet:vastdata/43.001",
+  "status": "ok",
+  "jobs": 270,
+  "israel": 40
+ },
+ "VAST Data (remote)": {
+  "board": "comeet:vastdata/43.001",
+  "status": "ok",
+  "jobs": 270,
+  "israel": 40
+ },
+ "VGS (Very Good Security)": {
+  "board": "lever:verygoodsecurity",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 0
+ },
+ "VYBS": {
+  "board": "greenhouse:vybs",
+  "status": "ok",
+  "jobs": 3,
+  "israel": 2
+ },
+ "Valens": {
+  "board": "careers_page:https://www.valens.com/positions/feed/",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Valid": {
+  "board": "ashby:valid",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 0
+ },
+ "Vanta": {
+  "board": "ashby:vanta",
+  "status": "ok",
+  "jobs": 37,
+  "israel": 0
+ },
+ "Varonis": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Vayu": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Vayyar": {
+  "board": "workable:vayyar",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Vcita": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Vectorious Medical Technologies Ltd": {
+  "board": "comeet:vectoriousmedtech/68.003",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Vectra": {
+  "board": "greenhouse:vectranetworks",
+  "status": "ok",
+  "jobs": 26,
+  "israel": 0
+ },
+ "Veeva": {
+  "board": "lever:veeva",
+  "status": "ok",
+  "jobs": 869,
+  "israel": 6
+ },
+ "Vega": {
+  "board": "comeet:vega/C9.009",
+  "status": "ok",
+  "jobs": 32,
+  "israel": 7
+ },
+ "Venn": {
+  "board": "greenhouse:venncity",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 5
+ },
+ "Veo - Corporate": {
+  "board": "greenhouse:veocorporatecareers",
+  "status": "ok",
+  "jobs": 11,
+  "israel": 0
+ },
+ "Veracyte": {
+  "board": "greenhouse:veracyte",
+  "status": "ok",
+  "jobs": 30,
+  "israel": 1
+ },
+ "Vercel": {
+  "board": "greenhouse:vercel",
+  "status": "ok",
+  "jobs": 81,
+  "israel": 0
+ },
+ "Verifone": {
+  "board": "greenhouse:verifone",
+  "status": "ok",
+  "jobs": 36,
+  "israel": 2
+ },
+ "Verint": {
+  "board": "ashby:verint",
+  "status": "ok",
+  "jobs": 43,
+  "israel": 0
+ },
+ "Vetric": {
+  "board": "comeet:vetric/A9.009",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 3
+ },
+ "Vi": {
+  "board": "comeet:vi/B1.002",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 4
+ },
+ "Via": {
+  "board": "greenhouse:via",
+  "status": "ok",
+  "jobs": 191,
+  "israel": 23
+ },
+ "Viber": {
+  "board": "comeet:viber/04.002",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 2
+ },
+ "Vimeo Israel": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Visa Israel": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Vishay Precision Group": {
+  "board": "comeet:vpgsensors/C8.009",
+  "status": "ok",
+  "jobs": 107,
+  "israel": 16
+ },
+ "Vistairhr": {
+  "board": "bamboohr:vistairhr",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 2
+ },
+ "Viz.ai": {
+  "board": "ashby:Viz.ai",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 5
+ },
+ "Voltify": {
+  "board": "breezy:voltify",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 0
+ },
+ "Vonage": {
+  "board": "greenhouse:vonage",
+  "status": "ok",
+  "jobs": 23,
+  "israel": 0
+ },
+ "Voodoo": {
+  "board": "ashby:voodoo",
+  "status": "ok",
+  "jobs": 98,
+  "israel": 1
+ },
+ "Voodoo Tel Aviv": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Voyantis": {
+  "board": "comeet:voyantis/86.00B",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 3
+ },
+ "Vrchat": {
+  "board": "lever:vrchat",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Vulcan Cyber": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "WEKA ": {
+  "board": "greenhouse:wekatest",
+  "status": "ok",
+  "jobs": 47,
+  "israel": 6
+ },
+ "WSC Sports": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "WalkMe": {
+  "board": "lever:walkme",
+  "status": "ok",
+  "jobs": 37,
+  "israel": 10
+ },
+ "Walnut": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Waterfall Security": {
+  "board": "comeet:waterfall-security/C7.009",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 5
+ },
+ "Way Security": {
+  "board": "comeet:waysecurity/2B.007",
+  "status": "ok",
+  "jobs": 5,
+  "israel": 3
+ },
+ "Way2Pay": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Wayve": {
+  "board": "ashby:wayve",
+  "status": "ok",
+  "jobs": 136,
+  "israel": 4
+ },
+ "Waze": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "We Create Stuff": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "We-Sec": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "WeSki": {
+  "board": "comeet:weski/F8.00C",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 5
+ },
+ "Wealthsimple": {
+  "board": "ashby:wealthsimple",
+  "status": "ok",
+  "jobs": 26,
+  "israel": 0
+ },
+ "Wearable Devices": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Webbing": {
+  "board": "comeet:webbing/46.00E",
+  "status": "ok",
+  "jobs": 19,
+  "israel": 0
+ },
+ "Webselenese": {
+  "board": "comeet:webselenese/84.005",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Weloglobal": {
+  "board": "lever:weloglobal",
+  "status": "ok",
+  "jobs": 395,
+  "israel": 3
+ },
+ "Wesure": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Wetravel": {
+  "board": "ashby:wetravel",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 0
+ },
+ "Whalo Games": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Whippy": {
+  "board": "ashby:whippy",
+  "status": "ok",
+  "jobs": 25,
+  "israel": 0
+ },
+ "Wikimedia Foundation": {
+  "board": "greenhouse:wikimedia",
+  "status": "ok",
+  "jobs": 17,
+  "israel": 0
+ },
+ "Wilco": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Wiliot": {
+  "board": "comeet:wiliot/F6.003",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 7
+ },
+ "Wise": {
+  "board": "smartrecruiters:Wise",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Wishbone": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Wisor": {
+  "board": "bamboohr:wisor",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "Wix": {
+  "board": "smartrecruiters:Wix2",
+  "status": "ok",
+  "jobs": 41,
+  "israel": 41
+ },
+ "Wiz": {
+  "board": "greenhouse:wizinc",
+  "status": "ok",
+  "jobs": 79,
+  "israel": 27
+ },
+ "Wizsoft": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Wobi": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Wochit": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Wolt": {
+  "board": "greenhouse:wolt",
+  "status": "ok",
+  "jobs": 188,
+  "israel": 9
+ },
+ "Wolt - Hebrew": {
+  "board": "greenhouse:woltisrael",
+  "status": "ok",
+  "jobs": 52,
+  "israel": 52
+ },
+ "Wonderful": {
+  "board": "ashby:wonderful",
+  "status": "ok",
+  "jobs": 137,
+  "israel": 20
+ },
+ "Workera": {
+  "board": "greenhouse:workera",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Workiva": {
+  "board": "workday:workiva|wd503|careers",
+  "status": "dead",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Workwize": {
+  "board": "greenhouse:workwize",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 0
+ },
+ "WorldQuant": {
+  "board": "greenhouse:worldquant",
+  "status": "ok",
+  "jobs": 80,
+  "israel": 4
+ },
+ "XLMedia": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "XM Cyber": {
+  "board": "comeet_api:15.005|51519692393A2A1454A2A145423930F3F",
+  "status": "ok",
+  "jobs": 0,
+  "israel": 0
+ },
+ "Xapo Bank": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Xpend Marketing": {
+  "board": "json_api:https://www.xpendmarketing.com/api/jobs|https://www.xpendmarketing.com/careers/{id}",
+  "status": "ok",
+  "jobs": 1,
+  "israel": 1
+ },
+ "Xsight Labs": {
+  "board": "comeet:xsightlabs/46.00C",
+  "status": "ok",
+  "jobs": 32,
+  "israel": 22
+ },
+ "Xsolla": {
+  "board": "lever:xsolla",
+  "status": "ok",
+  "jobs": 176,
+  "israel": 0
+ },
+ "Xtend": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Xternity": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Yaada": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Yad2": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Yallaplay": {
+  "board": "breezy:yallaplay",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 0
+ },
+ "Yango": {
+  "board": null,
+  "status": "no board",
+  "linkedin": {
+   "at": "2026-12-28T10:48:04+00:00",
+   "found": 0
+  }
+ },
+ "Yotpo": {
+  "board": "greenhouse:yotpo",
+  "status": "ok",
+  "jobs": 7,
+  "israel": 3
+ },
+ "Youappi": {
+  "board": "comeet:youappi/C9.00B",
+  "status": "ok",
+  "jobs": 6,
+  "israel": 1
+ },
+ "Z1Tech": {
+  "board": "lever:z1tech",
+  "status": "ok",
+  "jobs": 14,
+  "israel": 1
+ },
+ "ZIM Integrated Shipping": {
+  "board": null,
+  "status": "no board"
+ },
+ "Zafran Security": {
+  "board": "ashby:zafran-security",
+  "status": "ok",
+  "jobs": 25,
+  "israel": 8
+ },
+ "Zap Group": {
+  "board": null,
+  "status": "no board"
+ },
+ "Zapier": {
+  "board": "ashby:zapier",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 0
+ },
+ "Zcredit": {
+  "board": null,
+  "status": "no board"
+ },
+ "Zebra Medical": {
+  "board": null,
+  "status": "no board"
+ },
+ "Zeek": {
+  "board": null,
+  "status": "no board"
+ },
+ "Zencity": {
+  "board": null,
+  "status": "no board"
+ },
+ "Zencore": {
+  "board": "lever:zencore",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 0
+ },
+ "Zengaming": {
+  "board": null,
+  "status": "no board"
+ },
+ "Zengo": {
+  "board": null,
+  "status": "no board"
+ },
+ "Zenity": {
+  "board": "comeet:zenity/19.000",
+  "status": "ok",
+  "jobs": 21,
+  "israel": 9
+ },
+ "Zero Hash": {
+  "board": "breezy:zero-hash",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 0
+ },
+ "Zesty": {
+  "board": "comeet_api:06.000|600240001E00030003000300024001E00",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 2
+ },
+ "Zeta Global Israel": {
+  "board": "greenhouse:zetaglobal",
+  "status": "ok",
+  "jobs": 91,
+  "israel": 0
+ },
+ "Zip": {
+  "board": "ashby:zip",
+  "status": "ok",
+  "jobs": 112,
+  "israel": 0
+ },
+ "Zipher": {
+  "board": "comeet:zipher/4B.00C",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 5
+ },
+ "Zoomd": {
+  "board": null,
+  "status": "no board"
+ },
+ "Zoox": {
+  "board": "lever:zoox",
+  "status": "ok",
+  "jobs": 284,
+  "israel": 1
+ },
+ "Zscaler": {
+  "board": "greenhouse:zscaler",
+  "status": "ok",
+  "jobs": 315,
+  "israel": 1
+ },
+ "Zscaler Israel": {
+  "board": "greenhouse:zscaler",
+  "status": "ok",
+  "jobs": 315,
+  "israel": 1
+ },
+ "Zyg": {
+  "board": "comeet:zyg/DA.006",
+  "status": "ok",
+  "jobs": 10,
+  "israel": 10
+ },
+ "accessiBe": {
+  "board": "greenhouse:accessibe",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 1
+ },
+ "eBay Israel": {
+  "board": "workday:ebay|wd5|apply",
+  "status": "dead"
+ },
+ "eScribers": {
+  "board": "greenhouse:escribers",
+  "status": "ok",
+  "jobs": 20,
+  "israel": 1
+ },
+ "eToro": {
+  "board": "comeet:etoro/41.009",
+  "status": "dead"
+ },
+ "env0": {
+  "board": null,
+  "status": "no board"
+ },
+ "esh": {
+  "board": "comeet:esh/87.003",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 4
+ },
+ "groundcover": {
+  "board": "comeet_api:88.008|88833303BB81998222022202220044403330",
+  "status": "ok",
+  "jobs": 23,
+  "israel": 10
+ },
+ "iCount": {
+  "board": null,
+  "status": "no board"
+ },
+ "ironSource": {
+  "board": null,
+  "status": "no board"
+ },
+ "mPrest": {
+  "board": "comeet:mprest/38.005",
+  "status": "ok",
+  "jobs": 9,
+  "israel": 9
+ },
+ "monday.com": {
+  "board": null,
+  "status": "no board"
+ },
+ "n8n": {
+  "board": "ashby:n8n",
+  "status": "ok",
+  "jobs": 75,
+  "israel": 0
+ },
+ "oak": {
+  "board": "ashby:oak",
+  "status": "ok",
+  "jobs": 12,
+  "israel": 4
+ },
+ "penlink": {
+  "board": "comeet:penlink/E5.002",
+  "status": "ok",
+  "jobs": 13,
+  "israel": 3
+ },
+ "ppltx (השמה)": {
+  "board": "ppltx:https://jobs.ppltx.co.il",
+  "status": "ok",
+  "jobs": 24,
+  "israel": 24
+ },
+ "ryze beyond": {
+  "board": "comeet:ryzebeyond/37.006",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 2
+ },
+ "saas.group": {
+  "board": "greenhouse:saasgroup",
+  "status": "ok",
+  "jobs": 15,
+  "israel": 0
+ }
+}
