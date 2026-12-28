@@ -147,15 +147,16 @@ def collect(cfg, with_linkedin: bool, catchup_days: int = 0):
         # Hiring posts from the LinkedIn feed, found through a search engine (no LinkedIn account is used).
         jobs += _safe("LinkedIn posts", linkedin_posts.fetch, cfg.get("linkedin_posts"),
                       bool(os.environ.get("LINKEDIN_POSTS_NOW")))
-        # Listed companies whose own board couldn't be read are searched on LinkedIn by name, a slice
-        # per run (every company about every 8 hours), so a listed company is never left unscanned.
+        # Listed companies whose own board couldn't be read are searched on LinkedIn by name, 60 per run,
+        # the ones searched longest ago (or never) first, so every listed company is reached in turn even
+        # as the set of unreadable boards changes from run to run.
         names = sorted(ats.UNSCANNED)
         if names:
             per_run = 60
-            slices = -(-len(names) // per_run)
-            k = int(time.time() // 3600) % slices
-            jobs += _safe("LinkedIn by company name", linkedin.fetch_companies_by_name, names[k * per_run:(k + 1) * per_run])
-            log.info("Unscanned boards: %d companies, LinkedIn slice %d of %d", len(names), k + 1, slices)
+            last = {n: (v.get("linkedin") or {}).get("at", "") for n, v in load_json(DATA / "coverage.json", {}).items()}
+            pick = sorted(names, key=lambda n: (last.get(n, ""), n))[:per_run]
+            jobs += _safe("LinkedIn by company name", linkedin.fetch_companies_by_name, pick)
+            log.info("Unscanned boards: %d companies, LinkedIn searched %d (oldest first)", len(names), len(pick))
     _write_coverage()
 
     CACHE_FILE.write_text(json.dumps(cache, indent=1, ensure_ascii=False, sort_keys=True))
