@@ -582,6 +582,9 @@ def detect(name: str, careers: str | None = None):
 # pushes the run past its time limit before anything is saved).
 MAX_DETECT_PER_RUN = 25
 _detected_this_run = 0
+# Companies whose own job board couldn't be read in this run (none known, or it didn't answer).
+# The scan searches LinkedIn for them by name, a slice per run, so no listed company goes unscanned.
+UNSCANNED = set()
 
 
 def fetch_companies(companies, cache: dict, israel_only=True):
@@ -607,14 +610,17 @@ def fetch_companies(companies, cache: dict, israel_only=True):
                 jobs = None
             if jobs is None:
                 log.warning("%s: %s/%s stopped responding", name, ats, slug)
+                UNSCANNED.add(name)
         else:
             # Retry unknown companies at most once a week.
             # A newly added careers page is tried right away.
             last = cached.get("checked")
             new_page = entry.get("careers") and cached.get("careers") != entry.get("careers")
             if last and not new_page and now - datetime.fromisoformat(last) < timedelta(days=7):
+                UNSCANNED.add(name)
                 continue
             if _detected_this_run >= MAX_DETECT_PER_RUN:
+                UNSCANNED.add(name)
                 continue
             _detected_this_run += 1
             try:
@@ -625,6 +631,8 @@ def fetch_companies(companies, cache: dict, israel_only=True):
             cache[name] = {"ats": ats, "slug": slug, "checked": now.isoformat(), "careers": entry.get("careers")}
             if ats:
                 log.info("%s: detected %s/%s", name, ats, slug)
+            else:
+                UNSCANNED.add(name)
 
         jobs = jobs or []
         if israel_only:

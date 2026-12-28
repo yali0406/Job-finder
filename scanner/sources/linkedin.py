@@ -77,6 +77,36 @@ def fetch_queries(queries, hours=24, pages=2):
     return out
 
 
+def _norm(name):
+    name = re.sub(r"\([^)]*\)", " ", (name or "").lower())
+    name = re.sub(r"\b(israel|ltd|inc|technologies|technology|group|systems|labs?|the)\b|[^\w\s]", " ", name)
+    return " ".join(name.split())
+
+
+def same_company(listed, posted):
+    """True when a LinkedIn card's company is the listed company (\"Hibob\" ~ \"HiBob\", \"Bank Leumi\" ~ \"Leumi\")."""
+    a, b = _norm(listed), _norm(posted)
+    if not a or not b:
+        return False
+    if len(a) <= 3 or len(b) <= 3:
+        return a == b
+    return a == b or re.search(rf"\b{re.escape(a)}\b", b) is not None or re.search(rf"\b{re.escape(b)}\b", a) is not None
+
+
+def fetch_companies_by_name(names, hours=72):
+    """Jobs at companies whose own job board can't be read, found by searching LinkedIn for the name.
+    Only cards whose company matches the name are kept (a name search also returns other companies)."""
+    out, seen = [], set()
+    for name in names:
+        query = re.sub(r"\s*\([^)]*\)", "", name).replace(" Israel", "").strip()
+        for j in search(query, hours=hours, pages=1):
+            if j.id not in seen and same_company(name, j.company):
+                seen.add(j.id)
+                out.append(j)
+    log.info("LinkedIn by company name: %d companies, %d jobs", len(names), len(out))
+    return out
+
+
 def fetch_remote_queries(queries):
     """Fully remote jobs that LinkedIn lists as open to candidates in Israel (mostly companies abroad)."""
     out, seen = [], set()
