@@ -89,6 +89,7 @@ linkedin_queries:
   - "Ramon.Space"
   - "Edelbyte"
   - "Apptimus"
+  - "Korntec"
   - "Pluto Security"
   - "Bites"
   - "Dreeze"
@@ -176,6 +177,7 @@ companies:
   - {name: "CyberArk", ats: workday, slug: "paloaltonetworks|wd5|panwexternalcareers"}
   - NICE
   - Apptimus
+  - Korntec
   - Amdocs
   - Microsoft Israel
   - Google Israel

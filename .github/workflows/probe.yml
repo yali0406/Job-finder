@@ -1,0 +1,11 @@
+name: probe
+on: {push: {paths: [".github/workflows/probe.yml"]}}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
+          for u in https://www.korntec.co.il https://korntec.com https://www.korntec.co.il/careers https://www.korntec.co.il/jobs; do echo "== $u"; curl -sL -A "$UA" -m 20 -o /tmp/p -w "%{http_code} %{url_effective}\n" "$u"; grep -oE '<title>[^<]*' /tmp/p; grep -oiE 'href="[^"]*(career|job|דרושים|משרות|comeet|greenhouse|lever|ashby|workable|bamboo|hunter)[^"]*"' /tmp/p | sort -u | head; done
+          echo "== linkedin"
+          curl -sL -A "$UA" -m 20 "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Korntec&location=Israel&start=0" | grep -oE 'href="https://il.linkedin.com/jobs/view/[^"?]*' ; echo
