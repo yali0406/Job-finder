@@ -10,6 +10,4 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q -r requirements.txt
-      - run: python tools/audit_sources.py > audit.tsv 2>/dev/null; grep -c . audit.tsv; cut -f1 audit.tsv | sort | uniq -c
-      - uses: actions/upload-artifact@v4
-        with: {name: audit, path: audit.tsv}
+      - run: python tools/audit_sources.py > audit.tsv 2>/dev/null; grep -c . audit.tsv; cut -f1 audit.tsv | sort | uniq -c; sed "s/^/AUD\t/" audit.tsv
