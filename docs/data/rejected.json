@@ -1,10 +1,4 @@
 {
- "b3129ca7324988df": {
-  "title": "Product Manager",
-  "company": "MDClone",
-  "reason": "5+ years",
-  "at": "2026-11-28T20:17:15+00:00"
- },
  "a8cfe6234a11bb73": {
   "title": "Documentation Platform Engineer",
   "company": "Tailscale",
@@ -12418,5 +12412,11 @@
   "company": "Extreme",
   "reason": "5+ years",
   "at": "2026-12-28T19:17:20+00:00"
+ },
+ "8ab349ee7ad428f4": {
+  "title": "Software Engineer",
+  "company": "Tenzai",
+  "reason": "startup role, weak fit (8)",
+  "at": "2026-12-28T20:17:18+00:00"
  }
 }
