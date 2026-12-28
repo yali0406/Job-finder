@@ -145,7 +145,8 @@ def collect(cfg, with_linkedin: bool, catchup_days: int = 0):
             jobs += _safe("LinkedIn", linkedin.fetch_queries, queries[half::2])
         jobs += _safe("LinkedIn remote", linkedin.fetch_remote_queries, cfg.get("linkedin_remote_queries", []))
         # Hiring posts from the LinkedIn feed, found through a search engine (no LinkedIn account is used).
-        jobs += _safe("LinkedIn posts", linkedin_posts.fetch, cfg.get("linkedin_posts"))
+        jobs += _safe("LinkedIn posts", linkedin_posts.fetch, cfg.get("linkedin_posts"),
+                      bool(os.environ.get("LINKEDIN_POSTS_NOW")))
         # Listed companies whose own board couldn't be read are searched on LinkedIn by name, a slice
         # per run (every company about every 8 hours), so a listed company is never left unscanned.
         names = sorted(ats.UNSCANNED)

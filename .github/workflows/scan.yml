@@ -10,6 +10,10 @@ on:
         default: auto
         type: choice
         options: [auto, "yes", "no"]
+      posts_now:
+        description: "Search LinkedIn feed posts this run, whatever the hour (uses Apify credit)"
+        default: false
+        type: boolean
       catchup_days:
         description: "Catch-up: read LinkedIn back this many days (0 = normal run)"
         default: "0"
@@ -40,6 +44,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CANDIDATE_PROFILE: ${{ secrets.CANDIDATE_PROFILE }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          LINKEDIN_POSTS_NOW: ${{ inputs.posts_now && '1' || '' }}
           CLAUDE_MODEL: claude-haiku-5-5
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
