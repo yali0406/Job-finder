@@ -85,6 +85,24 @@ def _added_companies(cache):
     return out
 
 
+def _write_coverage():
+    """docs/data/coverage.json: for every listed company, what its own board returned in the last run,
+    and when LinkedIn was last searched for it by name and what that found (kept across runs)."""
+    path = DATA / "coverage.json"
+    old = load_json(path, {})
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    out = {}
+    for name, b in sorted(ats.BOARDS.items()):
+        e = dict(b)
+        prev = old.get(name, {})
+        if name in linkedin.FOUND_BY_NAME:
+            e["linkedin"] = {"at": now, "found": linkedin.FOUND_BY_NAME[name]}
+        elif prev.get("linkedin"):
+            e["linkedin"] = prev["linkedin"]
+        out[name] = e
+    path.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+
+
 def collect(cfg, with_linkedin: bool, catchup_days: int = 0):
     jobs = []
     cache = load_json(CACHE_FILE, {})
@@ -129,14 +147,15 @@ def collect(cfg, with_linkedin: bool, catchup_days: int = 0):
         # Hiring posts from the LinkedIn feed, found through a search engine (no LinkedIn account is used).
         jobs += _safe("LinkedIn posts", linkedin_posts.fetch, cfg.get("linkedin_posts"))
         # Listed companies whose own board couldn't be read are searched on LinkedIn by name, a slice
-        # per run (every company about every 12 hours), so a listed company is never left unscanned.
+        # per run (every company about every 8 hours), so a listed company is never left unscanned.
         names = sorted(ats.UNSCANNED)
         if names:
-            per_run = 40
+            per_run = 60
             slices = -(-len(names) // per_run)
             k = int(time.time() // 3600) % slices
             jobs += _safe("LinkedIn by company name", linkedin.fetch_companies_by_name, names[k * per_run:(k + 1) * per_run])
             log.info("Unscanned boards: %d companies, LinkedIn slice %d of %d", len(names), k + 1, slices)
+    _write_coverage()
 
     CACHE_FILE.write_text(json.dumps(cache, indent=1, ensure_ascii=False, sort_keys=True))
     (CACHE_FILE.parent / "discovered.json").write_text(

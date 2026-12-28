@@ -585,6 +585,8 @@ _detected_this_run = 0
 # Companies whose own job board couldn't be read in this run (none known, or it didn't answer).
 # The scan searches LinkedIn for them by name, a slice per run, so no listed company goes unscanned.
 UNSCANNED = set()
+# What each listed company's board returned in this run (written to docs/data/coverage.json).
+BOARDS = {}
 
 
 def fetch_companies(companies, cache: dict, israel_only=True):
@@ -618,9 +620,11 @@ def fetch_companies(companies, cache: dict, israel_only=True):
             new_page = entry.get("careers") and cached.get("careers") != entry.get("careers")
             if last and not new_page and now - datetime.fromisoformat(last) < timedelta(days=7):
                 UNSCANNED.add(name)
+                BOARDS[name] = {"board": None, "status": "no board"}
                 continue
             if _detected_this_run >= MAX_DETECT_PER_RUN:
                 UNSCANNED.add(name)
+                BOARDS[name] = {"board": None, "status": "no board"}
                 continue
             _detected_this_run += 1
             try:
@@ -634,6 +638,11 @@ def fetch_companies(companies, cache: dict, israel_only=True):
             else:
                 UNSCANNED.add(name)
 
+        if name in UNSCANNED:
+            BOARDS[name] = {"board": f"{ats}:{slug}" if ats else None, "status": "dead" if ats else "no board"}
+        else:
+            BOARDS[name] = {"board": f"{ats}:{slug}", "status": "ok", "jobs": len(jobs or []),
+                            "israel": sum(in_israel(j.location) for j in jobs or [])}
         jobs = jobs or []
         if israel_only:
             jobs = [j for j in jobs if in_israel(j.location)]

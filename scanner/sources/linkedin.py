@@ -93,16 +93,23 @@ def same_company(listed, posted):
     return a == b or re.search(rf"\b{re.escape(a)}\b", b) is not None or re.search(rf"\b{re.escape(b)}\b", a) is not None
 
 
+FOUND_BY_NAME = {}  # name -> matching jobs found in this run
+
+
 def fetch_companies_by_name(names, hours=72):
     """Jobs at companies whose own job board can't be read, found by searching LinkedIn for the name.
     Only cards whose company matches the name are kept (a name search also returns other companies)."""
     out, seen = [], set()
+    FOUND_BY_NAME.clear()
     for name in names:
         query = re.sub(r"\s*\([^)]*\)", "", name).replace(" Israel", "").strip()
-        for j in search(query, hours=hours, pages=1):
+        got = search(query, hours=hours, pages=1)
+        FOUND_BY_NAME[name] = None if got is None else 0
+        for j in got:
             if j.id not in seen and same_company(name, j.company):
                 seen.add(j.id)
                 out.append(j)
+                FOUND_BY_NAME[name] += 1
     log.info("LinkedIn by company name: %d companies, %d jobs", len(names), len(out))
     return out
 
