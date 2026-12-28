@@ -40,7 +40,9 @@ class PostRoles(BaseModel):
 
 EXTRACT = """You read a LinkedIn post (or the part a search engine showed of it) and list the open positions
 it announces. Only count roles that are actually hiring now; ignore posts by people looking for a job,
-congratulations, event announcements and general advice. Keep the company name as written."""
+congratulations, event announcements and general advice. Keep the company name as written.
+List only roles located in Israel (or remote and open to someone in Israel), at most 15; posts that list
+many jobs around the world usually have none or few of those."""
 
 
 def _post_id(url):
@@ -84,15 +86,14 @@ def _author(url):
 
 
 def _extract(client, model, text):
-    import anthropic
     try:
         resp = client.messages.parse(
-            model=model, max_tokens=1500, output_config={"effort": "low"},
+            model=model, max_tokens=4000, output_config={"effort": "low"},
             system=EXTRACT,
             messages=[{"role": "user", "content": text[:6000]}],
             output_format=PostRoles,
         )
-    except anthropic.APIError as e:
+    except Exception as e:  # API errors, or a reply cut off mid-JSON: skip this post, keep the others
         log.warning("Claude couldn't read a LinkedIn post: %s", str(e)[:200])
         return None
     return resp.parsed_output
