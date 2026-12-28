@@ -1,14 +1,15 @@
 """Hiring posts that people and recruiters write in the LinkedIn feed (not job listings).
 
-LinkedIn's own post search needs a logged-in account, so we don't touch it. Instead we ask the Brave Search
-API for public posts it has indexed under linkedin.com/posts, then have Claude read each new post once and
-pull out the roles it offers. Each role becomes a normal Job that goes through the same filter and scoring.
+LinkedIn's own post search needs a logged-in account, so we don't use the user's account. Instead an Apify
+actor (harvestapi/linkedin-post-search, no cookies) searches recent posts, then Claude reads each new post
+once and pulls out the roles it offers. Each role becomes a normal Job that goes through the same filter and
+scoring. (A search engine, Brave, was tried first: its index had no LinkedIn posts newer than a year.)
 
-Needs the BRAVE_API_KEY secret. Brave gives $5 of free credit a month (about 1,000 searches), so searches run
-only on some scans (see `every_hours` in sources.yaml) to stay inside it.
+Needs the APIFY_TOKEN secret. Apify's free plan gives $5 of usage a month and pauses (never charges) when it
+runs out; the actor costs about $2 per 1,000 posts, so runs are spaced out (see `every_hours` and `max_posts`
+in sources.yaml) to stay inside it.
 """
 import hashlib
-import html
 import json
 import os
 import re
@@ -17,9 +18,10 @@ from pathlib import Path
 
 from pydantic import BaseModel, Field
 
-from ..common import Job, get, log, strip_html
+from ..common import Job, log, post
 
-API = "https://api.search.brave.com/res/v1/web/search"
+API = "https://api.apify.com/v2/acts"
+ACTOR = "harvestapi/linkedin-post-search"
 SEEN_FILE = Path(__file__).resolve().parents[2] / "docs" / "data" / "linkedin_posts_seen.json"
 SEEN_KEEP_DAYS = 45
 
@@ -49,30 +51,30 @@ def _clean_url(url):
     return url.split("?")[0].rstrip("/")
 
 
-def search(query, key, freshness="pw"):
-    r = get(API, params={"q": query, "count": 20, "freshness": freshness, "extra_snippets": "true"},
-            headers={"X-Subscription-Token": key, "Accept": "application/json"})
-    if not r or r.status_code != 200:
-        log.warning("Brave search '%s' failed (%s): %s", query, r.status_code if r else "none",
-                    (r.text[:200] if r is not None else ""))
+def search(queries, token, actor, posted_limit="24h", max_posts=10):
+    """One actor run for all queries; returns [{url, text, author, headline, posted}]."""
+    r = post(f"{API}/{actor.replace('/', '~')}/run-sync-get-dataset-items",
+             params={"token": token, "timeout": 280}, timeout=300,
+             json={"searchQueries": queries, "postedLimit": posted_limit, "sortBy": "date",
+                   "maxPosts": max_posts, "scrapeReactions": False, "scrapeComments": False})
+    if r is None or r.status_code not in (200, 201):
+        log.warning("Apify LinkedIn post search failed (%s): %s", r.status_code if r is not None else "none",
+                    (r.text[:300] if r is not None else ""))
         return []
     out = []
-    for res in (r.json().get("web") or {}).get("results", []):
-        url = _clean_url(res.get("url", ""))
-        if "linkedin.com/posts/" not in url and "linkedin.com/feed/update/" not in url:
+    for it in r.json():
+        if not isinstance(it, dict) or it.get("type", "post") != "post":
             continue
-        text = "\n".join([res.get("title", ""), res.get("description", "")] + (res.get("extra_snippets") or []))
-        out.append({"url": url, "text": strip_html(text), "age": res.get("page_age") or res.get("age") or ""})
+        url = _clean_url(it.get("linkedinUrl") or it.get("url") or "")
+        text = it.get("content") or ""
+        if not url or not text:
+            continue
+        author = it.get("author") or {}
+        posted = it.get("postedAt") or {}
+        out.append({"url": url, "text": text, "author": author.get("name", ""),
+                    "headline": author.get("info") or author.get("position") or "",
+                    "posted": posted.get("date", "") if isinstance(posted, dict) else str(posted)})
     return out
-
-
-def _full_text(url):
-    """Public posts often open without logging in; if LinkedIn asks to sign in we keep the search snippet."""
-    r = get(url)
-    if not r or r.status_code != 200 or "authwall" in r.url:
-        return ""
-    m = re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]*)"', r.text)
-    return html.unescape(m.group(1)) if m else ""
 
 
 def _author(url):
@@ -104,9 +106,9 @@ def _due(cfg):
 
 def fetch(cfg, force=False):
     cfg = cfg or {}
-    key = os.environ.get("BRAVE_API_KEY")
-    if not key:
-        log.info("LinkedIn posts: BRAVE_API_KEY not set, skipping")
+    token = os.environ.get("APIFY_TOKEN")
+    if not token:
+        log.info("LinkedIn posts: APIFY_TOKEN not set, skipping")
         return []
     if not os.environ.get("ANTHROPIC_API_KEY"):
         log.info("LinkedIn posts: ANTHROPIC_API_KEY not set, skipping (posts need Claude to read the role)")
@@ -124,19 +126,19 @@ def fetch(cfg, force=False):
     now = datetime.now(timezone.utc)
     today = now.date().isoformat()
 
+    queries = cfg.get("queries", [])
     posts = {}
-    for q in cfg.get("queries", []):
-        for p in search(q, key, cfg.get("freshness", "pw")):
-            posts.setdefault(p["url"], p)
-    log.info("LinkedIn posts: %d posts from %d searches", len(posts), len(cfg.get("queries", [])))
+    for p in search(queries, token, cfg.get("actor", ACTOR), cfg.get("posted_limit", "24h"),
+                    int(cfg.get("max_posts", 10))):
+        posts.setdefault(p["url"], p)
+    log.info("LinkedIn posts: %d posts from %d searches", len(posts), len(queries))
 
     jobs = []
     for url, p in posts.items():
         pid = _post_id(url)
         entry = seen.get(pid)
         if entry is None:
-            text = _full_text(url)
-            text = f"{text}\n\n(search snippet)\n{p['text']}" if text else p["text"]
+            text = f"Posted by: {p['author']} ({p['headline']})\n\n{p['text']}" if p["author"] else p["text"]
             parsed = _extract(client, model, text)
             if parsed is None:
                 continue  # try again next time
@@ -148,12 +150,12 @@ def fetch(cfg, force=False):
                 continue
             j = Job(
                 title=role["title"],
-                company=role.get("company") or f"פוסט של {_author(url) or 'לינקדאין'}",
+                company=role.get("company") or f"פוסט של {p['author'] or _author(url) or 'לינקדאין'}",
                 url=url,
                 location=role.get("location") or "Israel",
                 source="linkedin-post",
                 description=entry["text"],
-                posted=p.get("age", ""),
+                posted=p.get("posted", ""),
                 id=f"{pid}{i}",
             )
             jobs.append(j)
