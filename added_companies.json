@@ -185,8 +185,8 @@
  },
  {
   "name": "Netafim",
-  "ats": "comeet",
-  "slug": "netafim/B7.002",
+  "ats": "careers_links",
+  "slug": "https://careers.netafim.com/jobs",
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-11-19"
@@ -586,7 +586,7 @@
  {
   "name": "Skelar",
   "ats": "ashby",
-  "slug": "skelar",
+  "slug": "SKELAR",
   "sector": "hightech",
   "remote_only": true,
   "added": "2026-11-19"
@@ -681,7 +681,7 @@
  },
  {
   "name": "DriveWealth",
-  "ats": "greenhouse",
+  "ats": "ashby",
   "slug": "drivewealth",
   "sector": "fintech",
   "remote_only": true,
@@ -2289,8 +2289,8 @@
  },
  {
   "name": "Browsi",
-  "ats": "comeet_api",
-  "slug": "F3.00B|3FB13E7FEC13E70BF1BF13FB13E7BF1",
+  "ats": "comeet_site",
+  "slug": "https://browsi.com/careers/",
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-21"

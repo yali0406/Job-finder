@@ -242,7 +242,7 @@ companies:
   - Melio
   - {name: "Papaya Global", ats: comeet, slug: "papayaglobal/16.005"}
   - Pagaya
-  - {name: "eToro", ats: comeet, slug: "etoro/41.009"}
+  - {name: "eToro", ats: careers_links, slug: "https://www.etoro.com/about/careers/|/about/careers/position"}
   - Plus500
   - Bluevine
   - {name: "Global-e", ats: comeet, slug: "global-e/62.002"}
@@ -391,7 +391,7 @@ companies:
   - Obligo
   - OpenWeb
   - {name: "Placer.ai", ats: greenhouse, slug: "placerlabs"}
-  - {name: "Riverside", ats: comeet, slug: "riverside-fm/66.009"}
+  - {name: "Riverside", ats: careers_links, slug: "https://careers.riverside.com/|/careers"}
   - Sentra
   - {name: "Sunbit", ats: comeet, slug: "sunbit/37.001"}
   - Sygnia

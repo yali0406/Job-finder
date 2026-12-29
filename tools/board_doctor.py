@@ -71,6 +71,26 @@ def snippet(url, pat, n=6):
     return f"{r.status_code} {r.url} len={len(r.text)} {hits}"
 
 
+if "--test" in sys.argv:
+    # Read-only: run the scanner's own fetchers on boards just fixed in sources.yaml / added_companies.json.
+    from scanner.common import in_israel  # noqa: E402
+    from scanner.sources import ats  # noqa: E402
+    for name, kind, slug in [("eToro", "careers_links", "https://www.etoro.com/about/careers/|/about/careers/position"),
+                             ("Riverside", "careers_links", "https://careers.riverside.com/|/careers"),
+                             ("Netafim", "careers_links", "https://careers.netafim.com/jobs"),
+                             ("Browsi", "comeet_site", "https://browsi.com/careers/"),
+                             ("DriveWealth", "ashby", "drivewealth"), ("Skelar", "ashby", "SKELAR")]:
+        try:
+            jobs = ats.FETCHERS[kind](slug, name)
+        except Exception as e:
+            print("TEST   ", name, "error", e, flush=True)
+            continue
+        il = [j for j in jobs or [] if in_israel(j.location)]
+        print("TEST   ", name, "None" if jobs is None else f"{len(jobs)} jobs, {len(il)} Israel", flush=True)
+        for j in (jobs or [])[:6]:
+            print("        ", j.title, "|", j.location, "|", j.url, flush=True)
+    sys.exit()
+
 if "--detail" in sys.argv:
     # Read-only: public careers pages and Comeet pages, to find where each company's job list lives now.
     for slug in ("etoro/41.009", "netafim/B7.002", "explorium/B4.00E", "monday/41.00B"):

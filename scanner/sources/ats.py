@@ -325,12 +325,20 @@ _GENERIC_LINK = re.compile(r"^(view|see|read)?\s*(role|job|position|details|more
 _ROLE_PAGE = re.compile(r"/(careers?|jobs?|positions?|roles?|openings?)/[\w-]{3,}/?$", re.I)
 
 
-def _page_title(url):
+def _page_info(url):
+    """(title, text near the title) of a job's own page, or (None, "")."""
     r = get(url, retries=0, timeout=15)
     if not r or r.status_code != 200:
-        return None
+        return None, ""
     m = re.search(r"<h1\b[^>]*>([\s\S]{2,300}?)</h1>", r.text, re.I) or re.search(r"<title>([^<]{2,200})</title>", r.text, re.I)
-    return _unescape(re.sub(r"\s+", " ", strip_html(m.group(1))).strip()) if m else None
+    if not m:
+        return None, ""
+    near = strip_html(r.text[m.end():m.end() + 6000])[:1500]
+    return _unescape(re.sub(r"\s+", " ", strip_html(m.group(1))).strip()), near
+
+
+def _page_title(url):
+    return _page_info(url)[0]
 
 
 def _careers_page(slug, company):
@@ -366,6 +374,11 @@ def _careers_page(slug, company):
     return jobs
 
 
+_ABROAD = re.compile(r"\b(London|UK|United Kingdom|Cyprus|Limassol|USA|United States|New York|Australia|Sydney|"
+                     r"Germany|Berlin|Spain|Madrid|Netherlands|Amsterdam|France|Paris|India|Mexico|Brazil|Peru|Chile|"
+                     r"Italy|Turkey|South Africa|Japan|Singapore|Dubai|UAE|Romania|Poland|Ukraine|Gibraltar|Canada)\b")
+
+
 def _careers_links(slug, company):
     """Careers pages whose job cards are links one level below the page (e.g. /careers/<role>) with the
     title split across tags: slug is the page URL (or "URL|/path" when the roles sit under /path),
@@ -382,11 +395,14 @@ def _careers_links(slug, company):
         path = urlparse(url).path.rstrip("/")
         if not path.startswith(base + "/") or "/" in path[len(base) + 1:] or len(jobs) >= 40:
             continue
-        title = _page_title(url)
+        title, near = _page_info(url)
         if not title or not (4 < len(title) < 120):
             continue
         title = re.split(r"\s+[|·]\s+", title)[0].strip()  # "Role | Company" page titles; keep "Role - US East"
-        jobs.append(Job(title=title, company=company, url=url, location="Israel", source="careers_page"))
+        # Companies hiring in several countries (eToro, Netafim): the job is in Israel only if its title or
+        # the text right under it says so. A page with no location word at all is taken as Israel.
+        loc = "Israel" if in_israel(title) or in_israel(near) or not _ABROAD.search(title + " " + near) else "Abroad"
+        jobs.append(Job(title=title, company=company, url=url, location=loc, source="careers_page"))
     return jobs
 
 
