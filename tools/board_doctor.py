@@ -63,6 +63,31 @@ def board(kind, slug):
     return status(r)
 
 
+def snippet(url, pat, n=6):
+    r = get(url)
+    if r is None:
+        return "no answer"
+    hits = sorted(set(re.findall(pat, r.text)))[:n]
+    return f"{r.status_code} {r.url} len={len(r.text)} {hits}"
+
+
+if "--detail" in sys.argv:
+    # Read-only: public careers pages and Comeet pages, to find where each company's job list lives now.
+    for slug in ("etoro/41.009", "netafim/B7.002", "explorium/B4.00E", "monday/41.00B"):
+        print("COMEET ", slug, snippet(f"https://www.comeet.com/jobs/{slug}", r"[A-Z_]{8,}_DATA|\"name\":\"[^\"]{3,40}"), flush=True)
+    links = r'(?:src|href|data-[\w-]+)="([^"]*(?:job|career|position|comeet|greenhouse|ashby|lever|workable|api)[^"]*)"'
+    for name, url in [("eToro", "https://www.etoro.com/about/careers/"), ("Riverside", "https://careers.riverside.com"),
+                      ("Netafim", "https://careers.netafim.com/"), ("Browsi", "https://browsi.com/careers/"),
+                      ("Explorium", "https://www.explorium.ai/"), ("Ask-AI", "https://www.ask-ai.com/"),
+                      ("Abnormal", "https://abnormal.ai/careers"), ("BeamUP", "https://www.beamup.ai/"),
+                      ("Radiant", "https://radiantsecurity.ai/"), ("Automattic", "https://automattic.com/work-with-us/"),
+                      ("DriveWealth", "https://www.drivewealth.com/careers/"), ("Treasury Prime", "https://www.treasuryprime.com/careers"),
+                      ("Gradient", "https://gradient.ai/careers"), ("Skelar", "https://skelar.tech/"),
+                      ("P2P.org", "https://p2p.org/careers"), ("ParaZero", "https://parazero.com/careers/"),
+                      ("Elspec", "https://www.elspec-ltd.com/careers/")]:
+        print("LINKS  ", name, snippet(url, links, 20), flush=True)
+    sys.exit()
+
 cov = json.loads((ROOT / "docs/data/coverage.json").read_text())
 dead = sorted((n, v["board"]) for n, v in cov.items() if v.get("status") == "dead")
 for name, b in dead:
