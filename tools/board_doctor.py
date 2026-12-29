@@ -1,0 +1,77 @@
+"""Diagnose job boards the scanner reports as dead (docs/data/coverage.json status "dead"):
+prints what each board URL answers now, and which ATS links the company's own careers page uses,
+so a moved board (new Comeet uid, EU Greenhouse, renamed slug) can be fixed in sources.yaml."""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from scanner.common import get, post  # noqa: E402
+
+# Careers pages for companies whose board is dead (the user confirmed eToro, Tabnine and Riverside are live).
+CAREERS = {
+    "eToro": "https://www.etoro.com/about/careers/",
+    "Tabnine": "https://www.tabnine.com/careers/",
+    "Riverside": "https://riverside.fm/careers",
+    "SAM Seamless Network": "https://securingsam.com/careers/",
+    "Ask-AI": "https://www.ask-ai.com/careers",
+    "Explorium": "https://www.explorium.ai/careers/",
+    "Netafim": "https://www.netafim.com/en/careers/",
+    "Browsi": "https://browsi.com/careers/",
+    "BeamUP": "https://www.beamup.ai/careers",
+    "Daylight": "https://daylight.ai/careers",
+    "Neo Security": "https://www.neosec.com/careers",
+    "Radiant Security": "https://radiantsecurity.ai/careers",
+    "Tomorrow.io": "https://www.tomorrow.io/careers/",
+    "Abnormal Security": "https://abnormalsecurity.com/careers",
+    "ParaZero": "https://parazero.com/careers/",
+    "Elspec": "https://www.elspec-ltd.com/careers/",
+}
+ATS_RE = re.compile(r"(comeet\.(?:com|co)/jobs/[\w.-]+/[0-9A-F]{2}\.[0-9A-F]{3}|company-uid=\"?[0-9A-F.]+|"
+                    r"token\W{1,4}[0-9A-F]{30,40}|(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=)?[\w-]+|"
+                    r"jobs\.ashbyhq\.com/[\w.%-]+|jobs\.lever\.co/[\w-]+|apply\.workable\.com/[\w-]+|"
+                    r"[\w-]+\.wd\d+\.myworkdayjobs\.com/[\w-]+|[\w-]+\.bamboohr\.com|[\w-]+\.breezy\.hr)", re.I)
+
+
+def status(r):
+    return f"{r.status_code} {r.url}" if r is not None else "no answer"
+
+
+def board(kind, slug):
+    if kind == "comeet":
+        r = get(f"https://www.comeet.com/jobs/{slug}")
+        has = r is not None and "COMPANY_POSITIONS_DATA" in r.text
+        return f"{status(r)} positions_data={has}"
+    if kind == "comeet_api":
+        uid, token = slug.split("|")
+        return status(get(f"https://www.comeet.co/careers-api/2.0/company/{uid}/positions", params={"token": token}))
+    if kind == "greenhouse":
+        us = get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
+        eu = get(f"https://boards-api.eu.greenhouse.io/v1/boards/{slug}/jobs")
+        return f"us={status(us)} eu={status(eu)}"
+    if kind == "ashby":
+        return status(get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}"))
+    if kind == "workday":
+        tenant, wd, site = slug.split("|")
+        r = post(f"https://{tenant}.{wd}.myworkdayjobs.com/wday/cxs/{tenant}/{site}/jobs",
+                 json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "Israel"})
+        body = (r.text[:150].replace("\n", " ") if r is not None else "")
+        return f"{status(r)} {body}"
+    r = get(slug.split("|")[0])
+    return status(r)
+
+
+cov = json.loads((ROOT / "docs/data/coverage.json").read_text())
+dead = sorted((n, v["board"]) for n, v in cov.items() if v.get("status") == "dead")
+for name, b in dead:
+    kind, slug = b.split(":", 1)
+    try:
+        print(f"BOARD  {name} [{b}] -> {board(kind, slug)}", flush=True)
+    except Exception as e:
+        print(f"BOARD  {name} [{b}] -> error {e}", flush=True)
+for name, url in CAREERS.items():
+    r = get(url)
+    found = sorted(set(ATS_RE.findall(r.text))) if r is not None else []
+    print(f"PAGE   {name} {status(r)} -> {found[:8]}", flush=True)
