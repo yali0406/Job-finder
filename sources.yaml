@@ -272,7 +272,6 @@ companies:
   - {name: "WalkMe", ats: lever, slug: "walkme"}
   - {name: "Sisense", ats: ashby, slug: "sisense"}
   - Pecan
-  - {name: "Explorium", ats: comeet, slug: "explorium/B4.00E"}
   - {name: "Next Silicon", ats: comeet, slug: "nextsilicon/18.007"}
   - Run:ai
   - {name: "AI21 Labs", ats: comeet, slug: "ai21/E6.001"}
