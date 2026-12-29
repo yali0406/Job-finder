@@ -6,7 +6,7 @@ once and pulls out the roles it offers. Each role becomes a normal Job that goes
 scoring. (A search engine, Brave, was tried first: its index had no LinkedIn posts newer than a year.)
 
 Needs the APIFY_TOKEN secret. Apify's free plan gives $5 of usage a month and pauses (never charges) when it
-runs out; the actor costs about $2 per 1,000 posts, so runs are spaced out (see `every_hours` and `max_posts`
+runs out; the actor costs about $2 per 1,000 posts, so runs are spaced out (see `hours` and `max_posts`
 in sources.yaml) to stay inside it.
 """
 import hashlib
@@ -100,9 +100,10 @@ def _extract(client, model, text):
 
 
 def _due(cfg):
-    every = int(cfg.get("every_hours") or 3)
-    israel_hour = (datetime.now(timezone.utc).hour + 2) % 24  # close enough year-round for spacing runs
-    return israel_hour % every == 0
+    """True on the scans whose Israel-time hour is listed in `hours` (scans run hourly, about 06:17-23:17)."""
+    from zoneinfo import ZoneInfo
+    hours = cfg.get("hours") or [10, 19]
+    return datetime.now(ZoneInfo("Asia/Jerusalem")).hour in hours
 
 
 def fetch(cfg, force=False):
