@@ -89,6 +89,8 @@ linkedin_queries:
   - "Ramon.Space"
   - "Edelbyte"
   - "Apptimus"
+  - "Tabnine"
+  - "Tricentis"
   - "Pluto Security"
   - "Bites"
   - "Dreeze"
@@ -335,7 +337,6 @@ companies:
   - {name: "Upstream", ats: comeet, slug: "upstream/E4.003"}
   - {name: "Upwind", ats: comeet, slug: "upwind/49.004"}
   - {name: "Zenity", ats: comeet, slug: "zenity/19.000"}
-  - {name: "Tabnine", ats: comeet, slug: "tabnine/39.006"}
   - {name: "Pango", ats: comeet, slug: "pango/59.002"}
   - {name: "Fullpath", ats: comeet, slug: "fullpath/54.002"}
   - {name: "Voyantis", ats: comeet, slug: "voyantis/86.00B"}
@@ -664,7 +665,6 @@ companies:
   - {name: "Reco", ats: comeet, slug: "reco/3A.00D"}
   - {name: "Remedio", ats: comeet, slug: "remedio/CA.000"}
   - {name: "Rylo", ats: comeet, slug: "rylo/D8.007"}
-  - {name: "SAM Seamless Network", ats: comeet, slug: "securingsam/D4.000"}
   - {name: "Sauce", ats: lever, slug: "Sauce"}
   - {name: "ScyllaDB", ats: comeet, slug: "scylladb/E4.006"}
   - {name: "Semperis", ats: ashby, slug: "semperis"}
@@ -794,7 +794,6 @@ companies:
   - "Cyata"
   - {name: "7AI", ats: ashby, slug: "sevenai"}
   - "Pangea"
-  - "Daylight"
   - "Mate Security"
   - "Decart"
   - "Hai Robotics Israel"
@@ -881,7 +880,6 @@ companies:
   - {name: Zafran Security, careers: "https://zafran.io/open-positions"}
   - {name: AITAN, careers: "https://www.aitan.ai/careers"}
   - {name: "Glow Security", ats: ashby, slug: "glow"}
-  - {name: "Neo Security", ats: greenhouse, slug: "neosecurityinc"}
   - {name: Enso, ats: careers_links, slug: "https://www.enso.bot/careers"}  # Tel Aviv; its own site
   - {name: "Tymely", ats: comeet_api, slug: "28.009|82930F628CD28CD8291052082941484971"}
   - {name: "R2", ats: bamboohr, slug: "r2"}
