@@ -32,7 +32,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 130  # a normal run takes ~35 min; a catch-up run can take two hours
     steps:
+      # The tip of main when the job starts, not the commit it was queued at: a run that waited behind
+      # another one would otherwise start from old data, and its push (which replaces docs/data) undoes
+      # the earlier run's results.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
