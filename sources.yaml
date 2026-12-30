@@ -1174,7 +1174,7 @@ linkedin_remote_queries:
 # harvestapi/linkedin-post-search (secret APIFY_TOKEN). No LinkedIn account of ours is used.
 # Cost: about $2 per 1,000 posts; Apify's free plan gives $5 a month and pauses when it runs out (no charges).
 # Searches run on the scans at the Israel-time hours listed in `hours`, each returning up to max_posts newest
-# posts per query: 6 queries x 6 posts x 2 runs a day = ~2,200 posts a month (~$4.30).
+# posts per query (a query can set its own): 4 x 6 + 12 = 36 posts a run, x 2 runs a day = ~2,200 a month (~$4.30).
 # Any post from anyone is searched (recruiters, hiring managers, small companies), not only listed companies.
 # LinkedIn query syntax: AND / OR / quotes, at most 5 operators per query. Hebrew keywords return nothing through
 # this actor (tested 2026-12-28), so queries are in English and scoped to Israel; Hebrew posts that name the role
@@ -1184,9 +1184,10 @@ linkedin_posts:
   posted_limit: 24h   # 1h, 24h, week, month
   max_posts: 6        # per query per run
   queries:
-    - hiring AND ("Tel Aviv" OR Israel) AND (DevOps OR SRE OR Cloud)
     - hiring AND ("Tel Aviv" OR Israel) AND (Analyst OR BI)
     - hiring AND ("Tel Aviv" OR Israel) AND ("Product Manager" OR "Project Manager" OR PMO)
     - hiring AND ("Tel Aviv" OR Israel) AND (Payments OR Operations OR "Production Support")
     - hiring AND ("Tel Aviv" OR Israel) AND (junior OR "entry level")
-    - ("join my team" OR "I'm hiring" OR "my team is hiring") AND ("Tel Aviv" OR Israel)
+    # Hiring managers' own posts get the room freed by dropping the DevOps search (user's choice, 2026-12-30).
+    - q: ("join my team" OR "I'm hiring" OR "my team is hiring") AND ("Tel Aviv" OR Israel)
+      max_posts: 12

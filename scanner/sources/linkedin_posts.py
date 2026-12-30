@@ -128,11 +128,16 @@ def fetch(cfg, force=False):
     now = datetime.now(timezone.utc)
     today = now.date().isoformat()
 
+    # A query is a string (uses max_posts) or {q: ..., max_posts: N}; one actor run per distinct limit.
     queries = cfg.get("queries", [])
+    by_limit = {}
+    for q in queries:
+        q = q if isinstance(q, dict) else {"q": q}
+        by_limit.setdefault(int(q.get("max_posts") or cfg.get("max_posts", 10)), []).append(q["q"])
     posts = {}
-    for p in search(queries, token, cfg.get("actor", ACTOR), cfg.get("posted_limit", "24h"),
-                    int(cfg.get("max_posts", 10))):
-        posts.setdefault(p["url"], p)
+    for limit, qs in by_limit.items():
+        for p in search(qs, token, cfg.get("actor", ACTOR), cfg.get("posted_limit", "24h"), limit):
+            posts.setdefault(p["url"], p)
     log.info("LinkedIn posts: %d posts from %d searches", len(posts), len(queries))
 
     jobs = []
