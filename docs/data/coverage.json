@@ -10,7 +10,7 @@
  "1Password": {
   "board": "ashby:1password",
   "status": "ok",
-  "jobs": 66,
+  "jobs": 65,
   "israel": 7
  },
  "365Scores": {
@@ -76,7 +76,7 @@
  "AI21 Labs": {
   "board": "comeet:ai21/E6.001",
   "status": "ok",
-  "jobs": 3,
+  "jobs": 2,
   "israel": 2
  },
  "AITAN": {
@@ -96,7 +96,7 @@
  "ASM": {
   "board": "greenhouse:asm",
   "status": "ok",
-  "jobs": 531,
+  "jobs": 530,
   "israel": 3
  },
  "Abnormal Security": {
@@ -852,7 +852,7 @@
  "Axon": {
   "board": "greenhouse:axon",
   "status": "ok",
-  "jobs": 442,
+  "jobs": 441,
   "israel": 3
  },
  "Axonius": {
@@ -981,7 +981,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -989,7 +989,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1003,7 +1003,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1011,7 +1011,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1019,7 +1019,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1039,15 +1039,15 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
-   "found": 1
+   "at": "2026-12-30T19:02:58+00:00",
+   "found": 0
   }
  },
  "Bezeq International": {
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1061,7 +1061,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1081,7 +1081,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 2
   }
  },
@@ -1089,7 +1089,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1103,7 +1103,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1116,7 +1116,7 @@
  "Black Duck Software, Inc.": {
   "board": "greenhouse:blackduck",
   "status": "ok",
-  "jobs": 48,
+  "jobs": 49,
   "israel": 1
  },
  "Blaise": {
@@ -1129,7 +1129,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1149,7 +1149,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1175,7 +1175,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1201,7 +1201,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1209,7 +1209,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1235,7 +1235,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1243,7 +1243,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1297,7 +1297,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1311,8 +1311,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
-   "found": 2
+   "at": "2026-12-30T19:02:58+00:00",
+   "found": 0
   }
  },
  "Buyme": {
@@ -1325,7 +1325,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 8
   }
  },
@@ -1351,7 +1351,7 @@
   "board": "workday:cadence|wd1|External_Careers",
   "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 1
   }
  },
@@ -1359,7 +1359,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1367,7 +1367,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 3
   }
  },
@@ -1387,7 +1387,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1413,7 +1413,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1433,7 +1433,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1447,7 +1447,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1455,33 +1455,29 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
  "Celonis": {
   "board": "greenhouse:celonis",
   "status": "ok",
-  "jobs": 242,
+  "jobs": 240,
   "israel": 0
  },
  "Cengage Group": {
   "board": "workday:cengage|wd5|CengageEMEACareers",
-  "status": "ok",
-  "jobs": 0,
-  "israel": 0,
+  "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T11:55:49+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
  "Cengage Group (US)": {
   "board": "workday:cengage|wd5|CengageNorthAmericaCareers",
-  "status": "ok",
-  "jobs": 0,
-  "israel": 0,
+  "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T11:55:49+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1507,7 +1503,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1533,8 +1529,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
-   "found": 0
+   "at": "2026-12-30T19:02:58+00:00",
+   "found": 1
   }
  },
  "Check Point": {
@@ -1547,7 +1543,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1579,8 +1575,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
-   "found": 0
+   "at": "2026-12-30T19:02:58+00:00",
+   "found": 10
   }
  },
  "Citadel Cyber Security": {
@@ -1593,7 +1589,7 @@
   "board": "workday:citi|wd5|2",
   "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1601,7 +1597,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1609,7 +1605,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1623,8 +1619,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
-   "found": 3
+   "at": "2026-12-30T19:02:58+00:00",
+   "found": 0
   }
  },
  "Clear Street": {
@@ -1661,7 +1657,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1680,7 +1676,7 @@
  "Cloudflare": {
   "board": "greenhouse:cloudflare",
   "status": "ok",
-  "jobs": 535,
+  "jobs": 534,
   "israel": 0
  },
  "Cloudinary": {
@@ -1705,7 +1701,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1725,7 +1721,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1757,7 +1753,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1771,7 +1767,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -1791,8 +1787,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
-   "found": 2
+   "at": "2026-12-30T19:02:58+00:00",
+   "found": 0
   }
  },
  "Como": {
@@ -1805,7 +1801,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T11:55:49+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -2108,7 +2104,7 @@
  "Databricks": {
   "board": "greenhouse:databricks",
   "status": "ok",
-  "jobs": 684,
+  "jobs": 683,
   "israel": 4
  },
  "Datadog": {
@@ -2146,7 +2142,7 @@
  "Daylight Security": {
   "board": "greenhouse:daylightsecurity",
   "status": "ok",
-  "jobs": 33,
+  "jobs": 31,
   "israel": 10
  },
  "DealHub": {
@@ -2336,8 +2332,8 @@
  "Dot Compliance": {
   "board": "comeet:dotcompliance/89.00D",
   "status": "ok",
-  "jobs": 21,
-  "israel": 4
+  "jobs": 20,
+  "israel": 3
  },
  "Draftt": {
   "board": "comeet:draftt/3A.00F",
@@ -2421,7 +2417,9 @@
  },
  "Dynamic Yield": {
   "board": "workday:mastercard|wd1|CorporateCareers",
-  "status": "dead",
+  "status": "ok",
+  "jobs": 2,
+  "israel": 1,
   "linkedin": {
    "at": "2026-12-30T11:55:49+00:00",
    "found": 0
@@ -2762,7 +2760,7 @@
  "Faire": {
   "board": "greenhouse:faire",
   "status": "ok",
-  "jobs": 69,
+  "jobs": 70,
   "israel": 0
  },
  "Fal Ai": {
@@ -3137,7 +3135,7 @@
   "board": "linkedin_links:https://www.geckos-games.com/",
   "status": "ok",
   "jobs": 2,
-  "israel": 1
+  "israel": 0
  },
  "GeoEdge": {
   "board": "comeet:geoedge.com/82.00A",
@@ -3510,8 +3508,8 @@
  "HoneyBook": {
   "board": "ashby:honeybook",
   "status": "ok",
-  "jobs": 9,
-  "israel": 9
+  "jobs": 10,
+  "israel": 10
  },
  "Honeycomb Insurance": {
   "board": "greenhouse:honeycombinsurance",
@@ -3805,7 +3803,9 @@
  },
  "Intel Israel": {
   "board": "workday:intel|wd1|External",
-  "status": "dead",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 15,
   "linkedin": {
    "at": "2026-12-30T10:58:17+00:00",
    "found": 0
@@ -4026,7 +4026,7 @@
  "Jobgether": {
   "board": "lever:jobgether",
   "status": "ok",
-  "jobs": 1466,
+  "jobs": 1475,
   "israel": 7
  },
  "John Bryce": {
@@ -4137,7 +4137,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -4145,7 +4145,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -4153,7 +4153,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -4161,7 +4161,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -4187,7 +4187,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -4195,7 +4195,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -4203,7 +4203,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -4211,7 +4211,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -4219,7 +4219,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -4368,7 +4368,7 @@
  "LiveU": {
   "board": "comeet:liveu/90.00C",
   "status": "ok",
-  "jobs": 9,
+  "jobs": 8,
   "israel": 2
  },
  "LogicGate": {
@@ -4640,7 +4640,7 @@
  "Maven Clinic": {
   "board": "greenhouse:mavenclinic",
   "status": "ok",
-  "jobs": 32,
+  "jobs": 31,
   "israel": 0
  },
  "Max": {
@@ -4788,7 +4788,7 @@
  "Metropolis": {
   "board": "greenhouse:metropolis",
   "status": "ok",
-  "jobs": 90,
+  "jobs": 87,
   "israel": 1
  },
  "Microsoft Israel": {
@@ -4910,14 +4910,14 @@
  "Mobileye": {
   "board": "lever_eu:mobileye",
   "status": "ok",
-  "jobs": 39,
-  "israel": 38
+  "jobs": 40,
+  "israel": 39
  },
  "Mobilicom": {
   "board": "careers_page:https://mobilicom.com/careers/feed/",
   "status": "ok",
-  "jobs": 0,
-  "israel": 0
+  "jobs": 3,
+  "israel": 3
  },
  "Modellama": {
   "board": "comeet_api:26.00E|62E251462E0128A379E2514C5CC5C2B42",
@@ -4936,7 +4936,7 @@
  "MongoDB Israel": {
   "board": "greenhouse:mongodb",
   "status": "ok",
-  "jobs": 431,
+  "jobs": 432,
   "israel": 6
  },
  "Moon Active": {
@@ -5088,7 +5088,7 @@
  "Navan": {
   "board": "greenhouse:tripactions",
   "status": "ok",
-  "jobs": 232,
+  "jobs": 231,
   "israel": 11
  },
  "Navan Israel": {
@@ -5527,7 +5527,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -5583,7 +5583,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -5591,7 +5591,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -6032,7 +6032,7 @@
  "Plata Card": {
   "board": "greenhouse:platacard",
   "status": "ok",
-  "jobs": 140,
+  "jobs": 139,
   "israel": 0
  },
  "PlayPerfect": {
@@ -6524,7 +6524,7 @@
  "Renaissance Learning": {
   "board": "greenhouse:renaissancelearning-nam",
   "status": "ok",
-  "jobs": 3,
+  "jobs": 4,
   "israel": 0
  },
  "Render": {
@@ -6660,8 +6660,8 @@
  "Rws": {
   "board": "lever:rws",
   "status": "ok",
-  "jobs": 136,
-  "israel": 2
+  "jobs": 109,
+  "israel": 1
  },
  "Rylo": {
   "board": "comeet:rylo/D8.007",
@@ -6692,7 +6692,7 @@
  "SafeBreach": {
   "board": "greenhouse:safebreach",
   "status": "ok",
-  "jobs": 13,
+  "jobs": 12,
   "israel": 8
  },
  "SafetyWing": {
@@ -6730,7 +6730,7 @@
  "Sanity": {
   "board": "ashby:sanity",
   "status": "ok",
-  "jobs": 34,
+  "jobs": 33,
   "israel": 0
  },
  "Sapiens": {
@@ -7124,7 +7124,7 @@
  "Snowflake": {
   "board": "ashby:snowflake",
   "status": "ok",
-  "jobs": 391,
+  "jobs": 390,
   "israel": 4
  },
  "Snyk": {
@@ -7618,14 +7618,14 @@
  "Terasky": {
   "board": "careers_page:https://www.terasky.com/careers/",
   "status": "ok",
-  "jobs": 0,
-  "israel": 0
+  "jobs": 11,
+  "israel": 11
  },
  "Terminal X": {
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
+   "at": "2026-12-30T19:02:58+00:00",
    "found": 0
   }
  },
@@ -7633,8 +7633,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T10:58:17+00:00",
-   "found": 0
+   "at": "2026-12-30T19:02:58+00:00",
+   "found": 3
   }
  },
  "Thatch": {
@@ -7922,7 +7922,7 @@
  "Turing": {
   "board": "greenhouse:turing",
   "status": "ok",
-  "jobs": 31,
+  "jobs": 30,
   "israel": 0
  },
  "Twilio": {
@@ -7968,7 +7968,7 @@
  "UVeye": {
   "board": "comeet:uveye/92.00F",
   "status": "ok",
-  "jobs": 25,
+  "jobs": 26,
   "israel": 4
  },
  "Ubeya": {
@@ -8064,8 +8064,8 @@
  "Upwind": {
   "board": "comeet:upwind/49.004",
   "status": "ok",
-  "jobs": 96,
-  "israel": 25
+  "jobs": 97,
+  "israel": 26
  },
  "Upwork": {
   "board": "greenhouse:upwork",
@@ -8832,13 +8832,13 @@
  "Zscaler": {
   "board": "greenhouse:zscaler",
   "status": "ok",
-  "jobs": 311,
+  "jobs": 310,
   "israel": 1
  },
  "Zscaler Israel": {
   "board": "greenhouse:zscaler",
   "status": "ok",
-  "jobs": 311,
+  "jobs": 310,
   "israel": 1
  },
  "Zyg": {
@@ -8936,8 +8936,8 @@
  "oak": {
   "board": "ashby:oak",
   "status": "ok",
-  "jobs": 13,
-  "israel": 5
+  "jobs": 14,
+  "israel": 6
  },
  "penlink": {
   "board": "comeet:penlink/E5.002",
