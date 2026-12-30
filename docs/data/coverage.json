@@ -690,7 +690,7 @@
  "Ashby": {
   "board": "ashby:ashby",
   "status": "ok",
-  "jobs": 56,
+  "jobs": 55,
   "israel": 0
  },
  "Ashley Digital": {
@@ -1280,7 +1280,7 @@
  "Bringg": {
   "board": "greenhouse:bringg",
   "status": "ok",
-  "jobs": 2,
+  "jobs": 3,
   "israel": 0
  },
  "Browsi": {
@@ -1349,7 +1349,9 @@
  },
  "Cadence Israel": {
   "board": "workday:cadence|wd1|External_Careers",
-  "status": "dead",
+  "status": "ok",
+  "jobs": 4,
+  "israel": 2,
   "linkedin": {
    "at": "2026-12-30T19:02:58+00:00",
    "found": 1
@@ -2050,7 +2052,7 @@
  "DRW ": {
   "board": "greenhouse:drweng",
   "status": "ok",
-  "jobs": 138,
+  "jobs": 137,
   "israel": 4
  },
  "DSP Group": {
@@ -2110,13 +2112,13 @@
  "Datadog": {
   "board": "greenhouse:datadog",
   "status": "ok",
-  "jobs": 372,
+  "jobs": 373,
   "israel": 2
  },
  "Datadog Israel": {
   "board": "greenhouse:datadog",
   "status": "ok",
-  "jobs": 372,
+  "jobs": 373,
   "israel": 2
  },
  "Datafy": {
@@ -2492,7 +2494,7 @@
  "Eightsleep": {
   "board": "ashby:eightsleep",
   "status": "ok",
-  "jobs": 34,
+  "jobs": 35,
   "israel": 0
  },
  "Eitan Medical": {
@@ -2906,7 +2908,7 @@
  "Flex": {
   "board": "greenhouse:flex",
   "status": "ok",
-  "jobs": 45,
+  "jobs": 46,
   "israel": 0
  },
  "Flex (flex.one)": {
@@ -3134,7 +3136,7 @@
  "Geckos Games": {
   "board": "linkedin_links:https://www.geckos-games.com/",
   "status": "ok",
-  "jobs": 2,
+  "jobs": 3,
   "israel": 1
  },
  "GeoEdge": {
@@ -3241,7 +3243,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T14:58:16+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -3803,7 +3805,9 @@
  },
  "Intel Israel": {
   "board": "workday:intel|wd1|External",
-  "status": "dead",
+  "status": "ok",
+  "jobs": 18,
+  "israel": 15,
   "linkedin": {
    "at": "2026-12-30T20:04:06+00:00",
    "found": 1
@@ -4294,7 +4298,7 @@
  "LeoLabs, Inc.": {
   "board": "greenhouse:leolabsinc",
   "status": "ok",
-  "jobs": 42,
+  "jobs": 41,
   "israel": 0
  },
  "Li.Fi": {
@@ -5187,7 +5191,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5201,8 +5205,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
-   "found": 1
+   "at": "2026-12-30T22:04:45+00:00",
+   "found": 0
   }
  },
  "Next Insurance Sandbox MRE Group Internal": {
@@ -5221,7 +5225,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5229,7 +5233,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5279,8 +5283,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
-   "found": 0
+   "at": "2026-12-30T22:04:45+00:00",
+   "found": 1
   }
  },
  "Notabene": {
@@ -5317,7 +5321,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5349,8 +5353,8 @@
   "board": "workday:nvidia|wd5|NVIDIAExternalCareerSite",
   "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
-   "found": 10
+   "at": "2026-12-30T22:04:45+00:00",
+   "found": 9
   }
  },
  "Nym Health": {
@@ -5375,7 +5379,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5395,7 +5399,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5403,7 +5407,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5435,7 +5439,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5443,7 +5447,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 3
   }
  },
@@ -5451,8 +5455,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
-   "found": 0
+   "at": "2026-12-30T22:04:45+00:00",
+   "found": 2
   }
  },
  "One Zero Bank": {
@@ -5471,7 +5475,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5479,7 +5483,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5493,7 +5497,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5609,7 +5613,7 @@
   "board": "ashby:p2p.org",
   "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5617,7 +5621,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5637,15 +5641,15 @@
   "board": "workday:paloaltonetworks|wd5|panwexternalcareers",
   "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
-   "found": 0
+   "at": "2026-12-30T22:04:45+00:00",
+   "found": 10
   }
  },
  "Pangea": {
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5689,7 +5693,7 @@
   "board": "careers_page:https://parazero.com/careers/",
   "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5709,7 +5713,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5717,7 +5721,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5725,7 +5729,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5757,7 +5761,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5765,7 +5769,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5773,7 +5777,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5781,7 +5785,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5789,7 +5793,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5803,7 +5807,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5811,7 +5815,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5825,7 +5829,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5839,7 +5843,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 1
   }
  },
@@ -5847,8 +5851,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
-   "found": 0
+   "at": "2026-12-30T22:04:45+00:00",
+   "found": 1
   }
  },
  "Pendo": {
@@ -5879,7 +5883,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5893,7 +5897,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5907,7 +5911,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5915,7 +5919,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5923,8 +5927,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
-   "found": 1
+   "at": "2026-12-30T22:04:45+00:00",
+   "found": 0
   }
  },
  "Personetics": {
@@ -5949,7 +5953,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5957,7 +5961,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -5971,7 +5975,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6003,7 +6007,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6017,7 +6021,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6043,7 +6047,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6051,7 +6055,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6059,7 +6063,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6079,7 +6083,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6087,7 +6091,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6095,7 +6099,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6103,15 +6107,15 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
-   "found": 0
+   "at": "2026-12-30T22:04:45+00:00",
+   "found": 1
   }
  },
  "Pluxee Israel": {
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6125,7 +6129,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T14:58:16+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -6158,7 +6162,7 @@
  "PostHog": {
   "board": "ashby:posthog",
   "status": "ok",
-  "jobs": 6,
+  "jobs": 7,
   "israel": 0
  },
  "Prelude": {
@@ -6466,7 +6470,7 @@
  "Redis": {
   "board": "ashby:redis",
   "status": "ok",
-  "jobs": 25,
+  "jobs": 26,
   "israel": 1
  },
  "Reeco": {
@@ -6716,7 +6720,7 @@
  "Samsara": {
   "board": "greenhouse:samsara",
   "status": "ok",
-  "jobs": 310,
+  "jobs": 309,
   "israel": 0
  },
  "Samsung Israel R&D": {
@@ -7843,7 +7847,7 @@
   "board": "greenhouse:treasuryprime",
   "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -8406,7 +8410,7 @@
  "Wealthsimple": {
   "board": "ashby:wealthsimple",
   "status": "ok",
-  "jobs": 27,
+  "jobs": 28,
   "israel": 0
  },
  "Wearable Devices": {
@@ -8571,11 +8575,9 @@
  },
  "Workiva": {
   "board": "workday:workiva|wd503|careers",
-  "status": "ok",
-  "jobs": 0,
-  "israel": 0,
+  "status": "dead",
   "linkedin": {
-   "at": "2026-12-30T12:57:42+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -8804,7 +8806,7 @@
  "Zip": {
   "board": "ashby:zip",
   "status": "ok",
-  "jobs": 110,
+  "jobs": 111,
   "israel": 0
  },
  "Zipher": {
@@ -8830,13 +8832,13 @@
  "Zscaler": {
   "board": "greenhouse:zscaler",
   "status": "ok",
-  "jobs": 309,
+  "jobs": 310,
   "israel": 1
  },
  "Zscaler Israel": {
   "board": "greenhouse:zscaler",
   "status": "ok",
-  "jobs": 309,
+  "jobs": 310,
   "israel": 1
  },
  "Zyg": {
@@ -8879,7 +8881,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -8899,7 +8901,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -8907,7 +8909,7 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
+   "at": "2026-12-30T22:04:45+00:00",
    "found": 0
   }
  },
@@ -8921,8 +8923,8 @@
   "board": null,
   "status": "no board",
   "linkedin": {
-   "at": "2026-12-30T13:57:58+00:00",
-   "found": 7
+   "at": "2026-12-30T22:04:45+00:00",
+   "found": 0
   }
  },
  "n8n": {
