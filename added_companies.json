@@ -2446,5 +2446,21 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-23"
+ },
+ {
+  "name": "Windward",
+  "ats": "ashby",
+  "slug": "windward",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-30"
+ },
+ {
+  "name": "AGEERA",
+  "ats": "comeet_api",
+  "slug": "5B.009|B594F6F5AC84F6F44162D644F6F4416220B38BD",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-30"
  }
 ]
