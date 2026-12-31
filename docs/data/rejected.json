@@ -1,58 +1,4 @@
 {
- "c724f4d2a199c586": {
-  "title": "AI Product Owner",
-  "company": "NICE",
-  "reason": "5+ years",
-  "at": "2026-12-01T13:17:18+00:00"
- },
- "11c0b4e016de8149": {
-  "title": "Execution Program Manager",
-  "company": "Mobileye",
-  "reason": "5+ years",
-  "at": "2026-12-01T13:17:18+00:00"
- },
- "b5f472e92698d71c": {
-  "title": "HR Operations ",
-  "company": "Cato Networks",
-  "reason": "3+ years",
-  "at": "2026-12-01T13:17:18+00:00"
- },
- "2230dc8df55fb61b": {
-  "title": "Global Supply Chain Project Manager",
-  "company": "Vishay Precision Group",
-  "reason": "3+ years",
-  "at": "2026-12-01T13:17:18+00:00"
- },
- "87467c673c6e3801": {
-  "title": "Project Manager & Implementation",
-  "company": "AMAREL LTD",
-  "reason": "4+ years",
-  "at": "2026-12-01T13:17:18+00:00"
- },
- "dcd4ad917178edce": {
-  "title": "Infrastructure Engineer JB-5690",
-  "company": "Recruitx",
-  "reason": "4+ years",
-  "at": "2026-12-01T13:17:18+00:00"
- },
- "f6cd865930c22078": {
-  "title": "Information Technology Project Manager",
-  "company": "hms - Strategic Financial IT",
-  "reason": "4+ years",
-  "at": "2026-12-01T13:17:18+00:00"
- },
- "6a4c3ccb04bd2c3a": {
-  "title": "Global Supply Chain Project Manager",
-  "company": "Vishay Precision Group, Inc. (VPG)",
-  "reason": "3+ years",
-  "at": "2026-12-01T13:17:18+00:00"
- },
- "dc7fb0c39669137c": {
-  "title": "Customer Success Operations Manager",
-  "company": "Webbing",
-  "reason": "duplicate of another listing",
-  "at": "2026-12-01T13:17:18+00:00"
- },
  "9cb48fe251b659d6": {
   "title": "Product Manager, Partnerships",
   "company": "Faye",
@@ -11626,5 +11572,41 @@
   "company": "Goldjobs מבינים באנשים",
   "reason": "5+ years",
   "at": "2026-12-31T12:17:38+00:00"
+ },
+ "79c238763f9a2a95": {
+  "title": "GTM, FP&A Analyst",
+  "company": "Kaltura",
+  "reason": "3+ years",
+  "at": "2026-12-31T13:17:21+00:00"
+ },
+ "c0668dfc93a03a2f": {
+  "title": "Mechanical Designer",
+  "company": "Quantum Art",
+  "reason": "startup role, weak fit (8)",
+  "at": "2026-12-31T13:17:21+00:00"
+ },
+ "ec72301a5396974f": {
+  "title": "Implementation Manager",
+  "company": "Hibob",
+  "reason": "3+ years",
+  "at": "2026-12-31T13:17:21+00:00"
+ },
+ "a5072203a6d45e3b": {
+  "title": "Delivery Manager",
+  "company": "GTH Software",
+  "reason": "6+ years",
+  "at": "2026-12-31T13:17:21+00:00"
+ },
+ "f734b802e3c32023": {
+  "title": "Infrastructure Project Manager JB-5743",
+  "company": "Recruitx",
+  "reason": "5+ years",
+  "at": "2026-12-31T13:17:21+00:00"
+ },
+ "e9d0cb0e07941bfb": {
+  "title": "Data and AI Project Manager (44999)",
+  "company": "מרטנס | Mertens – מקבוצת מלם תים",
+  "reason": "4+ years",
+  "at": "2026-12-31T13:17:21+00:00"
  }
 }
