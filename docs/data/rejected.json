@@ -1,22 +1,4 @@
 {
- "3d83434a94cb3f3d": {
-  "title": "Project Manager & System analyst",
-  "company": "Shavit Software",
-  "reason": "5+ years",
-  "at": "2026-12-01T16:17:16+00:00"
- },
- "0e9d1a5e7a6ea165": {
-  "title": "Project Manager לגוף פיננסי מוביל בתל אביב",
-  "company": "Jobist",
-  "reason": "3+ years",
-  "at": "2026-12-01T16:17:16+00:00"
- },
- "b39e80f14dc0967a": {
-  "title": "FP&A Analyst",
-  "company": "Energix - Renewable Energies",
-  "reason": "3+ years",
-  "at": "2026-12-01T16:17:16+00:00"
- },
  "6c6962871f68ec68": {
   "title": "IT Infrastructure Engineer",
   "company": "Infinidat",
@@ -11608,5 +11590,11 @@
   "company": "Wonderful",
   "reason": "startup role, weak fit (12)",
   "at": "2026-12-31T15:17:20+00:00"
+ },
+ "9cb48fe251b659d6": {
+  "title": "Product Manager, Partnerships",
+  "company": "Faye",
+  "reason": "7+ years",
+  "at": "2026-12-31T16:17:16+00:00"
  }
 }
