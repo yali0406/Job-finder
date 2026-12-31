@@ -1,10 +1,4 @@
 {
- "762b27636ef7acee": {
-  "title": "Solution Engineer - Base44",
-  "company": "Base44",
-  "reason": "3+ years",
-  "at": "2026-12-01T08:17:13+00:00"
- },
  "17a3b858947a14f5": {
   "title": "CTO Operations Engineer",
   "company": "Wiz",
@@ -11722,5 +11716,53 @@
   "company": "Honeycomb Insurance",
   "reason": "3+ years",
   "at": "2026-12-31T07:32:17+00:00"
+ },
+ "70ac1546dd3aced0": {
+  "title": "Platform Engineer",
+  "company": "Upwind",
+  "reason": "5+ years",
+  "at": "2026-12-31T08:17:16+00:00"
+ },
+ "76c9ecc74964bf66": {
+  "title": "Business Data Analyst",
+  "company": "SkyGini",
+  "reason": "3+ years",
+  "at": "2026-12-31T08:17:16+00:00"
+ },
+ "f48caf0a24aed082": {
+  "title": "AI Solutions Engineering Manager",
+  "company": "Check Point Software",
+  "reason": "5+ years",
+  "at": "2026-12-31T08:17:16+00:00"
+ },
+ "fe9e5f0cddffadc8": {
+  "title": "Data Analyst",
+  "company": "Israel Hayom ישראל היום",
+  "reason": "5+ years",
+  "at": "2026-12-31T08:17:16+00:00"
+ },
+ "2ff2fc51a88172e9": {
+  "title": "IT Infrastructure Project Manager",
+  "company": "abra",
+  "reason": "5+ years",
+  "at": "2026-12-31T08:17:16+00:00"
+ },
+ "5a6ffc16cee62ff9": {
+  "title": "Implementation Manager",
+  "company": "HiBob",
+  "reason": "3+ years",
+  "at": "2026-12-31T08:17:16+00:00"
+ },
+ "e52cc4f100efc01f": {
+  "title": "Decision Analyst",
+  "company": "Forter",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-31T08:17:16+00:00"
+ },
+ "3ef685c0adc0d9c5": {
+  "title": "Project Manager מנהל.ת פרויקטים",
+  "company": "TAT Technologies Ltd.",
+  "reason": "duplicate of another listing",
+  "at": "2026-12-31T08:17:16+00:00"
  }
 }
