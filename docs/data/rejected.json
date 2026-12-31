@@ -1,34 +1,4 @@
 {
- "919799133592d7c7": {
-  "title": "Social Media - B2B Tech Leadership",
-  "company": "Zyg",
-  "reason": "startup role, weak fit (12)",
-  "at": "2026-12-01T19:17:16+00:00"
- },
- "1ad536049cc3090f": {
-  "title": "Operations Evaluator - Domain Expert",
-  "company": "Mercor",
-  "reason": "5+ years",
-  "at": "2026-12-01T19:17:16+00:00"
- },
- "352cf69405a5fa60": {
-  "title": "SRE Evaluator - Incident Management",
-  "company": "Mercor",
-  "reason": "5+ years",
-  "at": "2026-12-01T19:17:16+00:00"
- },
- "1ffe15bced9c3f40": {
-  "title": "Priority Project Manager JB-5555",
-  "company": "Recruitx",
-  "reason": "3+ years",
-  "at": "2026-12-01T19:17:16+00:00"
- },
- "479f374603856b7f": {
-  "title": "Site Reliability Engineer",
-  "company": "Ingenio",
-  "reason": "3+ years",
-  "at": "2026-12-01T19:17:16+00:00"
- },
  "3dd7fbd616e55240": {
   "title": "Software Infrastructure Engineer",
   "company": "Applied Materials Israel",
@@ -11578,5 +11548,29 @@
   "company": "מרטנס | Mertens – מקבוצת מלם תים",
   "reason": "5+ years",
   "at": "2026-12-31T18:17:32+00:00"
+ },
+ "6c6962871f68ec68": {
+  "title": "IT Infrastructure Engineer",
+  "company": "Infinidat",
+  "reason": "5+ years",
+  "at": "2026-12-31T19:17:18+00:00"
+ },
+ "ba13c881e4863fc3": {
+  "title": "Product Manager - Enterprise Network Security",
+  "company": "Perimeter 81",
+  "reason": "3+ years",
+  "at": "2026-12-31T19:17:18+00:00"
+ },
+ "afa33e20536d7c2c": {
+  "title": "Ecommerce Product Manager",
+  "company": "Particle",
+  "reason": "3+ years",
+  "at": "2026-12-31T19:17:18+00:00"
+ },
+ "8abe2c065ac82218": {
+  "title": "Salesforce Systems Analyst - 26585",
+  "company": "comblack",
+  "reason": "5+ years",
+  "at": "2026-12-31T19:17:18+00:00"
  }
 }
