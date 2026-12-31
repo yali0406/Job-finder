@@ -1,10 +1,4 @@
 {
- "8a234ea017d52bc9": {
-  "title": "Product Manager",
-  "company": "Ness Technologies | נס טכנולוגיות",
-  "reason": "4+ years",
-  "at": "2026-12-01T07:17:14+00:00"
- },
  "762b27636ef7acee": {
   "title": "Solution Engineer - Base44",
   "company": "Base44",
@@ -11692,5 +11686,41 @@
   "company": "Rapyd",
   "reason": "duplicate of another listing",
   "at": "2026-12-31T07:12:17+00:00"
+ },
+ "f262c8fb53ce4416": {
+  "title": "Solution Engineer",
+  "company": "Rayzone Group",
+  "reason": "3+ years",
+  "at": "2026-12-31T07:32:17+00:00"
+ },
+ "dff68cff06d13bcf": {
+  "title": "CRE Solutions Engineer",
+  "company": "REAL DEV INC",
+  "reason": "4+ years",
+  "at": "2026-12-31T07:32:17+00:00"
+ },
+ "f6ede1b3aac2721f": {
+  "title": "Revenue Operations Manager",
+  "company": "Riskified",
+  "reason": "3+ years",
+  "at": "2026-12-31T07:32:17+00:00"
+ },
+ "52a34f168c6aafd7": {
+  "title": "DevSecOps Engineer",
+  "company": "groundcover",
+  "reason": "5+ years",
+  "at": "2026-12-31T07:32:17+00:00"
+ },
+ "7dd46e5acff2f8be": {
+  "title": "GCP DevOps Engineer – Cloud Security",
+  "company": "CodeValue",
+  "reason": "3+ years",
+  "at": "2026-12-31T07:32:17+00:00"
+ },
+ "ff1491b86c99961f": {
+  "title": "DevSecOps Engineer",
+  "company": "Honeycomb Insurance",
+  "reason": "3+ years",
+  "at": "2026-12-31T07:32:17+00:00"
  }
 }
