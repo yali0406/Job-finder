@@ -15,19 +15,33 @@ def _pause():
     time.sleep(random.uniform(2.5, 5.0))
 
 
+# When LinkedIn starts refusing or timing out, every further search would wait out its timeouts and
+# retries (over a minute each) and the run would run out of time before scoring anything. After this
+# many failures in a row the remaining searches of the run are skipped.
+MAX_FAILS_IN_ROW = 6
+_fails = 0
+
+
 def search(keywords, location="Israel", hours=24, pages=2, remote=False):
+    global _fails
     jobs = []
+    if _fails >= MAX_FAILS_IN_ROW:
+        return jobs
     for page in range(pages):
         # newest first: by relevance, a fresh (or reposted) job can sit beyond the pages we read for hours
         params = {"keywords": keywords, "location": location, "f_TPR": f"r{hours * 3600}", "start": page * 25,
                   "sortBy": "DD"}
         if remote:
             params["f_WT"] = 2  # LinkedIn's "Remote" workplace filter
-        r = get(SEARCH, params=params)
+        r = get(SEARCH, params=params, retries=1, timeout=15)
         _pause()
         if not r or r.status_code != 200:
+            _fails += 1
             log.warning("LinkedIn search '%s' blocked or failed (%s)", keywords, r.status_code if r else "none")
+            if _fails == MAX_FAILS_IN_ROW:
+                log.warning("LinkedIn failed %d times in a row: skipping its other searches this run", _fails)
             break
+        _fails = 0
         soup = BeautifulSoup(r.text, "html.parser")
         cards = soup.select("li")
         if not cards:
