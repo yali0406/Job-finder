@@ -2462,5 +2462,77 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2026-12-30"
+ },
+ {
+  "name": "Deloitte",
+  "ats": "comeet",
+  "slug": "deloitte/F7.00B",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-31"
+ },
+ {
+  "name": "Braze",
+  "ats": "greenhouse",
+  "slug": "braze",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-31"
+ },
+ {
+  "name": "Cymotive",
+  "ats": "comeet",
+  "slug": "cymotive/F1.008",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-31"
+ },
+ {
+  "name": "Openai",
+  "ats": "ashby",
+  "slug": "OpenAI",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-31"
+ },
+ {
+  "name": "Walmart IL",
+  "ats": "comeet",
+  "slug": "walmart/35.000",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2026-12-31"
+ },
+ {
+  "name": "Baseten",
+  "ats": "ashby",
+  "slug": "baseten",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-31"
+ },
+ {
+  "name": "Bureau",
+  "ats": "ashby",
+  "slug": "bureau",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-31"
+ },
+ {
+  "name": "Censys",
+  "ats": "greenhouse",
+  "slug": "censys",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2026-12-31"
+ },
+ {
+  "name": "Squads",
+  "ats": "ashby",
+  "slug": "squads",
+  "sector": "fintech",
+  "remote_only": true,
+  "added": "2026-12-31"
  }
 ]

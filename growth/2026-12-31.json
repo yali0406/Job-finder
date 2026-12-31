@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-31",
+ "checked": 4000,
+ "qualified": 21,
+ "added": [
+  {
+   "name": "Deloitte",
+   "ats": "comeet",
+   "slug": "deloitte/F7.00B",
+   "israel_jobs": 72,
+   "remote_jobs": 0,
+   "titles": [
+    "Administrative Assistant",
+    "Administrative Assistant",
+    "Administrative Assistant - Maternity Leave Cover",
+    "AI assurance & soc 2 Consultant",
+    "AI assurance & soc 2 Consultant",
+    "AI assurance & soc 2 Consultant",
+    "AI assurance & soc 2 Consultant",
+    "AI assurance & soc 2 Consultant"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Braze",
+   "ats": "greenhouse",
+   "slug": "braze",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Account Executive, Scale"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Cymotive",
+   "ats": "comeet",
+   "slug": "cymotive/F1.008",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "IT Manager"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Openai",
+   "ats": "ashby",
+   "slug": "OpenAI",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Ecosystem Startups, Account Director"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Walmart IL",
+   "ats": "comeet",
+   "slug": "walmart/35.000",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Senior Textual Data Analyst"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Baseten",
+   "ats": "ashby",
+   "slug": "baseten",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Solutions Architect, EMEA"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Bureau",
+   "ats": "ashby",
+   "slug": "bureau",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Senior Product Marketing Manager"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Censys",
+   "ats": "greenhouse",
+   "slug": "censys",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Security Researcher - Rapid Response"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Squads",
+   "ats": "ashby",
+   "slug": "squads",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Compliance Operations Associate"
+   ],
+   "sector": "fintech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 207,
+ "generated": "2026-12-31T05:13:14+00:00"
+}
