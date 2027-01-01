@@ -2534,5 +2534,53 @@
   "sector": "fintech",
   "remote_only": true,
   "added": "2026-12-31"
+ },
+ {
+  "name": "Eybna",
+  "ats": "bamboohr",
+  "slug": "eybna",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "Anyon",
+  "ats": "bamboohr",
+  "slug": "anyon",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "Converge Bio",
+  "ats": "comeet",
+  "slug": "convergebio/CA.00D",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "Base",
+  "ats": "bamboohr",
+  "slug": "base",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "Nilus",
+  "ats": "bamboohr",
+  "slug": "nilus",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "Pinecone",
+  "ats": "ashby",
+  "slug": "pinecone",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2027-01-01"
  }
 ]

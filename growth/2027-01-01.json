@@ -1,0 +1,83 @@
+{
+ "date": "2027-01-01",
+ "checked": 4000,
+ "qualified": 10,
+ "added": [
+  {
+   "name": "Eybna",
+   "ats": "bamboohr",
+   "slug": "eybna",
+   "israel_jobs": 5,
+   "remote_jobs": 0,
+   "titles": [
+    "Terpene Extraction Technician",
+    "Formulation Scientist",
+    "Analytical Chemist",
+    "Senior Computational Chemist",
+    "Analytical Data Scientist (GC/GC-MS)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Anyon",
+   "ats": "bamboohr",
+   "slug": "anyon",
+   "israel_jobs": 3,
+   "remote_jobs": 0,
+   "titles": [
+    "Theoretical Physicist – Quantum Systems (Many-Body & Open Systems)",
+    "Superconducting Qubit Design Engineer (Quantum Processor) ",
+    "Research Scientists - Quantum Error Correction & Quantum Architectures"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Converge Bio",
+   "ats": "comeet",
+   "slug": "convergebio/CA.00D",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Account Executive",
+    "Senior ML Researcher"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Base",
+   "ats": "bamboohr",
+   "slug": "base",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Product Manager "
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Nilus",
+   "ats": "bamboohr",
+   "slug": "nilus",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Forward Deployed Engineer (FDE) - Tel Aviv"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Pinecone",
+   "ats": "ashby",
+   "slug": "pinecone",
+   "israel_jobs": 1,
+   "remote_jobs": 0,
+   "titles": [
+    "Site Reliability Engineer II"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 387,
+ "generated": "2027-01-01T04:35:18+00:00"
+}
