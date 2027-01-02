@@ -26,7 +26,7 @@
  },
  "1Password": {
   "first": "2026-12-01",
-  "jobs": 204,
+  "jobs": 206,
   "last": "2027-01-02"
  },
  "1stProtect": {
@@ -866,7 +866,7 @@
  },
  "AppCard, Inc.": {
   "first": "2026-11-30",
-  "jobs": 396,
+  "jobs": 397,
   "last": "2027-01-02"
  },
  "AppSec Labs": {
@@ -911,7 +911,7 @@
  },
  "Applied Materials - Israel": {
   "first": "2026-11-29",
-  "jobs": 2193,
+  "jobs": 2194,
   "last": "2027-01-02"
  },
  "Applift": {
@@ -1656,7 +1656,7 @@
  },
  "BioCatch": {
   "first": "2026-11-29",
-  "jobs": 271,
+  "jobs": 274,
   "last": "2027-01-02"
  },
  "BioSpace": {
@@ -1931,7 +1931,7 @@
  },
  "Brink’s Inc": {
   "first": "2026-12-05",
-  "jobs": 222,
+  "jobs": 223,
   "last": "2027-01-02"
  },
  "Broadcom": {
@@ -1976,7 +1976,7 @@
  },
  "Buildots": {
   "first": "2026-12-03",
-  "jobs": 413,
+  "jobs": 416,
   "last": "2027-01-02"
  },
  "Bulls Media Worldgroup": {
@@ -2664,6 +2664,11 @@
   "jobs": 424,
   "last": "2026-12-31"
  },
+ "CodeWizard": {
+  "first": "2027-01-02",
+  "jobs": 1,
+  "last": "2027-01-02"
+ },
  "CofaceBDi": {
   "first": "2026-12-16",
   "jobs": 2,
@@ -2761,7 +2766,7 @@
  },
  "Comply365": {
   "first": "2026-12-01",
-  "jobs": 79,
+  "jobs": 80,
   "last": "2027-01-02"
  },
  "CompuTech": {
@@ -3376,8 +3381,8 @@
  },
  "Databricks": {
   "first": "2026-12-03",
-  "jobs": 68,
-  "last": "2026-12-31"
+  "jobs": 69,
+  "last": "2027-01-02"
  },
  "Datadog": {
   "first": "2026-11-29",
@@ -3661,7 +3666,7 @@
  },
  "Dream": {
   "first": "2026-11-30",
-  "jobs": 787,
+  "jobs": 788,
   "last": "2027-01-02"
  },
  "Driivz": {
@@ -3671,7 +3676,7 @@
  },
  "DriveNets": {
   "first": "2026-11-29",
-  "jobs": 699,
+  "jobs": 700,
   "last": "2027-01-02"
  },
  "Drone-Lander": {
@@ -3826,7 +3831,7 @@
  },
  "EY": {
   "first": "2026-11-29",
-  "jobs": 968,
+  "jobs": 969,
   "last": "2027-01-02"
  },
  "Earnix": {
@@ -4241,7 +4246,7 @@
  },
  "Ethosia": {
   "first": "2026-11-29",
-  "jobs": 1604,
+  "jobs": 1608,
   "last": "2027-01-02"
  },
  "Etihad": {
@@ -4706,7 +4711,7 @@
  },
  "Frame Security": {
   "first": "2026-12-10",
-  "jobs": 101,
+  "jobs": 102,
   "last": "2027-01-02"
  },
  "Freesbe Energy": {
@@ -4961,12 +4966,12 @@
  },
  "Genesys": {
   "first": "2026-12-11",
-  "jobs": 21,
-  "last": "2026-12-15"
+  "jobs": 22,
+  "last": "2027-01-02"
  },
  "Genius Sports": {
   "first": "2026-12-01",
-  "jobs": 97,
+  "jobs": 98,
   "last": "2027-01-02"
  },
  "Genpact": {
@@ -5446,7 +5451,7 @@
  },
  "Harmonic": {
   "first": "2026-11-30",
-  "jobs": 268,
+  "jobs": 269,
   "last": "2027-01-02"
  },
  "Harmoniz - The Art of Seed Innovation": {
@@ -6291,7 +6296,7 @@
  },
  "JFrog": {
   "first": "2026-11-29",
-  "jobs": 833,
+  "jobs": 834,
   "last": "2027-01-02"
  },
  "JLL": {
@@ -6306,8 +6311,8 @@
  },
  "JTI": {
   "first": "2026-12-11",
-  "jobs": 16,
-  "last": "2027-01-01"
+  "jobs": 17,
+  "last": "2027-01-02"
  },
  "Jacobs": {
   "first": "2026-12-02",
@@ -6371,7 +6376,7 @@
  },
  "JobsSeek": {
   "first": "2026-11-30",
-  "jobs": 2424,
+  "jobs": 2430,
   "last": "2027-01-02"
  },
  "Johnson & Johnson": {
@@ -7351,7 +7356,7 @@
  },
  "MSD": {
   "first": "2026-11-30",
-  "jobs": 110,
+  "jobs": 111,
   "last": "2027-01-02"
  },
  "MVG | Microwave Vision Group": {
@@ -7436,7 +7441,7 @@
  },
  "Mandarin Oriental": {
   "first": "2026-12-01",
-  "jobs": 58,
+  "jobs": 59,
   "last": "2027-01-02"
  },
  "Manpower": {
@@ -7736,7 +7741,7 @@
  },
  "Melio": {
   "first": "2026-11-30",
-  "jobs": 408,
+  "jobs": 409,
   "last": "2027-01-02"
  },
  "Melisron": {
@@ -7996,7 +8001,7 @@
  },
  "Mobileye": {
   "first": "2026-11-29",
-  "jobs": 3796,
+  "jobs": 3799,
   "last": "2027-01-02"
  },
  "Modellama": {
@@ -8536,8 +8541,8 @@
  },
  "NiCE": {
   "first": "2026-11-29",
-  "jobs": 406,
-  "last": "2026-12-30"
+  "jobs": 407,
+  "last": "2027-01-02"
  },
  "Nick Academy": {
   "first": "2026-12-07",
@@ -9286,7 +9291,7 @@
  },
  "Palo Alto Networks": {
   "first": "2026-11-29",
-  "jobs": 4394,
+  "jobs": 4395,
   "last": "2027-01-02"
  },
  "Pama Finance - פמה מימון": {
@@ -9486,7 +9491,7 @@
  },
  "PepsiCo": {
   "first": "2026-11-29",
-  "jobs": 955,
+  "jobs": 956,
   "last": "2027-01-02"
  },
  "Perion": {
@@ -9541,8 +9546,8 @@
  },
  "Philips": {
   "first": "2026-11-30",
-  "jobs": 135,
-  "last": "2026-12-31"
+  "jobs": 136,
+  "last": "2027-01-02"
  },
  "Phoenix Financial": {
   "first": "2026-11-29",
@@ -9716,8 +9721,8 @@
  },
  "Plus500™": {
   "first": "2026-11-29",
-  "jobs": 479,
-  "last": "2026-12-30"
+  "jobs": 480,
+  "last": "2027-01-02"
  },
  "Pnina Vider Architecture l.t.d": {
   "first": "2026-12-20",
@@ -10011,7 +10016,7 @@
  },
  "QualityAI": {
   "first": "2026-11-29",
-  "jobs": 1456,
+  "jobs": 1457,
   "last": "2027-01-02"
  },
  "QuantalX Neuroscience LTD": {
@@ -10036,7 +10041,7 @@
  },
  "Quantum Machines": {
   "first": "2026-11-29",
-  "jobs": 539,
+  "jobs": 540,
   "last": "2027-01-02"
  },
  "Quantum Pulse": {
@@ -12041,7 +12046,7 @@
  },
  "Tailor Brands": {
   "first": "2026-12-02",
-  "jobs": 100,
+  "jobs": 101,
   "last": "2027-01-02"
  },
  "TailorMed": {
@@ -12456,7 +12461,7 @@
  },
  "Thing or Two": {
   "first": "2026-11-29",
-  "jobs": 244,
+  "jobs": 245,
   "last": "2027-01-02"
  },
  "Thinkz": {
@@ -14201,7 +14206,7 @@
  },
  "monday.com": {
   "first": "2026-11-30",
-  "jobs": 1018,
+  "jobs": 1020,
   "last": "2027-01-02"
  },
  "money-maker": {
