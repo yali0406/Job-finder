@@ -1,0 +1,68 @@
+{
+ "date": "2027-01-02",
+ "checked": 4000,
+ "qualified": 13,
+ "added": [
+  {
+   "name": "LightForce Orthodontics",
+   "ats": "greenhouse",
+   "slug": "lightforceorthodontics",
+   "israel_jobs": 2,
+   "remote_jobs": 0,
+   "titles": [
+    "Data Scientist/ Data Engineer",
+    "Senior Machine Learning Researcher - 3D Deep Learning"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Verve",
+   "ats": "greenhouse",
+   "slug": "verve",
+   "israel_jobs": 0,
+   "remote_jobs": 3,
+   "titles": [
+    "Senior Data Engineer -  Verve for Advertisers (VFA)(contract)",
+    "Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)",
+    "Senior Machine Learning Engineer – Verve for Advertisers (VFA)"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Bybit",
+   "ats": "greenhouse",
+   "slug": "bybit",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Executive Assistant"
+   ],
+   "sector": "fintech"
+  },
+  {
+   "name": "Testlio",
+   "ats": "greenhouse",
+   "slug": "testlio",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Principal Software Architect"
+   ],
+   "sector": "hightech"
+  },
+  {
+   "name": "Veo - Operations",
+   "ats": "greenhouse",
+   "slug": "operationscareers",
+   "israel_jobs": 0,
+   "remote_jobs": 1,
+   "titles": [
+    "Regional Support Leader"
+   ],
+   "sector": "hightech"
+  }
+ ],
+ "pending": 0,
+ "pool_left": 481,
+ "generated": "2027-01-02T04:39:16+00:00"
+}

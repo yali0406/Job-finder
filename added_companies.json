@@ -2582,5 +2582,45 @@
   "sector": "hightech",
   "remote_only": false,
   "added": "2027-01-01"
+ },
+ {
+  "name": "LightForce Orthodontics",
+  "ats": "greenhouse",
+  "slug": "lightforceorthodontics",
+  "sector": "hightech",
+  "remote_only": false,
+  "added": "2027-01-02"
+ },
+ {
+  "name": "Verve",
+  "ats": "greenhouse",
+  "slug": "verve",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2027-01-02"
+ },
+ {
+  "name": "Bybit",
+  "ats": "greenhouse",
+  "slug": "bybit",
+  "sector": "fintech",
+  "remote_only": true,
+  "added": "2027-01-02"
+ },
+ {
+  "name": "Testlio",
+  "ats": "greenhouse",
+  "slug": "testlio",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2027-01-02"
+ },
+ {
+  "name": "Veo - Operations",
+  "ats": "greenhouse",
+  "slug": "operationscareers",
+  "sector": "hightech",
+  "remote_only": true,
+  "added": "2027-01-02"
  }
 ]
